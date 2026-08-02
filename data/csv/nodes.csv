@@ -1,0 +1,655 @@
+ID,LABEL,COUNTRY,LATITUDE,LONGITUDE,LEAGUE
+1. FC Brno,1. FC Brno,Tchéquie,49.8167003,15.4749544,Gambrinus Liga
+1. FC Köln,1. FC Köln,Allemagne,51.0834196,10.4234469,Bundesliga
+1.FC K'lautern,1.FC K'lautern,Allemagne,51.0834196,10.4234469,Bundesliga
+1.FC Nürnberg,1.FC Nürnberg,Allemagne,51.0834196,10.4234469,Bundesliga
+1.FSV Mainz 05,1.FSV Mainz 05,Allemagne,51.0834196,10.4234469,Bundesliga
+1860 München,1860 München,Allemagne,51.0834196,10.4234469,Bundesliga
+AC Le Havre,AC Le Havre,France,46.603354,1.8883335,"Ligue 1,Premier League"
+AC Milan,AC Milan,Italie,42.6384261,12.674297,Serie A
+AC Parma,AC Parma,Italie,42.6384261,12.674297,Serie A
+AC Venezia 1907,AC Venezia 1907,Italie,42.6384261,12.674297,Serie A
+AEK Athènes,AEK Athènes,Grèce,38.9953683,21.9877132,"A' Ethniki,Super League,Super League 1"
+AFC Sunderland,AFC Sunderland,Angleterre,52.5310214,-1.2649062,Premier League
+AIK Solna,AIK Solna,Suède,59.6749712,14.5208584,"Allsvenskan,Premier League"
+AJ Auxerre,AJ Auxerre,France,46.603354,1.8883335,Ligue 1
+AS Livorno,AS Livorno,Italie,42.6384261,12.674297,Serie A
+AS Monaco,AS Monaco,France,46.603354,1.8883335,"Ligue 1,Premier League"
+AS Nancy,AS Nancy,France,46.603354,1.8883335,Ligue 1
+AS Roma,AS Roma,Italie,42.6384261,12.674297,Serie A
+AZ Alkmaar,AZ Alkmaar,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+Aalesund,Aalesund,Norvège,60.5000209,9.0999715,Tippeligaen
+Acad. Coimbra,Acad. Coimbra,Portugal,40.0332629,-7.8896263,Liga NOS
+Ahli,Ahli,Arabie Saoudite,25.6242618,42.3528328,Professional League
+Ajax,Ajax,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie,Keuken Kampioen Divisie,U19 Eredivisie"
+Akhisar Belediye,Akhisar Belediye,Turquie,38.9597594,34.9249653,Süper Lig
+Al Qadisiyah,Al Qadisiyah,Arabie Saoudite,25.6242618,42.3528328,Premier League
+Al-Ahli (UAE),Al-Ahli (UAE),Émirats Arabes Unis,24.0002488,53.9994829,"Premier League,UAE Pro League"
+Al-Ahli SC,Al-Ahli SC,Qatar,25.3336984,51.2295295,Premier League
+Al-Ain FC,Al-Ain FC,Émirats Arabes Unis,24.0002488,53.9994829,"Premier League,Pro-League,UAE Pro League"
+Al-Arabi SC,Al-Arabi SC,Qatar,25.3336984,51.2295295,"Premier League,Stars League"
+Al-Duhail SC,Al-Duhail SC,Qatar,25.3336984,51.2295295,Stars League
+Al-Ettifaq,Al-Ettifaq,Arabie Saoudite,25.6242618,42.3528328,Professional League
+Al-Gharafa SC,Al-Gharafa SC,Qatar,25.3336984,51.2295295,"Premier League,Stars League"
+Al-Ittihad,Al-Ittihad,Libye,26.8234472,18.1236723,Premier League
+Al-Jazira,Al-Jazira,Émirats Arabes Unis,24.0002488,53.9994829,"Premier League,Pro-League,UAE Pro League"
+Al-Nasr,Al-Nasr,Émirats Arabes Unis,24.0002488,53.9994829,Premier League
+Al-Nassr FC,Al-Nassr FC,Arabie Saoudite,25.6242618,42.3528328,Professional League
+Al-Rayyan SC,Al-Rayyan SC,Qatar,25.3336984,51.2295295,"Premier League,Stars League"
+Al-Sadd SC,Al-Sadd SC,Qatar,25.3336984,51.2295295,"Premier League,Stars League"
+Al-Shabab,Al-Shabab,Émirats Arabes Unis,24.0002488,53.9994829,Premier League
+Al-Wahda FC,Al-Wahda FC,Émirats Arabes Unis,24.0002488,53.9994829,Premier League
+Al-Wasl,Al-Wasl,Émirats Arabes Unis,24.0002488,53.9994829,Premier League
+Alavés,Alavés,Espagne,39.3260685,-4.8379791,LaLiga
+Albacete,Albacete,Espagne,39.3260685,-4.8379791,LaLiga
+Alianza Lima,Alianza Lima,Pérou,-6.8699697,-75.0458515,Premier League
+Altinordu,Altinordu,Turquie,38.9597594,34.9249653,1.Lig
+Alverca,Alverca,Portugal,40.0332629,-7.8896263,Liga NOS
+Amiens SC,Amiens SC,France,46.603354,1.8883335,Ligue 1
+América,América,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Ankaraspor,Ankaraspor,Turquie,38.9597594,34.9249653,Süper Lig
+Antalyaspor,Antalyaspor,Turquie,38.9597594,34.9249653,"1.Lig,Süper Lig"
+Anyang LG Cheeta,Anyang LG Cheeta,Corée du Sud,36.638392,127.6961188,K League 1
+Anzhi,Anzhi,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+Apol. Limassol,Apol. Limassol,Chypre,34.9823018,33.1451285,Protathlima Cyta
+Arezzo,Arezzo,Italie,42.6384261,12.674297,Serie A
+Argentinos Jrs.,Argentinos Jrs.,Argentine,-34.9964963,-64.9672817,"Premier League,Superliga,Torneo Clausura"
+Aris Salonique,Aris Salonique,Grèce,38.9953683,21.9877132,A' Ethniki
+Arm. Bielefeld,Arm. Bielefeld,Allemagne,51.0834196,10.4234469,Bundesliga
+Arsenal,Arsenal,Angleterre,52.5310214,-1.2649062,Premier League
+Arsenal Res.,Arsenal Res.,Angleterre,52.5310214,-1.2649062,Premier League
+Arsenal Sarandí,Arsenal Sarandí,Argentine,-34.9964963,-64.9672817,Torneo Clausura
+Aston Villa,Aston Villa,Angleterre,52.5310214,-1.2649062,Premier League
+Atalanta BC,Atalanta BC,Italie,42.6384261,12.674297,Serie A
+Athletic,Athletic,Espagne,39.3260685,-4.8379791,LaLiga
+Athletico-PR,Athletico-PR,Brésil,-10.3333333,-53.2,Série A
+Atl. Nacional,Atl. Nacional,Colombie,4.099917,-72.9088133,"Liga DIMAYOR II,Liga Postobón II,Premier League"
+Atlanta United,Atlanta United,États-Unis,39.7837304,-100.445882,MLS
+Atlas,Atlas,Mexique,22.5000485,-100.000037,Primera Clausura
+Atlético Madrid,Atlético Madrid,Espagne,39.3260685,-4.8379791,LaLiga
+Atlético-MG,Atlético-MG,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Atlético-PR,Atlético-PR,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Audax Italiano,Audax Italiano,Chili,-31.7613365,-71.3187697,"Premier League,Primera División Clausura"
+Austin FC,Austin FC,États-Unis,39.7837304,-100.445882,MLS
+Austria Vienne,Austria Vienne,Autriche,47.2,13.2,Bundesliga
+Avaí FC,Avaí FC,Brésil,-10.3333333,-53.2,Premier League
+BATE Borisov,BATE Borisov,Biélorussie,53.4250605,27.6971358,Vysshaya Liga
+BJ Guoan,BJ Guoan,Chine,35.000074,104.999927,"Jia A,Super League"
+BJ Renhe,BJ Renhe,Chine,35.000074,104.999927,Premier League
+BSC Young Boys,BSC Young Boys,Suisse,46.7985624,8.2319736,"Nationalliga A,Super League"
+Banik Ostrava,Banik Ostrava,Tchéquie,49.8167003,15.4749544,Gambrinus Liga
+Barcelona SC,Barcelona SC,Équateur,-1.3397668,-79.3666965,Serie A Segunda Etapa
+Barcelone,Barcelone,Espagne,39.3260685,-4.8379791,LaLiga
+Barcelone B,Barcelone B,Espagne,39.3260685,-4.8379791,LaLiga
+Bari,Bari,Italie,42.6384261,12.674297,Serie A
+Basaksehir,Basaksehir,Turquie,38.9597594,34.9249653,Süper Lig
+Bay. Leverkusen,Bay. Leverkusen,Allemagne,51.0834196,10.4234469,Bundesliga
+Bayern Munich,Bayern Munich,Allemagne,51.0834196,10.4234469,Bundesliga
+Belgrano,Belgrano,Argentine,-34.9964963,-64.9672817,Torneo Clausura
+Benfica,Benfica,Portugal,40.0332629,-7.8896263,"Liga NOS,Premier League"
+Besiktas,Besiktas,Turquie,38.9597594,34.9249653,Süper Lig
+Birmingham,Birmingham,Angleterre,52.5310214,-1.2649062,Premier League
+Blackburn,Blackburn,Angleterre,52.5310214,-1.2649062,Premier League
+Blackpool,Blackpool,Angleterre,52.5310214,-1.2649062,Premier League
+Boavista,Boavista,Portugal,40.0332629,-7.8896263,Liga NOS
+Boca Juniors,Boca Juniors,Argentine,-34.9964963,-64.9672817,"Premier League,Primera División,Superliga,Torneo Clausura"
+Bodø/Glimt,Bodø/Glimt,Norvège,60.5000209,9.0999715,Eliteserien
+Bolton,Bolton,Angleterre,52.5310214,-1.2649062,Premier League
+Bor. Dortmund,Bor. Dortmund,Allemagne,51.0834196,10.4234469,Bundesliga
+Bor. M'gladbach,Bor. M'gladbach,Allemagne,51.0834196,10.4234469,Bundesliga
+Botafogo,Botafogo,Brésil,-10.3333333,-53.2,Série A
+Bournemouth,Bournemouth,Angleterre,52.5310214,-1.2649062,Premier League
+Bradford,Bradford,Angleterre,52.5310214,-1.2649062,Premier League
+Brann,Brann,Norvège,60.5000209,9.0999715,Tippeligaen
+Brentford,Brentford,Angleterre,52.5310214,-1.2649062,Premier League
+Brescia,Brescia,Italie,42.6384261,12.674297,Serie A
+Brighton,Brighton,Angleterre,52.5310214,-1.2649062,Premier League
+Bristol City,Bristol City,Angleterre,52.5310214,-1.2649062,Premier League
+Bristol Rovers,Bristol Rovers,Angleterre,52.5310214,-1.2649062,Premier League
+Bröndby IF,Bröndby IF,Danemark,55.670249,10.3333283,"SAS Ligaen,Superliga,Superligaen"
+Burnley FC,Burnley FC,Angleterre,52.5310214,-1.2649062,Premier League
+Bursaspor,Bursaspor,Turquie,38.9597594,34.9249653,Süper Lig
+Busan I'Cons,Busan I'Cons,Corée du Sud,36.638392,127.6961188,K League 1
+CA Banfield,CA Banfield,Argentine,-34.9964963,-64.9672817,"Superliga,Torneo Clausura"
+CA Cerro,CA Cerro,Uruguay,-32.8755548,-56.0201525,Primera Division Clausura
+CA Colón,CA Colón,Argentine,-34.9964963,-64.9672817,"Premier League,Torneo Clausura"
+CA Osasuna,CA Osasuna,Espagne,39.3260685,-4.8379791,LaLiga
+CA Osasuna Prom,CA Osasuna Prom,Espagne,39.3260685,-4.8379791,LaLiga
+CA Talleres,CA Talleres,Argentine,-34.9964963,-64.9672817,"Copa de la Liga,Superliga"
+CC Yatai,CC Yatai,Chine,35.000074,104.999927,Super League
+CD Cruz Azul,CD Cruz Azul,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura,Primera Verano"
+CD El Nacional,CD El Nacional,Équateur,-1.3397668,-79.3666965,Premier League
+CD Leganés,CD Leganés,Espagne,39.3260685,-4.8379791,LaLiga
+CD Numancia,CD Numancia,Espagne,39.3260685,-4.8379791,LaLiga
+CD Palestino,CD Palestino,Chili,-31.7613365,-71.3187697,Premier League
+CD Teneriffa,CD Teneriffa,Espagne,39.3260685,-4.8379791,LaLiga
+CDUC,CDUC,Chili,-31.7613365,-71.3187697,"Premier League,Primera División Clausura"
+CF Belenenses,CF Belenenses,Portugal,40.0332629,-7.8896263,Premier League
+CF Pachuca,CF Pachuca,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Apertura,Primera División Clausura"
+CFR Cluj,CFR Cluj,Roumanie,45.9852129,24.6859225,Liga 1
+CQ Dangdai Lif.,CQ Dangdai Lif.,Chine,35.000074,104.999927,Super League
+CS Sedan,CS Sedan,France,46.603354,1.8883335,Ligue 1
+CSKA Moscou,CSKA Moscou,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+CSKA Sofia,CSKA Sofia,Bulgarie,42.6073975,25.4856617,"A Group,Premier League"
+Cagliari,Cagliari,Italie,42.6384261,12.674297,Serie A
+Calcio Monza,Calcio Monza,Italie,42.6384261,12.674297,Serie A
+Cardiff,Cardiff,Pays de Galles,52.2928116,-3.73893,Premier League
+Catania Calcio,Catania Calcio,Italie,42.6384261,12.674297,Serie A
+Celta Vigo,Celta Vigo,Espagne,39.3260685,-4.8379791,LaLiga
+Celtic Glasgow,Celtic Glasgow,Écosse,56.7861112,-4.1140518,"Premier League,Premiership"
+Cerro Porteño,Cerro Porteño,Paraguay,-23.3165935,-58.1693445,Premier League
+Cesena,Cesena,Italie,42.6384261,12.674297,Serie A
+Chacarita Jrs,Chacarita Jrs,Argentine,-34.9964963,-64.9672817,Premier League
+Charlton,Charlton,Angleterre,52.5310214,-1.2649062,Premier League
+Chelsea,Chelsea,Angleterre,52.5310214,-1.2649062,Premier League
+Chelsea Res.,Chelsea Res.,Angleterre,52.5310214,-1.2649062,Premier League
+Chiapas FC,Chiapas FC,Mexique,22.5000485,-100.000037,Primera División Clausura
+Chicago Fire,Chicago Fire,États-Unis,39.7837304,-100.445882,MLS
+Chievo Verona,Chievo Verona,Italie,42.6384261,12.674297,Serie A
+Chivas,Chivas,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Cincinnati,Cincinnati,États-Unis,39.7837304,-100.445882,MLS
+Cittadella,Cittadella,Italie,42.6384261,12.674297,Serie A
+Clermont Foot,Clermont Foot,France,46.603354,1.8883335,Ligue 1
+Club Tijuana,Club Tijuana,Mexique,22.5000485,-100.000037,Primera División Clausura
+Cobreloa,Cobreloa,Chili,-31.7613365,-71.3187697,Premier League
+Coimbra-MG,Coimbra-MG,Brésil,-10.3333333,-53.2,Premier League
+Colchester Utd.,Colchester Utd.,Angleterre,52.5310214,-1.2649062,Premier League
+Colo Colo,Colo Colo,Chili,-31.7613365,-71.3187697,"Premier League,Primera División Clausura"
+Como,Como,Italie,42.6384261,12.674297,Serie A
+Corinthians,Corinthians,Brésil,-10.3333333,-53.2,"Premier League,Série A,Série B"
+Coritiba FC,Coritiba FC,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Coventry City,Coventry City,Angleterre,52.5310214,-1.2649062,Premier League
+Crewe Alexandra,Crewe Alexandra,Angleterre,52.5310214,-1.2649062,Premier League
+Cruzeiro,Cruzeiro,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Crystal Palace,Crystal Palace,Angleterre,52.5310214,-1.2649062,Premier League
+DL Aerbin,DL Aerbin,Chine,35.000074,104.999927,"Premier League,Super League"
+DL Pro,DL Pro,Chine,35.000074,104.999927,Super League
+DL Shide,DL Shide,Chine,35.000074,104.999927,Jia A
+DL Yifang,DL Yifang,Chine,35.000074,104.999927,Super League
+Daejeon Citizen,Daejeon Citizen,Corée du Sud,36.638392,127.6961188,K League 1
+Danubio FC,Danubio FC,Uruguay,-32.8755548,-56.0201525,Premier League
+De Graafschap,De Graafschap,Pays-Bas,52.5001698,5.7480821,Eredivisie
+Defensor,Defensor,Uruguay,-32.8755548,-56.0201525,Premier League
+Denizlispor,Denizlispor,Turquie,38.9597594,34.9249653,Süper Lig
+Dep. La Coruña,Dep. La Coruña,Espagne,39.3260685,-4.8379791,LaLiga
+Deportivo Cali,Deportivo Cali,Colombie,4.099917,-72.9088133,"Liga DIMAYOR II,Premier League"
+Deportivo Form.,Deportivo Form.,Espagne,39.3260685,-4.8379791,Premier League
+Derby,Derby,Angleterre,52.5310214,-1.2649062,Premier League
+Desp. Brasil,Desp. Brasil,Brésil,-10.3333333,-53.2,Premier League
+Dijon,Dijon,France,46.603354,1.8883335,Ligue 1
+Dinamo,Dinamo,Roumanie,45.9852129,24.6859225,"Liga 1,Premier League"
+Dinamo Kiev,Dinamo Kiev,Ukraine,49.4871968,31.2718321,"Premier Liga,Vyshcha Liga"
+Dinamo Minsk,Dinamo Minsk,Biélorussie,53.4250605,27.6971358,Vysshaya Liga
+Dinamo Moscou,Dinamo Moscou,Russie,64.6863136,97.7453061,Premier Liga
+Dinamo Zagreb,Dinamo Zagreb,Croatie,45.5643442,17.0118954,"1.HNL,Amicaux,Premier League"
+Djurgarden,Djurgarden,Suède,59.6749712,14.5208584,"Allsvenskan,Premier League"
+Dnipro,Dnipro,Ukraine,49.4871968,31.2718321,"Premier Liga,Vyshcha Liga"
+Dynamo Moscou,Dynamo Moscou,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+E. Frankfurt,E. Frankfurt,Allemagne,51.0834196,10.4234469,Bundesliga
+EA Guingamp,EA Guingamp,France,46.603354,1.8883335,Ligue 1
+EC Bahia,EC Bahia,Brésil,-10.3333333,-53.2,Série A
+EC Vitória,EC Vitória,Brésil,-10.3333333,-53.2,Série A
+ES Sahel,ES Sahel,Tunisie,33.8439408,9.400138,Ligue I Pro
+El Ahly,El Ahly,Égypte,26.2540493,29.2675469,Premier League
+El Masry,El Masry,Égypte,26.2540493,29.2675469,Premier League
+El-Jaish,El-Jaish,Qatar,25.3336984,51.2295295,"Premier League,Stars League"
+Elche CF,Elche CF,Espagne,39.3260685,-4.8379791,LaLiga
+Elfsborg,Elfsborg,Suède,59.6749712,14.5208584,Allsvenskan
+Empoli,Empoli,Italie,42.6384261,12.674297,Serie A
+Energie Cottbus,Energie Cottbus,Allemagne,51.0834196,10.4234469,Bundesliga
+Enppi SC,Enppi SC,Égypte,26.2540493,29.2675469,Premier League
+Eskisehirspor,Eskisehirspor,Turquie,38.9597594,34.9249653,Süper Lig
+Esp. Barcelona,Esp. Barcelona,Espagne,39.3260685,-4.8379791,LaLiga
+Esperance,Esperance,Tunisie,33.8439408,9.400138,Ligue I Pro
+Estudiantes,Estudiantes,Argentine,-34.9964963,-64.9672817,"Premier League,Primera División,Superliga,Torneo Clausura"
+Etoile Rouge,Etoile Rouge,Serbie,44.1534121,20.55144,"Meridian Prva,Meridian Super,Premier League,Super liga"
+Exc. Mouscron,Exc. Mouscron,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Exeter City,Exeter City,Angleterre,52.5310214,-1.2649062,Premier League
+F. Düsseldorf,F. Düsseldorf,Allemagne,51.0834196,10.4234469,Bundesliga
+FC Arsenal,FC Arsenal,Angleterre,52.5310214,-1.2649062,Premier League
+FC Augsburg,FC Augsburg,Allemagne,51.0834196,10.4234469,Bundesliga
+FC Baniyas,FC Baniyas,Émirats Arabes Unis,24.0002488,53.9994829,UAE Pro League
+FC Barcelona,FC Barcelona,Espagne,39.3260685,-4.8379791,Premier League
+FC Barnsley,FC Barnsley,Angleterre,52.5310214,-1.2649062,Premier League
+FC Bayern,FC Bayern,Allemagne,51.0834196,10.4234469,Bundesliga
+FC Bologna,FC Bologna,Italie,42.6384261,12.674297,Serie A
+FC Bruges,FC Bruges,Belgique,50.6402809,4.6667145,Jupiler Pro League
+FC Bâle,FC Bâle,Suisse,46.7985624,8.2319736,"Nationalliga A,Super League"
+FC Cogenhague,FC Cogenhague,Danemark,55.670249,10.3333283,"SAS Ligaen,Superliga,Superligaen,Superligaen Championship round"
+FC Dallas,FC Dallas,États-Unis,39.7837304,-100.445882,MLS
+FC Empoli,FC Empoli,Italie,42.6384261,12.674297,Serie A
+FC Everton,FC Everton,Angleterre,52.5310214,-1.2649062,Premier League
+FC Fulham,FC Fulham,Angleterre,52.5310214,-1.2649062,Premier League
+FC Getafe,FC Getafe,Espagne,39.3260685,-4.8379791,LaLiga
+FC Gillingham,FC Gillingham,Angleterre,52.5310214,-1.2649062,Premier League
+FC Granada,FC Granada,Espagne,39.3260685,-4.8379791,LaLiga
+FC Groningen,FC Groningen,Pays-Bas,52.5001698,5.7480821,Eredivisie
+FC Istres,FC Istres,France,46.603354,1.8883335,Ligue 1
+FC Lahti,FC Lahti,Finlande,63.2467777,25.9209164,Veikkausliiga
+FC Liverpool,FC Liverpool,Angleterre,52.5310214,-1.2649062,Premier League
+FC Lorient,FC Lorient,France,46.603354,1.8883335,Ligue 1
+FC Lugano,FC Lugano,Suisse,46.7985624,8.2319736,Auf-/Abstiegsrunde NLA/NLB
+FC Metz,FC Metz,France,46.603354,1.8883335,Ligue 1
+FC Midtjylland,FC Midtjylland,Danemark,55.670249,10.3333283,"SAS Ligaen,Superligaen,Superligaen Championship round"
+FC Moscou,FC Moscou,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+FC Nantes,FC Nantes,France,46.603354,1.8883335,Ligue 1
+FC Porto,FC Porto,Portugal,40.0332629,-7.8896263,"Liga NOS,Premier League"
+FC Porto B,FC Porto B,Portugal,40.0332629,-7.8896263,Liga NOS
+FC Portsmouth,FC Portsmouth,Angleterre,52.5310214,-1.2649062,Premier League
+FC Schalke 04,FC Schalke 04,Allemagne,51.0834196,10.4234469,Bundesliga
+FC Seoul,FC Seoul,Corée du Sud,36.638392,127.6961188,"K League - 2nd Stage,K League 1"
+FC Sevilla,FC Sevilla,Espagne,39.3260685,-4.8379791,LaLiga
+FC Sheriff,FC Sheriff,Moldavie,47.2879608,28.5670941,Premier League
+FC Sion,FC Sion,Suisse,46.7985624,8.2319736,Super League
+FC Sochaux,FC Sochaux,France,46.603354,1.8883335,Ligue 1
+FC Southampton,FC Southampton,Angleterre,52.5310214,-1.2649062,Premier League
+FC St. Gallen,FC St. Gallen,Suisse,46.7985624,8.2319736,Nationalliga A
+FC São Paulo,FC São Paulo,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+FC Twente,FC Twente,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+FC Utrecht,FC Utrecht,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+FC Valencia,FC Valencia,Espagne,39.3260685,-4.8379791,LaLiga
+FC Zürich,FC Zürich,Suisse,46.7985624,8.2319736,"Nationalliga A,Super League"
+FCM Bacau,FCM Bacau,Roumanie,45.9852129,24.6859225,Liga 1
+FCSB,FCSB,Roumanie,45.9852129,24.6859225,Liga 1 - Championship group
+FK Lyn,FK Lyn,Norvège,60.5000209,9.0999715,Tippeligaen
+FK Obilic,FK Obilic,Serbie,44.1534121,20.55144,Premier League
+FK Teplice,FK Teplice,Tchéquie,49.8167003,15.4749544,Gambrinus Liga
+Famalicão,Famalicão,Portugal,40.0332629,-7.8896263,Liga NOS
+Fenerbahce,Fenerbahce,Turquie,38.9597594,34.9249653,Süper Lig
+Ferencváros,Ferencváros,Hongrie,47.1817585,19.5060937,NB I.
+Feyenoord,Feyenoord,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+Figueirense FC,Figueirense FC,Brésil,-10.3333333,-53.2,Série A
+Fiorentina,Fiorentina,Italie,42.6384261,12.674297,Serie A
+Flamengo,Flamengo,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Florentia,Florentia,Italie,42.6384261,12.674297,"Premier League,Serie A"
+Fluminense,Fluminense,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+G. Bordeaux,G. Bordeaux,France,46.603354,1.8883335,Ligue 1
+GZ Evergrande,GZ Evergrande,Chine,35.000074,104.999927,Super League
+GZ R&F,GZ R&F,Chine,35.000074,104.999927,Super League
+GZ Renhe,GZ Renhe,Chine,35.000074,104.999927,Super League
+Galatasaray,Galatasaray,Turquie,38.9597594,34.9249653,Süper Lig
+Gamba Osaka,Gamba Osaka,Japon,36.5748441,139.2394179,J.League Div.1
+Gaziantepspor,Gaziantepspor,Turquie,38.9597594,34.9249653,Süper Lig
+Genclerbirligi,Genclerbirligi,Turquie,38.9597594,34.9249653,Süper Lig
+Genoa,Genoa,Italie,42.6384261,12.674297,Serie A
+Germ. Beerschot,Germ. Beerschot,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Gimnasia,Gimnasia,Argentine,-34.9964963,-64.9672817,"Premier League,Torneo Clausura"
+Girona FC,Girona FC,Espagne,39.3260685,-4.8379791,LaLiga
+Glasgow Rangers,Glasgow Rangers,Écosse,56.7861112,-4.1140518,"Premier League,Premiership"
+Godoy Cruz,Godoy Cruz,Argentine,-34.9964963,-64.9672817,Torneo Clausura
+Goiás EC,Goiás EC,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Grasshoppers,Grasshoppers,Suisse,46.7985624,8.2319736,"Nationalliga A,Super League"
+Grodzisk,Grodzisk,Pologne,52.215933,19.134422,Idea Ekstraklasa
+Grosseto,Grosseto,Italie,42.6384261,12.674297,Serie A
+Grêmio,Grêmio,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Grêmio B,Grêmio B,Brésil,-10.3333333,-53.2,Premier League
+GuaZ FC,GuaZ FC,Chine,35.000074,104.999927,Super League
+Guarani,Guarani,Brésil,-10.3333333,-53.2,Premier League
+Guimarães B,Guimarães B,Portugal,40.0332629,-7.8896263,Premier League
+HB CFFC,HB CFFC,Chine,35.000074,104.999927,Super League
+HN Jianye,HN Jianye,Chine,35.000074,104.999927,Super League
+HNK Rijeka,HNK Rijeka,Croatie,45.5643442,17.0118954,1.HNL
+HZ Greentown,HZ Greentown,Chine,35.000074,104.999927,"Premier League,Super League"
+Hajduk Split,Hajduk Split,Croatie,45.5643442,17.0118954,"1.HNL,Premier League"
+Hamburger SV,Hamburger SV,Allemagne,51.0834196,10.4234469,Bundesliga
+Hamilton Acad.,Hamilton Acad.,Écosse,56.7861112,-4.1140518,Premiership
+Hannover 96,Hannover 96,Allemagne,51.0834196,10.4234469,Bundesliga
+Hansa Rostock,Hansa Rostock,Allemagne,51.0834196,10.4234469,Bundesliga
+Hatayspor,Hatayspor,Turquie,38.9597594,34.9249653,Süper Lig
+Heart of Midl.,Heart of Midl.,Écosse,56.7861112,-4.1140518,"Premier League,Premiership"
+Heerenveen,Heerenveen,Pays-Bas,52.5001698,5.7480821,Eredivisie
+Hellas Verona,Hellas Verona,Italie,42.6384261,12.674297,Serie A
+Helsingborg,Helsingborg,Suède,59.6749712,14.5208584,"Allsvenskan,Premier League"
+Hertha BSC,Hertha BSC,Allemagne,51.0834196,10.4234469,Bundesliga
+Hibernian FC,Hibernian FC,Écosse,56.7861112,-4.1140518,"Premier League,Premiership"
+Hilal,Hilal,Arabie Saoudite,25.6242618,42.3528328,"Premier League,Professional League"
+Huddersfield,Huddersfield,Angleterre,52.5310214,-1.2649062,Premier League
+Hull City,Hull City,Angleterre,52.5310214,-1.2649062,Premier League
+Huracán,Huracán,Argentine,-34.9964963,-64.9672817,"Primera División,Superliga,Torneo Clausura"
+Hércules CF,Hércules CF,Espagne,39.3260685,-4.8379791,LaLiga
+IFK Göteborg,IFK Göteborg,Suède,59.6749712,14.5208584,Allsvenskan
+Indep. Medellín,Indep. Medellín,Colombie,4.099917,-72.9088133,Premier League
+Independiente,Independiente,Équateur,-1.3397668,-64.9672817,"Premier League,Serie A Segunda Etapa,Superliga,Torneo Clausura"
+Instituto AC,Instituto AC,Argentine,-34.9964963,-64.9672817,Primera B
+Inter,Inter,Italie,42.6384261,12.674297,Serie A
+Inter Bratislava,Inter Bratislava,Slovaquie,48.7411522,19.4528646,Premier League
+Inter Formation,Inter Formation,Italie,42.6384261,12.674297,Premier League
+Inter Miami CF,Inter Miami CF,États-Unis,39.7837304,-100.445882,MLS
+Internacional,Internacional,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Ipswich Town,Ipswich Town,Angleterre,52.5310214,-1.2649062,Premier League
+Iraklis,Iraklis,Grèce,38.9953683,21.9877132,A' Ethniki
+Iraty SC,Iraty SC,Brésil,-10.3333333,-53.2,Premier League
+Istanbulspor,Istanbulspor,Turquie,38.9597594,34.9249653,Süper Lig
+Ittihad,Ittihad,Arabie Saoudite,25.6242618,42.3528328,"Premier League,Professional League"
+Ituano,Ituano,Brésil,-10.3333333,-53.2,Premier League
+JEF Utd. Chiba,JEF Utd. Chiba,Japon,36.5748441,139.2394179,J.League Div.1
+JS Guoxin Sainty,JS Guoxin Sainty,Chine,35.000074,104.999927,Super League
+JS Sainty,JS Sainty,Chine,35.000074,104.999927,Super League
+JS Suning,JS Suning,Chine,35.000074,104.999927,Super League
+Jaguares,Jaguares,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Jeonbuk Hyundai,Jeonbuk Hyundai,Corée du Sud,36.638392,127.6961188,K League 1
+Juventude,Juventude,Brésil,-10.3333333,-53.2,Série A
+Juventus,Juventus,Italie,42.6384261,12.674297,Serie A
+Juventus Turin,Juventus Turin,Italie,42.6384261,12.674297,Serie A
+KAS Eupen,KAS Eupen,Belgique,50.6402809,4.6667145,Jupiler Pro League
+KRC Genk,KRC Genk,Belgique,50.6402809,4.6667145,Jupiler Pro League
+KS Samara,KS Samara,Russie,64.6863136,97.7453061,Premier Liga
+KSC Lokeren,KSC Lokeren,Belgique,50.6402809,4.6667145,Jupiler Pro League
+KSK Beveren,KSK Beveren,Belgique,50.6402809,4.6667145,Jupiler Pro League
+KV Kortrijk,KV Kortrijk,Belgique,50.6402809,4.6667145,Jupiler Pro League
+KV Mechelen,KV Mechelen,Belgique,50.6402809,4.6667145,"Jupiler Pro League,Proximus League"
+KV Oostende,KV Oostende,Belgique,50.6402809,4.6667145,Jupiler Pro League
+KVC Westerlo,KVC Westerlo,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Kalmar FF,Kalmar FF,Suède,59.6749712,14.5208584,Allsvenskan
+Karabükspor,Karabükspor,Turquie,38.9597594,34.9249653,Süper Lig
+Karlsruher SC,Karlsruher SC,Allemagne,51.0834196,10.4234469,Bundesliga
+Karpaty,Karpaty,Ukraine,49.4871968,31.2718321,Premier League
+Kashima Antlers,Kashima Antlers,Japon,36.5748441,139.2394179,"J.League Div.1,J1 - 2nd Stage"
+Kashiwa Reysol,Kashiwa Reysol,Japon,36.5748441,139.2394179,"J.League Div.1,J1 - 2nd Stage,J1 League"
+Kasimpasa,Kasimpasa,Turquie,38.9597594,34.9249653,Süper Lig
+Kawasaki Front.,Kawasaki Front.,Japon,36.5748441,139.2394179,J.League Div.2
+Kayserispor,Kayserispor,Turquie,38.9597594,34.9249653,Süper Lig
+Konyaspor,Konyaspor,Turquie,38.9597594,34.9249653,Süper Lig
+Krasnodar,Krasnodar,Russie,64.6863136,97.7453061,Premier Liga
+Kuban Krasnodar,Kuban Krasnodar,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+Kyoto P. Sanga,Kyoto P. Sanga,Japon,36.5748441,139.2394179,J1 - 2nd Stage
+Kyoto Sanga,Kyoto Sanga,Japon,36.5748441,139.2394179,J.League Div.1
+LA Galaxy,LA Galaxy,États-Unis,39.7837304,-100.445882,MLS
+LDU Quito,LDU Quito,Équateur,-1.3397668,-79.3666965,Premier League
+LOSC Lille,LOSC Lille,France,46.603354,1.8883335,Ligue 1
+La Gantoise,La Gantoise,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Lanús,Lanús,Argentine,-34.9964963,-64.9672817,"Copa de la Liga,Premier League,Primera División,Superliga,Torneo Clausura"
+Lazio Rome,Lazio Rome,Italie,42.6384261,12.674297,Serie A
+Le Mans UC 72,Le Mans UC 72,France,46.603354,1.8883335,Ligue 1
+Lecce,Lecce,Italie,42.6384261,12.674297,Serie A
+Lech Poznan,Lech Poznan,Pologne,52.215933,19.134422,Ekstraklasa
+Leeds United,Leeds United,Angleterre,52.5310214,-1.2649062,Premier League
+Legia Varsovie,Legia Varsovie,Pologne,52.215933,19.134422,Ekstraklasa
+Leicester City,Leicester City,Angleterre,52.5310214,-1.2649062,Premier League
+Lekhwiya,Lekhwiya,Qatar,25.3336984,51.2295295,"Premier League,Stars League"
+Levski Sofia,Levski Sofia,Bulgarie,42.6073975,25.4856617,Premier League
+León,León,Mexique,22.5000485,-100.000037,Primera División Clausura
+Liaoning FC,Liaoning FC,Chine,35.000074,104.999927,Super League
+Lierse SK,Lierse SK,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Lillestrøm SK,Lillestrøm SK,Norvège,60.5000209,9.0999715,Tippeligaen
+Livingston FC,Livingston FC,Écosse,56.7861112,-4.1140518,Premier League
+Lok. Plovdiv,Lok. Plovdiv,Bulgarie,42.6073975,25.4856617,A Group
+Loko Moscou,Loko Moscou,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+Los Angeles FC,Los Angeles FC,États-Unis,39.7837304,-100.445882,MLS
+Lovech,Lovech,Bulgarie,42.6073975,25.4856617,Premier League
+Ludogorets,Ludogorets,Bulgarie,42.6073975,25.4856617,Efbet liga - Championship gr.
+Luton,Luton,Angleterre,52.5310214,-1.2649062,Premier League
+M. Tel Aviv,M. Tel Aviv,Israël,31.5313113,34.8667654,Ligat ha'Al
+MK Dons,MK Dons,Angleterre,52.5310214,-1.2649062,Premier League
+Maccabi Haifa,Maccabi Haifa,Israël,31.5313113,34.8667654,Ligat ha'Al
+Malatyaspor,Malatyaspor,Turquie,38.9597594,34.9249653,Süper Lig
+Maldonado,Maldonado,Uruguay,-32.8755548,-56.0201525,"Liga de Ascenso,Premier League,Segunda División - Segunda Fase"
+Malmö FF,Malmö FF,Suède,59.6749712,14.5208584,"Allsvenskan,Premier League"
+Man City,Man City,Angleterre,52.5310214,-1.2649062,Premier League
+Man Utd U18,Man Utd U18,Angleterre,52.5310214,-1.2649062,Premier League
+Manchester City,Manchester City,Angleterre,52.5310214,-1.2649062,Premier League
+Manchester Utd.,Manchester Utd.,Angleterre,52.5310214,-1.2649062,Premier League
+Manisaspor,Manisaspor,Turquie,38.9597594,34.9249653,Süper Lig
+Marseille,Marseille,France,46.603354,1.8883335,Ligue 1
+Marseille B,Marseille B,France,46.603354,1.8883335,Ligue 1
+Marítimo,Marítimo,Portugal,40.0332629,-7.8896263,Liga NOS
+Metalist,Metalist,Ukraine,49.4871968,31.2718321,Premier Liga
+Metalurg D.,Metalurg D.,Ukraine,49.4871968,31.2718321,"Premier Liga,Vyshcha Liga"
+Metalurg Z.,Metalurg Z.,Ukraine,49.4871968,31.2718321,Premier Liga
+MetroStars,MetroStars,États-Unis,39.7837304,-100.445882,MLS
+Middlesbrough,Middlesbrough,Angleterre,52.5310214,-1.2649062,Premier League
+Milan,Milan,Italie,42.6384261,12.674297,Serie A
+Millwall,Millwall,Angleterre,52.5310214,-1.2649062,Premier League
+Modena,Modena,Italie,42.6384261,12.674297,Serie A
+Molde,Molde,Norvège,60.5000209,9.0999715,"Eliteserien,Tippeligaen"
+Monarcas Morelia,Monarcas Morelia,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Monterrey,Monterrey,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Apertura,Primera División Clausura"
+Montpellier,Montpellier,France,46.603354,1.8883335,Ligue 1
+Motherwell FC,Motherwell FC,Écosse,56.7861112,-4.1140518,Premiership
+Málaga CF,Málaga CF,Espagne,39.3260685,-4.8379791,LaLiga
+NK Olimpija,NK Olimpija,Slovénie,46.14903455,14.6263257533406,Prva Liga
+NK Zagreb,NK Zagreb,Croatie,45.5643442,17.0118954,Premier League
+NYCFC,NYCFC,États-Unis,39.7837304,-100.445882,MLS
+Nacional,Nacional,Uruguay,40.0332629,-7.8896263,"Liga NOS,Premier League,Primera Division Clausura"
+Nagoya Grampus,Nagoya Grampus,Japon,36.5748441,139.2394179,"J.League Div.1,J1 League"
+Napoli,Napoli,Italie,42.6384261,12.674297,Serie A
+Nashville SC,Nashville SC,États-Unis,39.7837304,-100.445882,MLS
+Necaxa,Necaxa,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura,Primera Verano"
+Newcastle Utd.,Newcastle Utd.,Angleterre,52.5310214,-1.2649062,Premier League
+Newell's,Newell's,Argentine,-34.9964963,-64.9672817,"Premier League,Torneo Clausura"
+Nordsjaelland,Nordsjaelland,Danemark,55.670249,10.3333283,"Superliga,Superligaen"
+Norrköping,Norrköping,Suède,59.6749712,14.5208584,Allsvenskan
+Norwich,Norwich,Angleterre,52.5310214,-1.2649062,Premier League
+Nottm Forest,Nottm Forest,Angleterre,52.5310214,-1.2649062,Premier League
+Novara Calcio,Novara Calcio,Italie,42.6384261,12.674297,Serie A
+Nîmes Olympique,Nîmes Olympique,France,46.603354,1.8883335,Ligue 1
+OFK Beograd,OFK Beograd,Serbie,44.1534121,20.55144,"Meridian Prva,Premier League"
+OGC Nice,OGC Nice,France,46.603354,1.8883335,Ligue 1
+OH Leuven,OH Leuven,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Odense BK,Odense BK,Danemark,55.670249,10.3333283,"Faxe Kondi Liga,SAS Ligaen"
+Ol. Lyonnais,Ol. Lyonnais,France,46.603354,1.8883335,Ligue 1
+Olimpia,Olimpia,Paraguay,-23.3165935,-58.1693445,Premier League
+Olymp. Pirée,Olymp. Pirée,Grèce,38.9953683,21.9877132,"A' Ethniki,Super League,Super League 1"
+Olympique Lyon,Olympique Lyon,France,46.603354,1.8883335,Premier League
+Once Caldas,Once Caldas,Colombie,4.099917,-72.9088133,"Liga Postobón II,Premier League"
+Orlando Pirates,Orlando Pirates,Afrique du Sud,-28.8166236,24.991639,Castle PSL
+Osmanlispor,Osmanlispor,Turquie,38.9597594,34.9249653,Süper Lig
+PAOK Saloniki,PAOK Saloniki,Grèce,38.9953683,21.9877132,"A' Ethniki,Super League,Super League 1"
+PSV Eindhoven,PSV Eindhoven,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+Padova,Padova,Italie,42.6384261,12.674297,Serie A
+Palermo,Palermo,Italie,42.6384261,12.674297,Serie A
+Palmeiras,Palmeiras,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Panathinaikos,Panathinaikos,Grèce,38.9953683,21.9877132,"A' Ethniki,Super League"
+Panionios,Panionios,Grèce,38.9953683,21.9877132,A' Ethniki
+Paraná,Paraná,Brésil,-10.3333333,-53.2,"Série A,Série B"
+Paris SG,Paris SG,France,46.603354,1.8883335,Ligue 1
+Paris SG B,Paris SG B,France,46.603354,1.8883335,Premier League
+Parma,Parma,Italie,42.6384261,12.674297,Serie A
+Partizan,Partizan,Serbie,44.1534121,20.55144,"Amicaux,Jelen SuperLiga,Meridian Prva,Premier League,Super liga"
+Paços Ferreira,Paços Ferreira,Portugal,40.0332629,-7.8896263,Liga NOS
+Perugia,Perugia,Italie,42.6384261,12.674297,Serie A
+Pescara,Pescara,Italie,42.6384261,12.674297,Serie A
+Peterborough,Peterborough,Angleterre,52.5310214,-1.2649062,Premier League
+Peñarol,Peñarol,Uruguay,-32.8755548,-56.0201525,"Premier League,Primera Division Clausura"
+Philadelphia,Philadelphia,États-Unis,39.7837304,-100.445882,MLS
+Piacenza,Piacenza,Italie,42.6384261,12.674297,Serie A
+Piroozi FC,Piroozi FC,Iran,32.6475314,54.5643516,Persian Gulf Pro League
+Pohang Steelers,Pohang Steelers,Corée du Sud,36.638392,127.6961188,K League 1
+Pol. Varsovie,Pol. Varsovie,Pologne,52.215933,19.134422,Ekstraklasa
+Ponte Preta,Ponte Preta,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Portimonense,Portimonense,Portugal,40.0332629,-7.8896263,Liga NOS
+Portuguesa,Portuguesa,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Preston NE,Preston NE,Angleterre,52.5310214,-1.2649062,Premier League
+Pyramids FC,Pyramids FC,Égypte,26.2540493,29.2675469,Premier League
+QD Jonoon,QD Jonoon,Chine,35.000074,104.999927,Super League
+QPR,QPR,Angleterre,52.5310214,-1.2649062,Premier League
+Querétaro FC,Querétaro FC,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Quilmes,Quilmes,Argentine,-34.9964963,-64.9672817,Torneo Clausura
+R. Strasbourg,R. Strasbourg,France,46.603354,1.8883335,Ligue 1
+RB Bragantino,RB Bragantino,Brésil,-10.3333333,-53.2,Série A
+RB Leipzig,RB Leipzig,Allemagne,51.0834196,10.4234469,Bundesliga
+RB Salzbourg,RB Salzbourg,Autriche,47.2,13.2,Bundesliga
+RC Lens,RC Lens,France,46.603354,1.8883335,Ligue 1
+RCD Mallorca,RCD Mallorca,Espagne,39.3260685,-4.8379791,LaLiga
+RKC Waalwijk,RKC Waalwijk,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+RNK Split,RNK Split,Croatie,45.5643442,17.0118954,1.HNL
+RSC Anderlecht,RSC Anderlecht,Belgique,50.6402809,4.6667145,Jupiler Pro League
+RSC Anderlecht U19,RSC Anderlecht U19,Belgique,50.6402809,4.6667145,Premier League
+RSC Charleroi,RSC Charleroi,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Racing,Racing,Espagne,39.3260685,-4.8379791,LaLiga
+Racing Club,Racing Club,Argentine,-34.9964963,-64.9672817,"Copa de la Liga,Premier League,Primera División,Superliga,Torneo Clausura,Transición"
+Rad Belgrad,Rad Belgrad,Serbie,44.1534121,20.55144,Premier League
+Rakow,Rakow,Pologne,52.215933,19.134422,Ekstraklasa
+Rapid Bucarest,Rapid Bucarest,Roumanie,45.9852129,24.6859225,Liga 1
+Rapid Vienne,Rapid Vienne,Autriche,47.2,13.2,Bundesliga
+Rayo Vallecano,Rayo Vallecano,Espagne,39.3260685,-4.8379791,LaLiga
+Reading,Reading,Angleterre,52.5310214,-1.2649062,Premier League
+Real Betis,Real Betis,Espagne,39.3260685,-4.8379791,LaLiga
+Real Madrid,Real Madrid,Espagne,39.3260685,-4.8379791,"LaLiga,Premier League"
+Real Murcia,Real Murcia,Espagne,39.3260685,-4.8379791,LaLiga
+Real Oviedo,Real Oviedo,Espagne,39.3260685,-4.8379791,LaLiga
+Real Sociedad,Real Sociedad,Espagne,39.3260685,-4.8379791,LaLiga
+Real Valladolid,Real Valladolid,Espagne,39.3260685,-4.8379791,LaLiga
+Real Zaragoza,Real Zaragoza,Espagne,39.3260685,-4.8379791,LaLiga
+Recr. Huelva,Recr. Huelva,Espagne,39.3260685,-4.8379791,LaLiga
+Red Bulls,Red Bulls,États-Unis,39.7837304,-100.445882,MLS
+Reggina,Reggina,Italie,42.6384261,12.674297,Serie A
+Rennes,Rennes,France,46.603354,1.8883335,Ligue 1
+Rentistas,Rentistas,Uruguay,-32.8755548,-56.0201525,Primera Division Clausura
+Revolution,Revolution,États-Unis,39.7837304,-100.445882,MLS
+Rimini,Rimini,Italie,42.6384261,12.674297,Serie A
+Rio Ave FC,Rio Ave FC,Portugal,40.0332629,-7.8896263,Liga NOS
+River Plate,River Plate,Argentine,-34.9964963,-64.9672817,"Copa Maradona,Copa de la Liga,Premier League,Primera B,Primera División,Superliga,Torneo Clausura,Transición"
+Roda JC,Roda JC,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+Rosario Central,Rosario Central,Argentine,-34.9964963,-64.9672817,"Premier League,Primera División,Torneo Clausura"
+Rosenborg,Rosenborg,Norvège,60.5000209,9.0999715,Tippeligaen
+Rostov,Rostov,Russie,64.6863136,97.7453061,Premier Liga
+Rotherham,Rotherham,Angleterre,52.5310214,-1.2649062,Premier League
+Rotor Volgograd,Rotor Volgograd,Russie,64.6863136,97.7453061,Premier Liga
+Roubine Kazan,Roubine Kazan,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+Royal Antwerp,Royal Antwerp,Belgique,50.6402809,4.6667145,Jupiler Pro League
+SC Bastia,SC Bastia,France,46.603354,1.8883335,Ligue 1
+SC Braga,SC Braga,Portugal,40.0332629,-7.8896263,Liga NOS
+SC Fribourg,SC Fribourg,Allemagne,51.0834196,10.4234469,Bundesliga
+SCO Angers,SCO Angers,France,46.603354,1.8883335,Ligue 1
+SD Compostela,SD Compostela,Espagne,39.3260685,-4.8379791,LaLiga
+SD Eibar,SD Eibar,Espagne,39.3260685,-4.8379791,LaLiga
+SD Huesca,SD Huesca,Espagne,39.3260685,-4.8379791,LaLiga
+SD Luneng,SD Luneng,Chine,35.000074,104.999927,Super League
+SH COSCO Sanlin,SH COSCO Sanlin,Chine,35.000074,104.999927,Jia A
+SH SIPG,SH SIPG,Chine,35.000074,104.999927,Super League
+SH Shenhua,SH Shenhua,Chine,35.000074,104.999927,Super League
+SH Shenhua SVA,SH Shenhua SVA,Chine,35.000074,104.999927,Jia A
+SH Shenxin,SH Shenxin,Chine,35.000074,104.999927,Premier League
+SM Caen,SM Caen,France,46.603354,1.8883335,Ligue 1
+SPAL,SPAL,Italie,42.6384261,12.674297,Serie A
+SZ FC,SZ FC,Chine,35.000074,104.999927,"Premier League,Super League"
+Saint-Étienne,Saint-Étienne,France,46.603354,1.8883335,Ligue 1
+Salernitana,Salernitana,Italie,42.6384261,12.674297,Serie A
+Sampdoria,Sampdoria,Italie,42.6384261,12.674297,Serie A
+Samsunspor,Samsunspor,Turquie,38.9597594,34.9249653,Süper Lig
+San Lorenzo,San Lorenzo,Argentine,-34.9964963,-64.9672817,"Copa de la Liga,Premier League,Primera División,Torneo Clausura"
+Santos FC,Santos FC,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+Santos Laguna,Santos Laguna,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Sassuolo,Sassuolo,Italie,42.6384261,12.674297,Serie A
+Saturn,Saturn,Russie,64.6863136,97.7453061,Premier Liga
+Seongnam Ilhwa,Seongnam Ilhwa,Corée du Sud,36.638392,127.6961188,K League 1
+Servette FC,Servette FC,Suisse,46.7985624,8.2319736,"1.Liga Gruppe 1,Nationalliga A,Super League"
+Shabab,Shabab,Arabie Saoudite,25.6242618,42.3528328,Professional League
+Shakhtar D.,Shakhtar D.,Ukraine,49.4871968,31.2718321,"Premier Liga,Vyshcha Liga"
+Sharjah FC,Sharjah FC,Émirats Arabes Unis,24.0002488,53.9994829,UAE Pro League
+Sheff Utd,Sheff Utd,Angleterre,52.5310214,-1.2649062,Premier League
+Sheff Wed,Sheff Wed,Angleterre,52.5310214,-1.2649062,Premier League
+Siena,Siena,Italie,42.6384261,12.674297,Serie A
+Sigma Olomouc,Sigma Olomouc,Tchéquie,49.8167003,15.4749544,Gambrinus Liga
+Siirt Jetpa,Siirt Jetpa,Turquie,38.9597594,34.9249653,Süper Lig
+Skoda Xanthi,Skoda Xanthi,Grèce,38.9953683,21.9877132,A' Ethniki
+Skonto,Skonto,Lettonie,56.8406494,24.7537645,"Premier League,Virsliga"
+Slavia Prague,Slavia Prague,Tchéquie,49.8167003,15.4749544,"Fortuna Liga,Fortuna Liga Meisterrunde,Gambrinus Liga"
+Slovan Liberec,Slovan Liberec,Tchéquie,49.8167003,15.4749544,Gambrinus Liga
+Sochi,Sochi,Russie,64.6863136,97.7453061,Premier Liga
+Sounders FC,Sounders FC,États-Unis,39.7837304,-100.445882,MLS
+Sparta Prague,Sparta Prague,Tchéquie,49.8167003,15.4749544,"Fortuna Liga Meisterrunde,Gambrinus Liga,ePojisteni.cz Li"
+Sparta R.,Sparta R.,Pays-Bas,52.5001698,5.7480821,Eredivisie
+Spartak Moscou,Spartak Moscou,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+Spartak V-kavkaz,Spartak V-kavkaz,Russie,64.6863136,97.7453061,Premier Liga
+Spezia Calcio,Spezia Calcio,Italie,42.6384261,12.674297,Serie A
+Sporting CP,Sporting CP,Portugal,40.0332629,-7.8896263,"Liga NOS,Premier League"
+Sporting Gijón,Sporting Gijón,Espagne,39.3260685,-4.8379791,LaLiga
+Sporting KC,Sporting KC,États-Unis,39.7837304,-100.445882,MLS
+Sporting U19,Sporting U19,Portugal,40.0332629,-7.8896263,Premier League
+Stabæk Fotball,Stabæk Fotball,Norvège,60.5000209,9.0999715,"Adeccoligaen,Tippeligaen"
+Stade Brestois,Stade Brestois,France,46.603354,1.8883335,Ligue 1
+Stade Reims,Stade Reims,France,46.603354,1.8883335,Ligue 1
+Standard Liège,Standard Liège,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Steaua Bukarest,Steaua Bukarest,Roumanie,45.9852129,24.6859225,"Liga 1,Liga 1 - Championship group"
+Stoke City,Stoke City,Angleterre,52.5310214,-1.2649062,Premier League
+Sturm Graz,Sturm Graz,Autriche,47.2,13.2,Bundesliga
+Suwon Bluewings,Suwon Bluewings,Corée du Sud,36.638392,127.6961188,"K League - 2nd Stage,K League 1"
+Swansea City,Swansea City,Pays de Galles,52.2928116,-3.73893,Premier League
+São Caetano,São Caetano,Brésil,-10.3333333,-53.2,"Premier League,Série A"
+TJ Jinmen Tiger,TJ Jinmen Tiger,Chine,35.000074,104.999927,Super League
+TJ Quanjian,TJ Quanjian,Chine,35.000074,104.999927,"Premier League,Super League"
+TJ Teda,TJ Teda,Chine,35.000074,104.999927,Super League
+TJ Tianhai,TJ Tianhai,Chine,35.000074,104.999927,Super League
+TSG Hoffenheim,TSG Hoffenheim,Allemagne,51.0834196,10.4234469,Bundesliga
+Taranto,Taranto,Italie,42.6384261,12.674297,Serie A
+Tecos,Tecos,Mexique,22.5000485,-100.000037,Ascenso MX Cl.
+Terek Grozny,Terek Grozny,Russie,64.6863136,97.7453061,Premier League
+Ternana,Ternana,Italie,42.6384261,12.674297,Serie A
+Tiburones Rojos,Tiburones Rojos,Mexique,22.5000485,-100.000037,Primera Clausura
+Tigre,Tigre,Argentine,-34.9964963,-64.9672817,Torneo Clausura
+Tigres UANL,Tigres UANL,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Timbers,Timbers,États-Unis,39.7837304,-100.445882,MLS
+Tokyo Verdy,Tokyo Verdy,Japon,36.5748441,139.2394179,"J.League Div.1,J.League Div.2"
+Toluca,Toluca,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Tom Tomsk,Tom Tomsk,Russie,64.6863136,97.7453061,Premier Liga
+Tombense,Tombense,Brésil,-10.3333333,-53.2,"Premier League,Série C"
+Torino,Torino,Italie,42.6384261,12.674297,Serie A
+Toronto FC,Toronto FC,Canada,61.0666922,-107.991707,MLS
+Torpedo Moscou,Torpedo Moscou,Russie,64.6863136,97.7453061,Premier Liga
+Tottenham,Tottenham,Angleterre,52.5310214,-1.2649062,Premier League
+Toulouse,Toulouse,France,46.603354,1.8883335,Ligue 1
+Trabzonspor,Trabzonspor,Turquie,38.9597594,34.9249653,Süper Lig
+Tranmere Rovers,Tranmere Rovers,Angleterre,52.5310214,-1.2649062,Premier League
+Treviso,Treviso,Italie,42.6384261,12.674297,Serie A
+Triestina,Triestina,Italie,42.6384261,12.674297,Serie A
+Tromsø IL,Tromsø IL,Norvège,60.5000209,9.0999715,Tippeligaen
+Troyes,Troyes,France,46.603354,1.8883335,Ligue 1
+Três Passos,Três Passos,Brésil,-10.3333333,-53.2,Premier League
+U. de Chile,U. de Chile,Chili,-31.7613365,-71.3187697,"Premier League,Primera División Clausura"
+UC AlbinoLeffe,UC AlbinoLeffe,Italie,42.6384261,12.674297,Serie A
+UD Almería,UD Almería,Espagne,39.3260685,-4.8379791,LaLiga
+UD Las Palmas,UD Las Palmas,Espagne,39.3260685,-4.8379791,LaLiga
+UD Leiria,UD Leiria,Portugal,40.0332629,-7.8896263,Liga NOS
+UD Levante,UD Levante,Espagne,39.3260685,-4.8379791,LaLiga
+UD Salamanca,UD Salamanca,Espagne,39.3260685,-4.8379791,LaLiga
+UNAM Pumas,UNAM Pumas,Mexique,22.5000485,-100.000037,"Primera Clausura,Primera División Clausura"
+Udinese,Udinese,Italie,42.6384261,12.674297,Serie A
+Ulsan Hyundai,Ulsan Hyundai,Corée du Sud,36.638392,127.6961188,"K League - 2nd Stage,K League 1"
+Umm Salal SC,Umm Salal SC,Qatar,25.3336984,51.2295295,Premier League
+Union Berlin,Union Berlin,Allemagne,51.0834196,10.4234469,Bundesliga
+Univ. Craiova,Univ. Craiova,Roumanie,45.9852129,24.6859225,"Liga 1,Liga 1 - Championship group"
+Uralan,Uralan,Russie,64.6863136,97.7453061,Premier Liga
+Urawa Reds,Urawa Reds,Japon,36.5748441,139.2394179,"J.League Div.1,J1 - 2nd Stage"
+VVV-Venlo,VVV-Venlo,Pays-Bas,52.5001698,5.7480821,Eredivisie
+Valencia CF,Valencia CF,Espagne,39.3260685,-4.8379791,LaLiga
+Valenciennes FC,Valenciennes FC,France,46.603354,1.8883335,Ligue 1
+Vancouver,Vancouver,Canada,61.0666922,-107.991707,MLS
+Varteks,Varteks,Croatie,45.5643442,17.0118954,Premier League
+Vasco da Gama,Vasco da Gama,Brésil,-10.3333333,-53.2,"Premier League,Série A,Série B"
+Vejle BK,Vejle BK,Danemark,55.670249,10.3333283,Superligaen
+Venezia,Venezia,Italie,42.6384261,12.674297,Serie A
+VfB Stuttgart,VfB Stuttgart,Allemagne,51.0834196,10.4234469,Bundesliga
+VfL Bochum,VfL Bochum,Allemagne,51.0834196,10.4234469,Bundesliga
+VfL Wolfsburg,VfL Wolfsburg,Allemagne,51.0834196,10.4234469,Bundesliga
+Vicenza,Vicenza,Italie,42.6384261,12.674297,Serie A
+Viking FK,Viking FK,Norvège,60.5000209,9.0999715,Tippeligaen
+Viktoria Plzen,Viktoria Plzen,Tchéquie,49.8167003,15.4749544,Gambrinus Liga
+Villarreal CF,Villarreal CF,Espagne,39.3260685,-4.8379791,LaLiga
+Vissel Kobe,Vissel Kobe,Japon,36.5748441,139.2394179,"J1 - 2nd Stage,J1 League"
+Vit. Guimarães,Vit. Guimarães,Portugal,40.0332629,-7.8896263,Liga NOS
+Vitesse,Vitesse,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+Vitória Setúbal,Vitória Setúbal,Portugal,40.0332629,-7.8896263,Liga NOS
+Vojvodina,Vojvodina,Serbie,44.1534121,20.55144,Meridian Prva
+Vålerenga,Vålerenga,Norvège,60.5000209,9.0999715,Tippeligaen
+Vélez Sarsfield,Vélez Sarsfield,Argentine,-34.9964963,-64.9672817,"Copa de la Liga,Premier League,Primera División,Superliga,Torneo Clausura"
+Wanderers,Wanderers,Uruguay,-32.8755548,-56.0201525,Premier League
+Watford,Watford,Angleterre,52.5310214,-1.2649062,Premier League
+Wattenscheid 09,Wattenscheid 09,Allemagne,51.0834196,10.4234469,Bundesliga
+Werder Bremen,Werder Bremen,Allemagne,51.0834196,10.4234469,Bundesliga
+West Brom,West Brom,Angleterre,52.5310214,-1.2649062,Premier League
+West Ham Utd.,West Ham Utd.,Angleterre,52.5310214,-1.2649062,Premier League
+Wigan,Wigan,Angleterre,52.5310214,-1.2649062,Premier League
+Willem II,Willem II,Pays-Bas,52.5001698,5.7480821,"Eredivisie,KPN Eredivisie"
+Wimbledon,Wimbledon,Angleterre,52.5310214,-1.2649062,Premier League
+Wisla Cracovie,Wisla Cracovie,Pologne,52.215933,19.134422,"Ekstraklasa,Idea Ekstraklasa"
+Wolverhampton,Wolverhampton,Angleterre,52.5310214,-1.2649062,Premier League
+Xamax,Xamax,Suisse,46.7985624,8.2319736,Super League
+YB Funde,YB Funde,Chine,35.000074,104.999927,Super League
+Yokohama F. M.,Yokohama F. M.,Japon,36.5748441,139.2394179,J1 - 2nd Stage
+Zaglebie Lubin,Zaglebie Lubin,Pologne,52.215933,19.134422,Ekstraklasa
+Zenit S-Pb,Zenit S-Pb,Russie,64.6863136,97.7453061,"Premier League,Premier Liga"
+Zorya Lugansk,Zorya Lugansk,Ukraine,49.4871968,31.2718321,Premier Liga
+Zulte Waregem,Zulte Waregem,Belgique,50.6402809,4.6667145,Jupiler Pro League
+Örgryte,Örgryte,Suède,59.6749712,14.5208584,"Premier League,Superettan"

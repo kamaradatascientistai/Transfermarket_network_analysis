@@ -1,0 +1,4231 @@
+SOURCE,TARGET,TYPE,weight
+1. FC Köln,1.FC K'lautern,Directed,1
+1. FC Köln,1.FSV Mainz 05,Directed,1
+1. FC Köln,FC Bayern,Directed,1
+1. FC Köln,Hertha BSC,Directed,1
+1. FC Köln,Union Berlin,Directed,1
+1. FC Köln,Vit. Guimarães,Directed,1
+1.FC K'lautern,1. FC Köln,Directed,1
+1.FC K'lautern,Atlético-MG,Directed,1
+1.FC K'lautern,FC Bruges,Directed,1
+1.FC K'lautern,Montpellier,Directed,1
+1.FC K'lautern,Sparta Prague,Directed,1
+1.FSV Mainz 05,FC Granada,Directed,1
+1.FSV Mainz 05,Ol. Lyonnais,Directed,1
+1.FSV Mainz 05,VfL Wolfsburg,Directed,1
+1.FSV Mainz 05,Werder Bremen,Directed,1
+1860 München,BJ Guoan,Directed,1
+1860 München,Flamengo,Directed,1
+AC Milan,AS Livorno,Directed,1
+AC Milan,AS Monaco,Directed,1
+AC Milan,AS Roma,Directed,2
+AC Milan,Atalanta BC,Directed,3
+AC Milan,Barcelone,Directed,3
+AC Milan,Bay. Leverkusen,Directed,1
+AC Milan,Besiktas,Directed,1
+AC Milan,Bodø/Glimt,Directed,1
+AC Milan,Brescia,Directed,1
+AC Milan,Cesena,Directed,1
+AC Milan,Chelsea,Directed,1
+AC Milan,Chievo Verona,Directed,1
+AC Milan,E. Frankfurt,Directed,1
+AC Milan,Empoli,Directed,2
+AC Milan,Esp. Barcelona,Directed,1
+AC Milan,FC Porto,Directed,1
+AC Milan,FC Sevilla,Directed,1
+AC Milan,FC São Paulo,Directed,1
+AC Milan,FC Valencia,Directed,1
+AC Milan,Fiorentina,Directed,1
+AC Milan,Flamengo,Directed,2
+AC Milan,Fluminense,Directed,1
+AC Milan,G. Bordeaux,Directed,1
+AC Milan,Genoa,Directed,9
+AC Milan,Inter,Directed,2
+AC Milan,Inter Formation,Directed,1
+AC Milan,Internacional,Directed,1
+AC Milan,Juventus Turin,Directed,3
+AC Milan,LOSC Lille,Directed,2
+AC Milan,Lanús,Directed,1
+AC Milan,Lazio Rome,Directed,3
+AC Milan,Manchester City,Directed,3
+AC Milan,Parma,Directed,2
+AC Milan,Pescara,Directed,1
+AC Milan,Real Betis,Directed,1
+AC Milan,Real Madrid,Directed,4
+AC Milan,Rennes,Directed,1
+AC Milan,Sampdoria,Directed,2
+AC Milan,Shakhtar D.,Directed,1
+AC Milan,Triestina,Directed,1
+AC Milan,Udinese,Directed,1
+AC Milan,VfL Wolfsburg,Directed,1
+AC Milan,Villarreal CF,Directed,3
+AC Parma,AS Monaco,Directed,2
+AC Parma,AS Roma,Directed,1
+AC Parma,Bor. Dortmund,Directed,1
+AC Parma,Cagliari,Directed,1
+AC Parma,Cruzeiro,Directed,1
+AC Parma,Empoli,Directed,2
+AC Parma,G. Bordeaux,Directed,1
+AC Parma,Hellas Verona,Directed,3
+AC Parma,Inter,Directed,3
+AC Parma,Juventus Turin,Directed,3
+AC Parma,Lazio Rome,Directed,2
+AC Parma,Real Zaragoza,Directed,1
+AC Venezia 1907,Bari,Directed,1
+AC Venezia 1907,FC Valencia,Directed,1
+AEK Athènes,FC Sevilla,Directed,1
+AEK Athènes,Inter,Directed,1
+AFC Sunderland,AC Parma,Directed,1
+AFC Sunderland,AZ Alkmaar,Directed,1
+AFC Sunderland,Argentinos Jrs.,Directed,2
+AFC Sunderland,Arsenal Res.,Directed,1
+AFC Sunderland,Birmingham,Directed,1
+AFC Sunderland,Blackburn,Directed,2
+AFC Sunderland,Bursaspor,Directed,1
+AFC Sunderland,Cardiff,Directed,1
+AFC Sunderland,Charlton,Directed,1
+AFC Sunderland,Chelsea,Directed,2
+AFC Sunderland,Derby,Directed,1
+AFC Sunderland,Dinamo Kiev,Directed,1
+AFC Sunderland,FC Everton,Directed,1
+AFC Sunderland,FC Liverpool,Directed,2
+AFC Sunderland,FC Lorient,Directed,2
+AFC Sunderland,FC Southampton,Directed,1
+AFC Sunderland,G. Bordeaux,Directed,2
+AFC Sunderland,Glasgow Rangers,Directed,2
+AFC Sunderland,Heart of Midl.,Directed,1
+AFC Sunderland,Hull City,Directed,1
+AFC Sunderland,Inter,Directed,1
+AFC Sunderland,Ipswich Town,Directed,2
+AFC Sunderland,Juventus Turin,Directed,1
+AFC Sunderland,Leicester City,Directed,1
+AFC Sunderland,Manchester City,Directed,2
+AFC Sunderland,Manchester Utd.,Directed,3
+AFC Sunderland,Marseille,Directed,1
+AFC Sunderland,Paris SG,Directed,1
+AFC Sunderland,Reading,Directed,1
+AFC Sunderland,Rennes,Directed,1
+AFC Sunderland,Swansea City,Directed,1
+AFC Sunderland,Tottenham,Directed,2
+AFC Sunderland,West Ham Utd.,Directed,2
+AFC Sunderland,Wigan,Directed,1
+AFC Sunderland,Wolverhampton,Directed,1
+AJ Auxerre,Bröndby IF,Directed,1
+AJ Auxerre,CS Sedan,Directed,1
+AJ Auxerre,FC Zürich,Directed,1
+AJ Auxerre,Feyenoord,Directed,1
+AJ Auxerre,Le Mans UC 72,Directed,1
+AJ Auxerre,Ol. Lyonnais,Directed,1
+AJ Auxerre,Rapid Bucarest,Directed,1
+AS Livorno,AS Roma,Directed,1
+AS Livorno,FC Valencia,Directed,1
+AS Monaco,1. FC Köln,Directed,1
+AS Monaco,AJ Auxerre,Directed,2
+AS Monaco,AZ Alkmaar,Directed,1
+AS Monaco,Alavés,Directed,1
+AS Monaco,Anzhi,Directed,1
+AS Monaco,Atlético Madrid,Directed,3
+AS Monaco,Atlético-MG,Directed,1
+AS Monaco,Austria Vienne,Directed,1
+AS Monaco,Bay. Leverkusen,Directed,2
+AS Monaco,Benfica,Directed,2
+AS Monaco,CSKA Moscou,Directed,1
+AS Monaco,Celta Vigo,Directed,1
+AS Monaco,Chelsea,Directed,1
+AS Monaco,Cruzeiro,Directed,1
+AS Monaco,El Masry,Directed,1
+AS Monaco,Estudiantes,Directed,1
+AS Monaco,FC Bruges,Directed,2
+AS Monaco,FC Everton,Directed,1
+AS Monaco,FC Metz,Directed,1
+AS Monaco,FC Porto,Directed,2
+AS Monaco,FC Sevilla,Directed,2
+AS Monaco,FC Sochaux,Directed,1
+AS Monaco,FC São Paulo,Directed,1
+AS Monaco,Feyenoord,Directed,1
+AS Monaco,Flamengo,Directed,1
+AS Monaco,G. Bordeaux,Directed,2
+AS Monaco,Genoa,Directed,1
+AS Monaco,Gimnasia,Directed,1
+AS Monaco,Indep. Medellín,Directed,1
+AS Monaco,Inter,Directed,3
+AS Monaco,Internacional,Directed,1
+AS Monaco,LOSC Lille,Directed,3
+AS Monaco,Lazio Rome,Directed,1
+AS Monaco,Le Mans UC 72,Directed,1
+AS Monaco,Lecce,Directed,1
+AS Monaco,Manchester City,Directed,1
+AS Monaco,Marseille,Directed,3
+AS Monaco,Montpellier,Directed,1
+AS Monaco,Málaga CF,Directed,1
+AS Monaco,OGC Nice,Directed,1
+AS Monaco,Ol. Lyonnais,Directed,2
+AS Monaco,Olymp. Pirée,Directed,1
+AS Monaco,Olympique Lyon,Directed,1
+AS Monaco,Paris SG,Directed,1
+AS Monaco,Partizan,Directed,1
+AS Monaco,Piacenza,Directed,1
+AS Monaco,R. Strasbourg,Directed,2
+AS Monaco,RSC Anderlecht,Directed,1
+AS Monaco,Rennes,Directed,3
+AS Monaco,Rio Ave FC,Directed,1
+AS Monaco,River Plate,Directed,1
+AS Monaco,Saint-Étienne,Directed,1
+AS Monaco,Stade Reims,Directed,1
+AS Monaco,Standard Liège,Directed,1
+AS Monaco,Torino,Directed,2
+AS Monaco,Toulouse,Directed,2
+AS Monaco,Troyes,Directed,1
+AS Monaco,Valenciennes FC,Directed,1
+AS Monaco,West Brom,Directed,1
+AS Monaco,Zulte Waregem,Directed,1
+AS Roma,AC Milan,Directed,2
+AS Roma,AJ Auxerre,Directed,1
+AS Roma,AS Monaco,Directed,2
+AS Roma,Ajax,Directed,3
+AS Roma,Atalanta BC,Directed,4
+AS Roma,Barcelone,Directed,3
+AS Roma,Bari,Directed,1
+AS Roma,Basaksehir,Directed,1
+AS Roma,Bay. Leverkusen,Directed,2
+AS Roma,Boca Juniors,Directed,2
+AS Roma,CSKA Moscou,Directed,1
+AS Roma,Cagliari,Directed,3
+AS Roma,Chelsea,Directed,2
+AS Roma,Chievo Verona,Directed,2
+AS Roma,Corinthians,Directed,2
+AS Roma,Dinamo Zagreb,Directed,1
+AS Roma,Esp. Barcelona,Directed,1
+AS Roma,FC Arsenal,Directed,1
+AS Roma,FC Cogenhague,Directed,1
+AS Roma,FC Dallas,Directed,1
+AS Roma,FC Liverpool,Directed,1
+AS Roma,FC Sevilla,Directed,1
+AS Roma,Feyenoord,Directed,1
+AS Roma,Fiorentina,Directed,3
+AS Roma,Fluminense,Directed,1
+AS Roma,Genoa,Directed,5
+AS Roma,Gimnasia,Directed,1
+AS Roma,Hellas Verona,Directed,1
+AS Roma,Inter,Directed,5
+AS Roma,Internacional,Directed,1
+AS Roma,Juventus Turin,Directed,2
+AS Roma,Lecce,Directed,1
+AS Roma,Leeds United,Directed,1
+AS Roma,Manchester City,Directed,1
+AS Roma,Manchester Utd.,Directed,1
+AS Roma,Marseille,Directed,1
+AS Roma,Nacional,Directed,1
+AS Roma,Napoli,Directed,1
+AS Roma,Newcastle Utd.,Directed,1
+AS Roma,Ol. Lyonnais,Directed,1
+AS Roma,Olymp. Pirée,Directed,1
+AS Roma,PSV Eindhoven,Directed,1
+AS Roma,Palermo,Directed,1
+AS Roma,Palmeiras,Directed,1
+AS Roma,Paris SG,Directed,1
+AS Roma,Parma,Directed,2
+AS Roma,Real Betis,Directed,1
+AS Roma,Real Madrid,Directed,2
+AS Roma,River Plate,Directed,1
+AS Roma,Sampdoria,Directed,1
+AS Roma,Sassuolo,Directed,3
+AS Roma,Sporting Gijón,Directed,1
+AS Roma,Torino,Directed,1
+AS Roma,Udinese,Directed,2
+AS Roma,VfB Stuttgart,Directed,1
+AS Roma,Wolverhampton,Directed,1
+AZ Alkmaar,FC Groningen,Directed,1
+AZ Alkmaar,Kalmar FF,Directed,1
+AZ Alkmaar,Lecce,Directed,1
+AZ Alkmaar,RKC Waalwijk,Directed,1
+AZ Alkmaar,UNAM Pumas,Directed,1
+AZ Alkmaar,Willem II,Directed,2
+Acad. Coimbra,Suwon Bluewings,Directed,1
+Ahli,Benfica,Directed,1
+Ahli,Fenerbahce,Directed,1
+Ahli,Santos Laguna,Directed,1
+Ahli,Sparta Prague,Directed,1
+Ajax,AC Milan,Directed,1
+Ajax,AZ Alkmaar,Directed,5
+Ajax,América,Directed,1
+Ajax,Boca Juniors,Directed,1
+Ajax,CA Banfield,Directed,1
+Ajax,Cruzeiro,Directed,1
+Ajax,FC Cogenhague,Directed,1
+Ajax,FC Groningen,Directed,1
+Ajax,FC Lahti,Directed,1
+Ajax,FC Sevilla,Directed,1
+Ajax,FC Southampton,Directed,1
+Ajax,FC São Paulo,Directed,2
+Ajax,FC Twente,Directed,1
+Ajax,Feyenoord,Directed,1
+Ajax,Heerenveen,Directed,3
+Ajax,KRC Genk,Directed,1
+Ajax,KV Mechelen,Directed,1
+Ajax,La Gantoise,Directed,1
+Ajax,Malmö FF,Directed,2
+Ajax,Manchester Utd.,Directed,1
+Ajax,Nacional,Directed,1
+Ajax,Newcastle Utd.,Directed,1
+Ajax,Newell's,Directed,1
+Ajax,Nordsjaelland,Directed,1
+Ajax,PSV Eindhoven,Directed,1
+Ajax,Rapid Vienne,Directed,1
+Ajax,Sparta Prague,Directed,1
+Ajax,Standard Liège,Directed,1
+Ajax,Steaua Bukarest,Directed,1
+Ajax,Vitesse,Directed,1
+Ajax,Werder Bremen,Directed,2
+Ajax,West Ham Utd.,Directed,1
+Ajax,Willem II,Directed,1
+Al-Ahli (UAE),1.FSV Mainz 05,Directed,1
+Al-Ahli (UAE),Al-Jazira,Directed,1
+Al-Ahli (UAE),Benfica,Directed,1
+Al-Ahli (UAE),Cruzeiro,Directed,1
+Al-Ahli (UAE),FC Baniyas,Directed,1
+Al-Ahli (UAE),FC Liverpool,Directed,1
+Al-Ahli (UAE),Fenerbahce,Directed,1
+Al-Ahli (UAE),Gamba Osaka,Directed,1
+Al-Ahli (UAE),Piroozi FC,Directed,1
+Al-Ahli (UAE),Trabzonspor,Directed,1
+Al-Ahli SC,Lok. Plovdiv,Directed,1
+Al-Ain FC,AFC Sunderland,Directed,1
+Al-Ain FC,Botafogo,Directed,1
+Al-Ain FC,Hilal,Directed,1
+Al-Ain FC,Lanús,Directed,1
+Al-Ain FC,Ol. Lyonnais,Directed,1
+Al-Ain FC,Palmeiras,Directed,1
+Al-Ain FC,Pohang Steelers,Directed,1
+Al-Ain FC,Rennes,Directed,1
+Al-Arabi SC,AS Livorno,Directed,1
+Al-Arabi SC,AS Nancy,Directed,1
+Al-Arabi SC,FC Bruges,Directed,1
+Al-Arabi SC,FC Fulham,Directed,1
+Al-Arabi SC,Hatayspor,Directed,1
+Al-Arabi SC,RCD Mallorca,Directed,1
+Al-Arabi SC,Standard Liège,Directed,1
+Al-Arabi SC,Swansea City,Directed,1
+Al-Duhail SC,Juventus Turin,Directed,1
+Al-Duhail SC,Kashiwa Reysol,Directed,1
+Al-Duhail SC,Portimonense,Directed,1
+Al-Duhail SC,Tottenham,Directed,1
+Al-Gharafa SC,Anzhi,Directed,1
+Al-Gharafa SC,Corinthians,Directed,1
+Al-Gharafa SC,Internacional,Directed,1
+Al-Gharafa SC,Ol. Lyonnais,Directed,1
+Al-Ittihad,Bor. Dortmund,Directed,1
+Al-Jazira,Acad. Coimbra,Directed,1
+Al-Jazira,Anzhi,Directed,1
+Al-Jazira,Desp. Brasil,Directed,1
+Al-Jazira,FC Getafe,Directed,1
+Al-Jazira,FC Schalke 04,Directed,1
+Al-Jazira,Hilal,Directed,1
+Al-Jazira,Juventus Turin,Directed,1
+Al-Jazira,Loko Moscou,Directed,1
+Al-Jazira,Real Betis,Directed,2
+Al-Jazira,Rennes,Directed,1
+Al-Jazira,River Plate,Directed,1
+Al-Nasr,Ponte Preta,Directed,1
+Al-Nasr,Rennes,Directed,1
+Al-Nasr,Vasco da Gama,Directed,1
+Al-Nassr FC,Al-Ettifaq,Directed,1
+Al-Nassr FC,Atlanta United,Directed,1
+Al-Nassr FC,Fenerbahce,Directed,1
+Al-Nassr FC,Flamengo,Directed,1
+Al-Nassr FC,GuaZ FC,Directed,1
+Al-Nassr FC,Leicester City,Directed,1
+Al-Nassr FC,Shabab,Directed,1
+Al-Nassr FC,Watford,Directed,1
+Al-Rayyan SC,FC Everton,Directed,1
+Al-Rayyan SC,Paris SG,Directed,1
+Al-Rayyan SC,Villarreal CF,Directed,2
+Al-Sadd SC,FC Portsmouth,Directed,1
+Al-Sadd SC,Fenerbahce,Directed,1
+Al-Sadd SC,Fluminense,Directed,1
+Al-Sadd SC,GZ Evergrande,Directed,1
+Al-Sadd SC,Galatasaray,Directed,1
+Al-Sadd SC,Gamba Osaka,Directed,1
+Al-Sadd SC,Middlesbrough,Directed,1
+Al-Sadd SC,Olymp. Pirée,Directed,1
+Al-Sadd SC,Rennes,Directed,1
+Al-Sadd SC,Saint-Étienne,Directed,1
+Al-Sadd SC,Spartak Moscou,Directed,1
+Al-Sadd SC,Urawa Reds,Directed,1
+Al-Sadd SC,Vélez Sarsfield,Directed,1
+Al-Shabab,Audax Italiano,Directed,1
+Al-Wahda FC,Al-Jazira,Directed,1
+Al-Wasl,Corinthians,Directed,1
+Alavés,Barcelone,Directed,1
+Alavés,FC Valencia,Directed,1
+América,Bor. M'gladbach,Directed,1
+América,Chiapas FC,Directed,1
+América,Club Tijuana,Directed,1
+América,FC Sevilla,Directed,1
+América,Independiente,Directed,1
+América,Jaguares,Directed,1
+América,Santos Laguna,Directed,4
+América,Tecos,Directed,1
+América,Villarreal CF,Directed,1
+Anzhi,Atlético-MG,Directed,1
+Anzhi,Blackburn,Directed,1
+Anzhi,Chelsea,Directed,1
+Anzhi,Coimbra-MG,Directed,1
+Anzhi,Corinthians,Directed,1
+Anzhi,Dynamo Moscou,Directed,2
+Anzhi,Inter,Directed,1
+Anzhi,KS Samara,Directed,1
+Anzhi,Krasnodar,Directed,1
+Anzhi,Kuban Krasnodar,Directed,2
+Anzhi,Loko Moscou,Directed,1
+Anzhi,PSV Eindhoven,Directed,1
+Anzhi,QPR,Directed,1
+Anzhi,RSC Anderlecht,Directed,1
+Anzhi,Real Madrid,Directed,1
+Anzhi,Shakhtar D.,Directed,1
+Anzhi,Standard Liège,Directed,1
+Anzhi,Zenit S-Pb,Directed,1
+Arsenal,FC Barcelona,Directed,2
+Aston Villa,AC Milan,Directed,1
+Aston Villa,AFC Sunderland,Directed,3
+Aston Villa,Barcelone B,Directed,1
+Aston Villa,Bay. Leverkusen,Directed,1
+Aston Villa,Blackburn,Directed,2
+Aston Villa,Bournemouth,Directed,1
+Aston Villa,Brentford,Directed,3
+Aston Villa,Bristol City,Directed,1
+Aston Villa,Celtic Glasgow,Directed,1
+Aston Villa,Charlton,Directed,1
+Aston Villa,Chelsea,Directed,1
+Aston Villa,Coventry City,Directed,1
+Aston Villa,De Graafschap,Directed,1
+Aston Villa,Dinamo Zagreb,Directed,1
+Aston Villa,Elche CF,Directed,1
+Aston Villa,FC Arsenal,Directed,1
+Aston Villa,FC Bruges,Directed,2
+Aston Villa,FC Fulham,Directed,2
+Aston Villa,FC Liverpool,Directed,1
+Aston Villa,FC Lorient,Directed,1
+Aston Villa,FC Nantes,Directed,2
+Aston Villa,FC Portsmouth,Directed,1
+Aston Villa,FC Southampton,Directed,2
+Aston Villa,FC Valencia,Directed,1
+Aston Villa,Feyenoord,Directed,1
+Aston Villa,Glasgow Rangers,Directed,1
+Aston Villa,Heerenveen,Directed,1
+Aston Villa,Hibernian FC,Directed,1
+Aston Villa,KRC Genk,Directed,2
+Aston Villa,Kasimpasa,Directed,1
+Aston Villa,LOSC Lille,Directed,1
+Aston Villa,Lazio Rome,Directed,1
+Aston Villa,Leeds United,Directed,1
+Aston Villa,Manchester City,Directed,4
+Aston Villa,Manchester Utd.,Directed,1
+Aston Villa,Marseille,Directed,1
+Aston Villa,Middlesbrough,Directed,1
+Aston Villa,Newcastle Utd.,Directed,2
+Aston Villa,Nordsjaelland,Directed,1
+Aston Villa,Norwich,Directed,1
+Aston Villa,Nottm Forest,Directed,1
+Aston Villa,OGC Nice,Directed,1
+Aston Villa,Ol. Lyonnais,Directed,2
+Aston Villa,PSV Eindhoven,Directed,1
+Aston Villa,Racing,Directed,1
+Aston Villa,Reading,Directed,1
+Aston Villa,River Plate,Directed,1
+Aston Villa,Sheff Utd,Directed,1
+Aston Villa,Siirt Jetpa,Directed,1
+Aston Villa,Tottenham,Directed,1
+Aston Villa,Watford,Directed,1
+Aston Villa,West Brom,Directed,2
+Aston Villa,West Ham Utd.,Directed,3
+Aston Villa,Wigan,Directed,1
+Atalanta BC,AZ Alkmaar,Directed,1
+Atalanta BC,Bari,Directed,1
+Atalanta BC,Benfica,Directed,1
+Atalanta BC,Cesena,Directed,1
+Atalanta BC,Chelsea,Directed,2
+Atalanta BC,Cittadella,Directed,1
+Atalanta BC,FC Sevilla,Directed,1
+Atalanta BC,Genoa,Directed,1
+Atalanta BC,Hellas Verona,Directed,1
+Atalanta BC,Inter,Directed,1
+Atalanta BC,Juventus Turin,Directed,2
+Atalanta BC,KRC Genk,Directed,2
+Atalanta BC,Lazio Rome,Directed,1
+Atalanta BC,Loko Moscou,Directed,1
+Atalanta BC,Metalist,Directed,1
+Atalanta BC,Middlesbrough,Directed,1
+Atalanta BC,Milan,Directed,2
+Atalanta BC,Napoli,Directed,1
+Atalanta BC,PSV Eindhoven,Directed,1
+Atalanta BC,Parma,Directed,1
+Atalanta BC,Reggina,Directed,1
+Atalanta BC,Sampdoria,Directed,2
+Atalanta BC,Swansea City,Directed,1
+Atalanta BC,Udinese,Directed,2
+Atalanta BC,Vélez Sarsfield,Directed,1
+Athletic,Atlético Madrid,Directed,1
+Athletic,CA Osasuna,Directed,3
+Athletic,CA Osasuna Prom,Directed,1
+Athletic,Esp. Barcelona,Directed,1
+Athletic,Paris SG,Directed,1
+Athletic,Real Betis,Directed,1
+Athletic,Real Sociedad,Directed,2
+Athletic,Real Valladolid,Directed,1
+Athletic,Real Zaragoza,Directed,1
+Athletic,Torino,Directed,1
+Atlanta United,Independiente,Directed,1
+Atlanta United,LOSC Lille,Directed,1
+Atlanta United,Lanús,Directed,2
+Atlanta United,River Plate,Directed,1
+Atlético Madrid,AC Milan,Directed,1
+Atlético Madrid,AS Monaco,Directed,2
+Atlético Madrid,Ajax,Directed,2
+Atlético Madrid,Albacete,Directed,1
+Atlético Madrid,América,Directed,1
+Atlético Madrid,Athletico-PR,Directed,1
+Atlético Madrid,Barcelone,Directed,1
+Atlético Madrid,Benfica,Directed,5
+Atlético Madrid,Birmingham,Directed,1
+Atlético Madrid,Boca Juniors,Directed,1
+Atlético Madrid,CA Osasuna,Directed,2
+Atlético Madrid,CD Numancia,Directed,1
+Atlético Madrid,Celta Vigo,Directed,2
+Atlético Madrid,Chelsea,Directed,4
+Atlético Madrid,Corinthians,Directed,1
+Atlético Madrid,DL Pro,Directed,1
+Atlético Madrid,Dep. La Coruña,Directed,2
+Atlético Madrid,Dynamo Moscou,Directed,3
+Atlético Madrid,Esp. Barcelona,Directed,2
+Atlético Madrid,FC Arsenal,Directed,1
+Atlético Madrid,FC Bayern,Directed,1
+Atlético Madrid,FC Getafe,Directed,1
+Atlético Madrid,FC Granada,Directed,1
+Atlético Madrid,FC Liverpool,Directed,1
+Atlético Madrid,FC Porto,Directed,4
+Atlético Madrid,FC Sevilla,Directed,2
+Atlético Madrid,FC Valencia,Directed,2
+Atlético Madrid,Fiorentina,Directed,1
+Atlético Madrid,Galatasaray,Directed,1
+Atlético Madrid,Hertha BSC,Directed,1
+Atlético Madrid,Independiente,Directed,1
+Atlético Madrid,Lanús,Directed,1
+Atlético Madrid,Marseille,Directed,1
+Atlético Madrid,Milan,Directed,2
+Atlético Madrid,Málaga CF,Directed,1
+Atlético Madrid,PSV Eindhoven,Directed,1
+Atlético Madrid,Paços Ferreira,Directed,1
+Atlético Madrid,RCD Mallorca,Directed,4
+Atlético Madrid,Racing,Directed,1
+Atlético Madrid,Rayo Vallecano,Directed,1
+Atlético Madrid,Real Madrid,Directed,3
+Atlético Madrid,Real Sociedad,Directed,1
+Atlético Madrid,Real Valladolid,Directed,2
+Atlético Madrid,Real Zaragoza,Directed,1
+Atlético Madrid,Recr. Huelva,Directed,1
+Atlético Madrid,River Plate,Directed,1
+Atlético Madrid,SC Braga,Directed,2
+Atlético Madrid,Saint-Étienne,Directed,1
+Atlético Madrid,San Lorenzo,Directed,1
+Atlético Madrid,Santos FC,Directed,1
+Atlético Madrid,Sassuolo,Directed,1
+Atlético Madrid,Sporting CP,Directed,2
+Atlético Madrid,Sporting Gijón,Directed,1
+Atlético Madrid,Torino,Directed,1
+Atlético Madrid,Tottenham,Directed,1
+Atlético Madrid,Udinese,Directed,1
+Atlético Madrid,VfL Wolfsburg,Directed,1
+Atlético Madrid,Villarreal CF,Directed,4
+Atlético Madrid,Vit. Guimarães,Directed,1
+Atlético-MG,Al-Gharafa SC,Directed,1
+Atlético-MG,Dinamo Kiev,Directed,2
+Atlético-MG,Racing Club,Directed,1
+Atlético-PR,Nacional,Directed,1
+Atlético-PR,SC Braga,Directed,1
+Austin FC,Zenit S-Pb,Directed,1
+Austria Vienne,Grodzisk,Directed,1
+Austria Vienne,Racing,Directed,1
+Austria Vienne,Skoda Xanthi,Directed,1
+BJ Guoan,CQ Dangdai Lif.,Directed,1
+BJ Guoan,Corinthians,Directed,1
+BJ Guoan,DL Aerbin,Directed,1
+BJ Guoan,GZ R&F,Directed,1
+BJ Guoan,Galatasaray,Directed,1
+BJ Guoan,Liaoning FC,Directed,1
+BJ Guoan,RB Salzbourg,Directed,1
+BJ Guoan,Spartak Moscou,Directed,1
+BJ Guoan,UD Las Palmas,Directed,1
+BJ Guoan,Villarreal CF,Directed,1
+Barcelone,AS Monaco,Directed,4
+Barcelone,AS Roma,Directed,1
+Barcelone,Ajax,Directed,3
+Barcelone,Atlético Madrid,Directed,2
+Barcelone,Atlético-MG,Directed,1
+Barcelone,Benfica,Directed,1
+Barcelone,Boca Juniors,Directed,1
+Barcelone,Bor. Dortmund,Directed,1
+Barcelone,Bor. M'gladbach,Directed,1
+Barcelone,CD Leganés,Directed,1
+Barcelone,Celta Vigo,Directed,1
+Barcelone,Chelsea,Directed,1
+Barcelone,Cruzeiro,Directed,1
+Barcelone,Desp. Brasil,Directed,2
+Barcelone,FC Arsenal,Directed,7
+Barcelone,FC Bayern,Directed,2
+Barcelone,FC Everton,Directed,1
+Barcelone,FC Liverpool,Directed,3
+Barcelone,FC Porto,Directed,1
+Barcelone,FC Sevilla,Directed,6
+Barcelone,FC Valencia,Directed,7
+Barcelone,G. Bordeaux,Directed,1
+Barcelone,GZ Evergrande,Directed,1
+Barcelone,Grêmio,Directed,1
+Barcelone,Inter,Directed,2
+Barcelone,Internacional,Directed,1
+Barcelone,Juventus Turin,Directed,3
+Barcelone,Manchester Utd.,Directed,1
+Barcelone,Ol. Lyonnais,Directed,3
+Barcelone,Palmeiras,Directed,1
+Barcelone,Paris SG,Directed,2
+Barcelone,RCD Mallorca,Directed,1
+Barcelone,Real Betis,Directed,3
+Barcelone,Real Sociedad,Directed,1
+Barcelone,Real Zaragoza,Directed,1
+Barcelone,River Plate,Directed,3
+Barcelone,SC Braga,Directed,1
+Barcelone,Santos FC,Directed,1
+Barcelone,Shakhtar D.,Directed,1
+Barcelone,Sporting CP,Directed,1
+Barcelone,UD Las Palmas,Directed,1
+Barcelone,Udinese,Directed,1
+Barcelone,Villarreal CF,Directed,2
+Barcelone B,Dinamo Zagreb,Directed,1
+Barcelone B,Juventus,Directed,1
+Bari,Calcio Monza,Directed,1
+Bari,Fiorentina,Directed,1
+Bari,Genoa,Directed,1
+Bari,Piacenza,Directed,1
+Bari,Udinese,Directed,1
+Bay. Leverkusen,1. FC Köln,Directed,1
+Bay. Leverkusen,1.FC Nürnberg,Directed,3
+Bay. Leverkusen,1.FSV Mainz 05,Directed,1
+Bay. Leverkusen,1860 München,Directed,1
+Bay. Leverkusen,AS Roma,Directed,2
+Bay. Leverkusen,Avaí FC,Directed,1
+Bay. Leverkusen,Bor. Dortmund,Directed,2
+Bay. Leverkusen,CA Talleres,Directed,1
+Bay. Leverkusen,CSKA Sofia,Directed,1
+Bay. Leverkusen,Celtic Glasgow,Directed,1
+Bay. Leverkusen,Colo Colo,Directed,1
+Bay. Leverkusen,Dinamo Kiev,Directed,1
+Bay. Leverkusen,E. Frankfurt,Directed,1
+Bay. Leverkusen,Energie Cottbus,Directed,1
+Bay. Leverkusen,FC Bayern,Directed,1
+Bay. Leverkusen,FC Bruges,Directed,1
+Bay. Leverkusen,FC Bâle,Directed,1
+Bay. Leverkusen,FC Schalke 04,Directed,1
+Bay. Leverkusen,FC São Paulo,Directed,1
+Bay. Leverkusen,Flamengo,Directed,2
+Bay. Leverkusen,Grêmio,Directed,1
+Bay. Leverkusen,Hamburger SV,Directed,3
+Bay. Leverkusen,Hannover 96,Directed,1
+Bay. Leverkusen,Hertha BSC,Directed,1
+Bay. Leverkusen,Internacional,Directed,2
+Bay. Leverkusen,KRC Genk,Directed,1
+Bay. Leverkusen,Karlsruher SC,Directed,1
+Bay. Leverkusen,Manchester Utd.,Directed,1
+Bay. Leverkusen,Olymp. Pirée,Directed,1
+Bay. Leverkusen,Paris SG,Directed,2
+Bay. Leverkusen,R. Strasbourg,Directed,1
+Bay. Leverkusen,Real Madrid,Directed,1
+Bay. Leverkusen,River Plate,Directed,3
+Bay. Leverkusen,SC Fribourg,Directed,1
+Bay. Leverkusen,TSG Hoffenheim,Directed,2
+Bay. Leverkusen,Toulouse,Directed,1
+Bay. Leverkusen,U. de Chile,Directed,1
+Bay. Leverkusen,Union Berlin,Directed,1
+Bay. Leverkusen,Vasco da Gama,Directed,1
+Bay. Leverkusen,VfB Stuttgart,Directed,1
+Bay. Leverkusen,VfL Bochum,Directed,3
+Bay. Leverkusen,VfL Wolfsburg,Directed,2
+Bay. Leverkusen,Vit. Guimarães,Directed,1
+Benfica,AC Milan,Directed,1
+Benfica,Alverca,Directed,1
+Benfica,Apol. Limassol,Directed,1
+Benfica,Arsenal Sarandí,Directed,2
+Benfica,Atlético Madrid,Directed,4
+Benfica,Atlético-MG,Directed,1
+Benfica,Barcelone,Directed,1
+Benfica,Boavista,Directed,1
+Benfica,Boca Juniors,Directed,1
+Benfica,Bor. Dortmund,Directed,1
+Benfica,CD Cruz Azul,Directed,1
+Benfica,CD Leganés,Directed,1
+Benfica,Chelsea,Directed,1
+Benfica,Corinthians,Directed,2
+Benfica,Cruzeiro,Directed,2
+Benfica,Defensor,Directed,1
+Benfica,Desp. Brasil,Directed,1
+Benfica,EC Bahia,Directed,1
+Benfica,FC Fulham,Directed,1
+Benfica,FC Sevilla,Directed,1
+Benfica,FC Twente,Directed,1
+Benfica,Fluminense,Directed,1
+Benfica,Grêmio,Directed,1
+Benfica,Heerenveen,Directed,1
+Benfica,Internacional,Directed,1
+Benfica,La Gantoise,Directed,1
+Benfica,Manchester City,Directed,1
+Benfica,NK Olimpija,Directed,1
+Benfica,Napoli,Directed,1
+Benfica,Newell's,Directed,1
+Benfica,Olymp. Pirée,Directed,2
+Benfica,Partizan,Directed,1
+Benfica,Real Madrid,Directed,7
+Benfica,Real Zaragoza,Directed,2
+Benfica,Rosario Central,Directed,1
+Benfica,Rosenborg,Directed,1
+Benfica,SC Braga,Directed,3
+Benfica,SC Fribourg,Directed,1
+Benfica,Santos FC,Directed,1
+Benfica,Standard Liège,Directed,1
+Benfica,Torino,Directed,1
+Benfica,UD Almería,Directed,1
+Benfica,UNAM Pumas,Directed,1
+Benfica,Vit. Guimarães,Directed,1
+Benfica,Vitesse,Directed,1
+Besiktas,Antalyaspor,Directed,1
+Besiktas,Boca Juniors,Directed,1
+Besiktas,Brescia,Directed,1
+Besiktas,Celta Vigo,Directed,1
+Besiktas,Chelsea,Directed,1
+Besiktas,Corinthians,Directed,1
+Besiktas,Denizlispor,Directed,1
+Besiktas,FC Bâle,Directed,1
+Besiktas,FC Schalke 04,Directed,2
+Besiktas,FC Valencia,Directed,1
+Besiktas,Gaziantepspor,Directed,3
+Besiktas,Genclerbirligi,Directed,2
+Besiktas,Genoa,Directed,1
+Besiktas,Inter,Directed,1
+Besiktas,Manchester Utd.,Directed,1
+Besiktas,Manisaspor,Directed,1
+Besiktas,Marseille,Directed,1
+Besiktas,RC Lens,Directed,1
+Besiktas,Roubine Kazan,Directed,1
+Besiktas,Samsunspor,Directed,1
+Besiktas,Trabzonspor,Directed,1
+Besiktas,Udinese,Directed,2
+Besiktas,Villarreal CF,Directed,1
+Birmingham,América,Directed,1
+Birmingham,Aston Villa,Directed,2
+Birmingham,Blackburn,Directed,2
+Birmingham,Bolton,Directed,1
+Birmingham,Burnley FC,Directed,1
+Birmingham,Cardiff,Directed,2
+Birmingham,Chelsea,Directed,2
+Birmingham,Coventry City,Directed,2
+Birmingham,Crystal Palace,Directed,1
+Birmingham,FC Arsenal,Directed,2
+Birmingham,FC Everton,Directed,1
+Birmingham,FC Fulham,Directed,2
+Birmingham,FC Liverpool,Directed,1
+Birmingham,FC Valencia,Directed,1
+Birmingham,Ipswich Town,Directed,1
+Birmingham,Leicester City,Directed,1
+Birmingham,Loko Moscou,Directed,1
+Birmingham,Manchester Utd.,Directed,1
+Birmingham,Paris SG,Directed,1
+Birmingham,Rosario Central,Directed,1
+Birmingham,Sporting Gijón,Directed,1
+Birmingham,Tottenham,Directed,1
+Blackburn,1.FC Nürnberg,Directed,1
+Blackburn,AC Parma,Directed,1
+Blackburn,Birmingham,Directed,3
+Blackburn,Charlton,Directed,1
+Blackburn,Coventry City,Directed,1
+Blackburn,FC Barnsley,Directed,1
+Blackburn,FC Bayern,Directed,1
+Blackburn,FC Porto,Directed,1
+Blackburn,Feyenoord,Directed,1
+Blackburn,Galatasaray,Directed,1
+Blackburn,Glasgow Rangers,Directed,2
+Blackburn,Hajduk Split,Directed,1
+Blackburn,Huddersfield,Directed,2
+Blackburn,Manchester Utd.,Directed,3
+Blackburn,Marseille,Directed,1
+Blackburn,Millwall,Directed,1
+Blackburn,Newcastle Utd.,Directed,2
+Blackburn,Newell's,Directed,1
+Blackburn,PSV Eindhoven,Directed,1
+Blackburn,Sheff Utd,Directed,1
+Blackburn,Sporting CP,Directed,1
+Blackburn,Ternana,Directed,1
+Blackburn,Torino,Directed,1
+Blackburn,Tottenham,Directed,1
+Blackburn,Tromsø IL,Directed,1
+Blackburn,Wigan,Directed,1
+Boavista,FC Porto,Directed,1
+Boavista,UD Leiria,Directed,1
+Boca Juniors,CA Colón,Directed,1
+Boca Juniors,Corinthians,Directed,1
+Boca Juniors,Indep. Medellín,Directed,1
+Boca Juniors,Independiente,Directed,1
+Boca Juniors,Juventus Turin,Directed,1
+Boca Juniors,Real Betis,Directed,1
+Boca Juniors,Villarreal CF,Directed,1
+Bolton,AZ Alkmaar,Directed,1
+Bolton,Aston Villa,Directed,2
+Bolton,Birmingham,Directed,1
+Bolton,Blackburn,Directed,1
+Bolton,FC Liverpool,Directed,2
+Bolton,FC Portsmouth,Directed,1
+Bolton,Fenerbahce,Directed,1
+Bolton,RC Lens,Directed,1
+Bolton,Toulouse,Directed,1
+Bolton,Watford,Directed,1
+Bor. Dortmund,1.FC Nürnberg,Directed,1
+Bor. Dortmund,1.FSV Mainz 05,Directed,2
+Bor. Dortmund,AC Parma,Directed,2
+Bor. Dortmund,AIK Solna,Directed,1
+Bor. Dortmund,Barcelone,Directed,2
+Bor. Dortmund,Bay. Leverkusen,Directed,3
+Bor. Dortmund,Birmingham,Directed,1
+Bor. Dortmund,Boca Juniors,Directed,1
+Bor. Dortmund,Bor. M'gladbach,Directed,3
+Bor. Dortmund,Colo Colo,Directed,1
+Bor. Dortmund,Corinthians,Directed,1
+Bor. Dortmund,Dinamo Kiev,Directed,1
+Bor. Dortmund,Estudiantes,Directed,1
+Bor. Dortmund,FC Bayern,Directed,4
+Bor. Dortmund,FC Bruges,Directed,1
+Bor. Dortmund,FC Bâle,Directed,1
+Bor. Dortmund,FC Lorient,Directed,1
+Bor. Dortmund,Fiorentina,Directed,1
+Bor. Dortmund,Hertha BSC,Directed,1
+Bor. Dortmund,Internacional,Directed,1
+Bor. Dortmund,Juventus Turin,Directed,2
+Bor. Dortmund,Lech Poznan,Directed,1
+Bor. Dortmund,Man City,Directed,1
+Bor. Dortmund,Manchester City,Directed,1
+Bor. Dortmund,Manchester Utd.,Directed,1
+Bor. Dortmund,Nordsjaelland,Directed,1
+Bor. Dortmund,PSV Eindhoven,Directed,1
+Bor. Dortmund,RB Salzbourg,Directed,2
+Bor. Dortmund,RSC Anderlecht,Directed,1
+Bor. Dortmund,Real Madrid,Directed,1
+Bor. Dortmund,Rennes,Directed,2
+Bor. Dortmund,SC Fribourg,Directed,3
+Bor. Dortmund,Saint-Étienne,Directed,1
+Bor. Dortmund,Shakhtar D.,Directed,1
+Bor. Dortmund,Sparta Prague,Directed,1
+Bor. Dortmund,TJ Tianhai,Directed,1
+Bor. Dortmund,TSG Hoffenheim,Directed,1
+Bor. Dortmund,Torino,Directed,1
+Bor. Dortmund,VfB Stuttgart,Directed,2
+Bor. Dortmund,VfL Wolfsburg,Directed,1
+Bor. Dortmund,Werder Bremen,Directed,4
+Bor. M'gladbach,Ajax,Directed,1
+Bor. M'gladbach,Atlético Madrid,Directed,1
+Bor. M'gladbach,BSC Young Boys,Directed,1
+Bor. M'gladbach,Banik Ostrava,Directed,2
+Bor. M'gladbach,Bay. Leverkusen,Directed,2
+Bor. M'gladbach,Boca Juniors,Directed,1
+Bor. M'gladbach,Bor. Dortmund,Directed,2
+Bor. M'gladbach,Chelsea,Directed,1
+Bor. M'gladbach,Dinamo Kiev,Directed,1
+Bor. M'gladbach,FC Bâle,Directed,2
+Bor. M'gladbach,FC Midtjylland,Directed,1
+Bor. M'gladbach,FC Schalke 04,Directed,1
+Bor. M'gladbach,FC Sevilla,Directed,1
+Bor. M'gladbach,FC Twente,Directed,1
+Bor. M'gladbach,Grasshoppers,Directed,1
+Bor. M'gladbach,OGC Nice,Directed,1
+Bor. M'gladbach,RB Leipzig,Directed,1
+Bor. M'gladbach,RB Salzbourg,Directed,1
+Bor. M'gladbach,RCD Mallorca,Directed,1
+Bor. M'gladbach,Standard Liège,Directed,1
+Bor. M'gladbach,Toulouse,Directed,1
+Bor. M'gladbach,Werder Bremen,Directed,1
+Botafogo,TSG Hoffenheim,Directed,1
+Bournemouth,Brentford,Directed,1
+Bournemouth,Bristol City,Directed,1
+Bournemouth,CD Leganés,Directed,1
+Bournemouth,Chelsea,Directed,2
+Bournemouth,FC Bruges,Directed,1
+Bournemouth,FC Liverpool,Directed,2
+Bournemouth,Huddersfield,Directed,1
+Bournemouth,Ipswich Town,Directed,1
+Bournemouth,Leeds United,Directed,1
+Bournemouth,Norwich,Directed,1
+Bournemouth,Saint-Étienne,Directed,1
+Bournemouth,Sheff Utd,Directed,1
+Bournemouth,UD Levante,Directed,1
+Bournemouth,Wolverhampton,Directed,1
+Bradford,Leeds United,Directed,1
+Brann,Stabæk Fotball,Directed,1
+Brentford,Celtic Glasgow,Directed,1
+Brentford,Exeter City,Directed,1
+Brentford,FC Lorient,Directed,1
+Brentford,FC Midtjylland,Directed,1
+Brentford,Peterborough,Directed,1
+Brescia,AC Parma,Directed,1
+Brescia,Empoli,Directed,2
+Brescia,Sampdoria,Directed,1
+Brescia,Vicenza,Directed,1
+Brighton,AZ Alkmaar,Directed,1
+Brighton,Ajax,Directed,1
+Brighton,Argentinos Jrs.,Directed,1
+Brighton,Brentford,Directed,1
+Brighton,Bristol City,Directed,1
+Brighton,FC Bruges,Directed,1
+Brighton,FC Getafe,Directed,1
+Brighton,Independiente,Directed,1
+Brighton,KRC Genk,Directed,1
+Brighton,LOSC Lille,Directed,1
+Brighton,Lech Poznan,Directed,1
+Brighton,Legia Varsovie,Directed,1
+Brighton,PSV Eindhoven,Directed,2
+Brighton,RB Leipzig,Directed,1
+Brighton,RB Salzbourg,Directed,1
+Brighton,Slavia Prague,Directed,1
+Bröndby IF,FC Liverpool,Directed,1
+Burnley FC,Brentford,Directed,1
+Burnley FC,Bristol City,Directed,1
+Burnley FC,Derby,Directed,2
+Burnley FC,Hibernian FC,Directed,1
+Burnley FC,Leeds United,Directed,1
+Burnley FC,Middlesbrough,Directed,1
+Burnley FC,Norwich,Directed,1
+Burnley FC,Ol. Lyonnais,Directed,1
+Burnley FC,RSC Anderlecht,Directed,1
+Burnley FC,Stoke City,Directed,1
+Burnley FC,Swansea City,Directed,1
+Burnley FC,West Brom,Directed,1
+CA Banfield,Rosario Central,Directed,1
+CA Colón,CD Cruz Azul,Directed,1
+CA Osasuna,RCD Mallorca,Directed,1
+CA Osasuna,Real Madrid,Directed,1
+CC Yatai,Watford,Directed,1
+CD Cruz Azul,Boca Juniors,Directed,1
+CD Cruz Azul,CF Pachuca,Directed,2
+CD Cruz Azul,Chivas,Directed,1
+CD Cruz Azul,Rosario Central,Directed,1
+CD Cruz Azul,Santos Laguna,Directed,1
+CD Teneriffa,Real Oviedo,Directed,1
+CD Teneriffa,Villarreal CF,Directed,1
+CF Pachuca,Barcelona SC,Directed,1
+CF Pachuca,CD Cruz Azul,Directed,1
+CF Pachuca,Club Tijuana,Directed,1
+CF Pachuca,Necaxa,Directed,1
+CQ Dangdai Lif.,Bor. Dortmund,Directed,1
+CSKA Moscou,1. FC Brno,Directed,1
+CSKA Moscou,AZ Alkmaar,Directed,1
+CSKA Moscou,BSC Young Boys,Directed,1
+CSKA Moscou,Botafogo,Directed,1
+CSKA Moscou,Corinthians,Directed,2
+CSKA Moscou,Dinamo Zagreb,Directed,1
+CSKA Moscou,Dynamo Moscou,Directed,1
+CSKA Moscou,FC Everton,Directed,1
+CSKA Moscou,FC Sheriff,Directed,1
+CSKA Moscou,Flamengo,Directed,1
+CSKA Moscou,Grêmio,Directed,1
+CSKA Moscou,Heerenveen,Directed,1
+CSKA Moscou,Internacional,Directed,2
+CSKA Moscou,KSC Lokeren,Directed,1
+CSKA Moscou,Kashiwa Reysol,Directed,1
+CSKA Moscou,Legia Varsovie,Directed,1
+CSKA Moscou,Manchester Utd.,Directed,1
+CSKA Moscou,Manisaspor,Directed,1
+CSKA Moscou,Palmeiras,Directed,1
+CSKA Moscou,Real Betis,Directed,1
+CSKA Moscou,River Plate,Directed,1
+CSKA Moscou,Rotor Volgograd,Directed,1
+CSKA Moscou,Roubine Kazan,Directed,1
+CSKA Moscou,San Lorenzo,Directed,1
+CSKA Moscou,Slavia Prague,Directed,1
+CSKA Moscou,Sparta Prague,Directed,1
+CSKA Moscou,VVV-Venlo,Directed,2
+CSKA Moscou,Vojvodina,Directed,1
+CSKA Sofia,Vasco da Gama,Directed,1
+Cagliari,AC Milan,Directed,1
+Cagliari,Ajax,Directed,1
+Cagliari,Atalanta BC,Directed,2
+Cagliari,Boca Juniors,Directed,1
+Cagliari,Fiorentina,Directed,1
+Cagliari,Juventus Turin,Directed,2
+Cagliari,Nacional,Directed,1
+Cagliari,Napoli,Directed,2
+Cagliari,Sampdoria,Directed,1
+Cagliari,UC AlbinoLeffe,Directed,1
+Cardiff,AFC Sunderland,Directed,1
+Cardiff,Bristol City,Directed,1
+Cardiff,FC Cogenhague,Directed,1
+Cardiff,FC Lorient,Directed,1
+Cardiff,FC Nantes,Directed,1
+Cardiff,FC Sevilla,Directed,1
+Cardiff,Norwich,Directed,1
+Cardiff,Rotherham,Directed,1
+Cardiff,Stoke City,Directed,1
+Cardiff,Tottenham,Directed,1
+Catania Calcio,FC Moscou,Directed,1
+Catania Calcio,Lecce,Directed,1
+Catania Calcio,Nacional,Directed,1
+Celta Vigo,AS Monaco,Directed,1
+Celta Vigo,AS Roma,Directed,1
+Celta Vigo,Alavés,Directed,1
+Celta Vigo,Barcelone,Directed,1
+Celta Vigo,Benfica,Directed,2
+Celta Vigo,Bor. Dortmund,Directed,1
+Celta Vigo,FC Arsenal,Directed,1
+Celta Vigo,FC Sevilla,Directed,1
+Celta Vigo,Málaga CF,Directed,1
+Celta Vigo,Paris SG,Directed,1
+Celta Vigo,Rayo Vallecano,Directed,1
+Celta Vigo,Real Zaragoza,Directed,1
+Celta Vigo,SD Huesca,Directed,1
+Celta Vigo,Sampdoria,Directed,1
+Celta Vigo,Vélez Sarsfield,Directed,2
+Celtic Glasgow,AC Milan,Directed,1
+Celtic Glasgow,AEK Athènes,Directed,1
+Celtic Glasgow,AS Nancy,Directed,1
+Celtic Glasgow,Aston Villa,Directed,1
+Celtic Glasgow,Brighton,Directed,1
+Celtic Glasgow,Chelsea,Directed,2
+Celtic Glasgow,Coventry City,Directed,2
+Celtic Glasgow,Dinamo Zagreb,Directed,1
+Celtic Glasgow,Hibernian FC,Directed,2
+Celtic Glasgow,Leicester City,Directed,1
+Celtic Glasgow,Livingston FC,Directed,1
+Celtic Glasgow,PSV Eindhoven,Directed,1
+Celtic Glasgow,Paris SG,Directed,1
+Celtic Glasgow,Real Madrid,Directed,1
+Celtic Glasgow,Reggina,Directed,1
+Celtic Glasgow,Roda JC,Directed,1
+Celtic Glasgow,Roubine Kazan,Directed,1
+Celtic Glasgow,Vissel Kobe,Directed,1
+Celtic Glasgow,West Ham Utd.,Directed,1
+Celtic Glasgow,Wisla Cracovie,Directed,1
+Cesena,Brescia,Directed,1
+Cesena,Chievo Verona,Directed,1
+Cesena,Parma,Directed,1
+Charlton,Bolton,Directed,1
+Charlton,FC Arsenal,Directed,1
+Charlton,FC Everton,Directed,1
+Charlton,FC Liverpool,Directed,2
+Charlton,FC Sochaux,Directed,1
+Charlton,FC Zürich,Directed,1
+Charlton,Glasgow Rangers,Directed,1
+Charlton,Ipswich Town,Directed,3
+Charlton,Leicester City,Directed,1
+Charlton,Lovech,Directed,1
+Charlton,Newcastle Utd.,Directed,1
+Charlton,PSV Eindhoven,Directed,1
+Charlton,Sheff Wed,Directed,1
+Charlton,Tottenham,Directed,2
+Charlton,Wimbledon,Directed,1
+Chelsea,AC Le Havre,Directed,1
+Chelsea,AC Milan,Directed,1
+Chelsea,AC Parma,Directed,2
+Chelsea,AS Monaco,Directed,1
+Chelsea,AS Roma,Directed,2
+Chelsea,Ajax,Directed,2
+Chelsea,Anzhi,Directed,1
+Chelsea,Athletic,Directed,2
+Chelsea,Atlético Madrid,Directed,3
+Chelsea,Audax Italiano,Directed,1
+Chelsea,Barcelone,Directed,6
+Chelsea,Barcelone B,Directed,1
+Chelsea,Bay. Leverkusen,Directed,2
+Chelsea,Benfica,Directed,4
+Chelsea,Blackburn,Directed,1
+Chelsea,Bolton,Directed,3
+Chelsea,Bor. Dortmund,Directed,1
+Chelsea,CSKA Moscou,Directed,2
+Chelsea,Charlton,Directed,1
+Chelsea,FC Arsenal,Directed,2
+Chelsea,FC Augsburg,Directed,1
+Chelsea,FC Bâle,Directed,1
+Chelsea,FC Everton,Directed,1
+Chelsea,FC Liverpool,Directed,3
+Chelsea,FC Porto,Directed,3
+Chelsea,FC Southampton,Directed,1
+Chelsea,FC São Paulo,Directed,1
+Chelsea,FC Valencia,Directed,1
+Chelsea,FK Lyn,Directed,1
+Chelsea,Feyenoord,Directed,1
+Chelsea,Fiorentina,Directed,2
+Chelsea,Fluminense,Directed,2
+Chelsea,G. Bordeaux,Directed,1
+Chelsea,Hamburger SV,Directed,1
+Chelsea,Inter,Directed,2
+Chelsea,Internacional,Directed,1
+Chelsea,KRC Genk,Directed,2
+Chelsea,LOSC Lille,Directed,1
+Chelsea,Leicester City,Directed,3
+Chelsea,Loko Moscou,Directed,1
+Chelsea,Manchester City,Directed,2
+Chelsea,Manchester Utd.,Directed,1
+Chelsea,Marseille,Directed,4
+Chelsea,Napoli,Directed,1
+Chelsea,Newcastle Utd.,Directed,1
+Chelsea,OFK Beograd,Directed,1
+Chelsea,Ol. Lyonnais,Directed,2
+Chelsea,PSV Eindhoven,Directed,2
+Chelsea,Paris SG,Directed,1
+Chelsea,QPR,Directed,1
+Chelsea,RB Leipzig,Directed,1
+Chelsea,RSC Anderlecht,Directed,1
+Chelsea,Real Madrid,Directed,4
+Chelsea,Rennes,Directed,2
+Chelsea,Saint-Étienne,Directed,1
+Chelsea,Santos FC,Directed,1
+Chelsea,Sigma Olomouc,Directed,1
+Chelsea,Stoke City,Directed,1
+Chelsea,Torino,Directed,1
+Chelsea,Vitesse,Directed,1
+Chelsea,Werder Bremen,Directed,1
+Chelsea,West Ham Utd.,Directed,3
+Chelsea,Wigan,Directed,1
+Chelsea Res.,Ajax,Directed,1
+Chicago Fire,CA Talleres,Directed,1
+Chievo Verona,Empoli,Directed,1
+Chievo Verona,FC Bologna,Directed,1
+Chievo Verona,Genoa,Directed,1
+Chievo Verona,Siena,Directed,1
+Chivas,CF Pachuca,Directed,2
+Chivas,León,Directed,1
+Chivas,Man City,Directed,1
+Chivas,Monarcas Morelia,Directed,1
+Chivas,Monterrey,Directed,1
+Chivas,Toluca,Directed,2
+Cincinnati,FC São Paulo,Directed,1
+Club Tijuana,Racing Club,Directed,1
+Como,Varteks,Directed,1
+Corinthians,AC Milan,Directed,1
+Corinthians,Bay. Leverkusen,Directed,1
+Corinthians,Benfica,Directed,1
+Corinthians,Boca Juniors,Directed,1
+Corinthians,Coimbra-MG,Directed,1
+Corinthians,FC Porto,Directed,1
+Corinthians,Hamburger SV,Directed,1
+Corinthians,Ol. Lyonnais,Directed,1
+Corinthians,River Plate,Directed,1
+Corinthians,Spartak Moscou,Directed,1
+Corinthians,Werder Bremen,Directed,1
+Coventry City,Blackburn,Directed,1
+Coventry City,FC Liverpool,Directed,1
+Coventry City,Norwich,Directed,1
+Coventry City,West Brom,Directed,1
+Cruzeiro,AC Parma,Directed,1
+Cruzeiro,Paraná,Directed,1
+Cruzeiro,Vasco da Gama,Directed,1
+Crystal Palace,AFC Sunderland,Directed,2
+Crystal Palace,Ajax,Directed,1
+Crystal Palace,Birmingham,Directed,2
+Crystal Palace,Blackburn,Directed,1
+Crystal Palace,Bradford,Directed,1
+Crystal Palace,Celtic Glasgow,Directed,1
+Crystal Palace,Chelsea,Directed,1
+Crystal Palace,FC Liverpool,Directed,2
+Crystal Palace,FC Midtjylland,Directed,1
+Crystal Palace,FC Southampton,Directed,1
+Crystal Palace,LOSC Lille,Directed,1
+Crystal Palace,Leicester City,Directed,1
+Crystal Palace,Newcastle Utd.,Directed,1
+Crystal Palace,Ol. Lyonnais,Directed,1
+Crystal Palace,Olymp. Pirée,Directed,1
+Crystal Palace,Paris SG,Directed,1
+Crystal Palace,Peterborough,Directed,1
+Crystal Palace,QPR,Directed,2
+Crystal Palace,Reading,Directed,1
+Crystal Palace,Skonto,Directed,1
+Crystal Palace,Watford,Directed,1
+Crystal Palace,West Ham Utd.,Directed,2
+Crystal Palace,Wigan,Directed,1
+DL Aerbin,Grêmio,Directed,1
+DL Aerbin,Liaoning FC,Directed,1
+DL Pro,West Brom,Directed,1
+DL Yifang,Atlético Madrid,Directed,1
+DL Yifang,Napoli,Directed,1
+DL Yifang,UD Levante,Directed,1
+Dep. La Coruña,AC Milan,Directed,1
+Dep. La Coruña,Atlas,Directed,1
+Dep. La Coruña,Atlético Madrid,Directed,4
+Dep. La Coruña,Benfica,Directed,1
+Dep. La Coruña,CD Teneriffa,Directed,1
+Dep. La Coruña,Defensor,Directed,1
+Dep. La Coruña,Esp. Barcelona,Directed,1
+Dep. La Coruña,FC Getafe,Directed,1
+Dep. La Coruña,FC Porto,Directed,1
+Dep. La Coruña,Nacional,Directed,1
+Dep. La Coruña,RCD Mallorca,Directed,2
+Dep. La Coruña,Real Zaragoza,Directed,1
+Dep. La Coruña,SD Compostela,Directed,1
+Dep. La Coruña,Sporting CP,Directed,1
+Derby,Ajax,Directed,1
+Derby,Celtic Glasgow,Directed,1
+Derby,G. Bordeaux,Directed,1
+Derby,Hull City,Directed,1
+Derby,Manchester Utd.,Directed,1
+Derby,Norwich,Directed,2
+Derby,Rosenborg,Directed,1
+Derby,Sheff Utd,Directed,1
+Derby,Watford,Directed,1
+Dinamo Kiev,AS Nancy,Directed,1
+Dinamo Kiev,Athletico-PR,Directed,1
+Dinamo Kiev,Atlético-MG,Directed,1
+Dinamo Kiev,CA Colón,Directed,1
+Dinamo Kiev,Cruzeiro,Directed,2
+Dinamo Kiev,Dinamo Minsk,Directed,1
+Dinamo Kiev,Dinamo Zagreb,Directed,3
+Dinamo Kiev,Dnipro,Directed,1
+Dinamo Kiev,FC Bâle,Directed,2
+Dinamo Kiev,FC Sochaux,Directed,1
+Dinamo Kiev,FC São Paulo,Directed,2
+Dinamo Kiev,Fluminense,Directed,1
+Dinamo Kiev,G. Bordeaux,Directed,1
+Dinamo Kiev,Genoa,Directed,1
+Dinamo Kiev,Hajduk Split,Directed,1
+Dinamo Kiev,Hertha BSC,Directed,1
+Dinamo Kiev,Internacional,Directed,2
+Dinamo Kiev,Le Mans UC 72,Directed,1
+Dinamo Kiev,Loko Moscou,Directed,1
+Dinamo Kiev,Metalurg Z.,Directed,1
+Dinamo Kiev,Montpellier,Directed,1
+Dinamo Kiev,Málaga CF,Directed,1
+Dinamo Kiev,PSV Eindhoven,Directed,1
+Dinamo Kiev,Palmeiras,Directed,1
+Dinamo Kiev,RSC Anderlecht,Directed,1
+Dinamo Kiev,Santos FC,Directed,1
+Dinamo Kiev,Skonto,Directed,1
+Dinamo Kiev,Tottenham,Directed,1
+Dinamo Kiev,Udinese,Directed,1
+Dinamo Kiev,Villarreal CF,Directed,1
+Dinamo Kiev,Vélez Sarsfield,Directed,1
+Dinamo Moscou,Dinamo Zagreb,Directed,1
+Dinamo Moscou,Roubine Kazan,Directed,1
+Dinamo Zagreb,NK Zagreb,Directed,1
+Dnipro,Blackburn,Directed,1
+Dnipro,FC Bâle,Directed,1
+Dnipro,FC Getafe,Directed,1
+Dnipro,Hajduk Split,Directed,1
+Dnipro,Internacional,Directed,1
+Dnipro,Metalist,Directed,1
+Dnipro,Rapid Bucarest,Directed,1
+Dnipro,Shakhtar D.,Directed,2
+Dynamo Moscou,Anzhi,Directed,7
+Dynamo Moscou,Bor. Dortmund,Directed,1
+Dynamo Moscou,FC Moscou,Directed,2
+Dynamo Moscou,FC Porto,Directed,6
+Dynamo Moscou,FC Sevilla,Directed,1
+Dynamo Moscou,Galatasaray,Directed,1
+Dynamo Moscou,Manchester Utd.,Directed,1
+Dynamo Moscou,Marseille,Directed,1
+Dynamo Moscou,OFK Beograd,Directed,1
+Dynamo Moscou,River Plate,Directed,1
+Dynamo Moscou,Roubine Kazan,Directed,1
+Dynamo Moscou,SC Braga,Directed,3
+Dynamo Moscou,Sporting CP,Directed,2
+Dynamo Moscou,Standard Liège,Directed,1
+Dynamo Moscou,Torpedo Moscou,Directed,1
+Dynamo Moscou,Trabzonspor,Directed,1
+Dynamo Moscou,Zenit S-Pb,Directed,1
+E. Frankfurt,BSC Young Boys,Directed,1
+E. Frankfurt,Benfica,Directed,1
+E. Frankfurt,Bröndby IF,Directed,1
+E. Frankfurt,FC Utrecht,Directed,1
+EA Guingamp,KRC Genk,Directed,1
+El-Jaish,Al-Rayyan SC,Directed,1
+El-Jaish,América,Directed,1
+El-Jaish,Corinthians,Directed,1
+El-Jaish,Gamba Osaka,Directed,1
+El-Jaish,Marseille,Directed,1
+Empoli,Palermo,Directed,1
+Empoli,Udinese,Directed,1
+Esp. Barcelona,AC Milan,Directed,1
+Esp. Barcelona,Atlético Madrid,Directed,1
+Esp. Barcelona,Benfica,Directed,1
+Esp. Barcelona,Boca Juniors,Directed,1
+Esp. Barcelona,Celta Vigo,Directed,1
+Esp. Barcelona,FC Arsenal,Directed,1
+Esp. Barcelona,FC Bologna,Directed,1
+Esp. Barcelona,G. Bordeaux,Directed,1
+Esp. Barcelona,Marseille,Directed,1
+Esp. Barcelona,Newell's,Directed,1
+Esp. Barcelona,Ol. Lyonnais,Directed,1
+Esp. Barcelona,RCD Mallorca,Directed,1
+Esp. Barcelona,RSC Anderlecht,Directed,1
+Esp. Barcelona,Rayo Vallecano,Directed,1
+Esp. Barcelona,Real Madrid,Directed,1
+Esp. Barcelona,San Lorenzo,Directed,1
+Esp. Barcelona,Steaua Bukarest,Directed,1
+Esp. Barcelona,Vélez Sarsfield,Directed,1
+Estudiantes,Boca Juniors,Directed,1
+Etoile Rouge,Kashima Antlers,Directed,1
+FC Arsenal,1. FC Köln,Directed,1
+FC Arsenal,AJ Auxerre,Directed,2
+FC Arsenal,AS Monaco,Directed,2
+FC Arsenal,Ajax,Directed,1
+FC Arsenal,Atlético Madrid,Directed,1
+FC Arsenal,Atlético-MG,Directed,1
+FC Arsenal,Barcelone,Directed,1
+FC Arsenal,Bay. Leverkusen,Directed,1
+FC Arsenal,Benfica,Directed,1
+FC Arsenal,Bor. Dortmund,Directed,4
+FC Arsenal,Bor. M'gladbach,Directed,1
+FC Arsenal,Brighton,Directed,1
+FC Arsenal,Cardiff,Directed,1
+FC Arsenal,Celta Vigo,Directed,1
+FC Arsenal,Celtic Glasgow,Directed,1
+FC Arsenal,Chelsea,Directed,1
+FC Arsenal,Chivas,Directed,1
+FC Arsenal,Corinthians,Directed,1
+FC Arsenal,Dep. La Coruña,Directed,1
+FC Arsenal,Dinamo Zagreb,Directed,1
+FC Arsenal,FC Bologna,Directed,1
+FC Arsenal,FC Bâle,Directed,1
+FC Arsenal,FC Everton,Directed,2
+FC Arsenal,FC Lorient,Directed,2
+FC Arsenal,FC Sevilla,Directed,2
+FC Arsenal,FC Southampton,Directed,3
+FC Arsenal,FC São Paulo,Directed,1
+FC Arsenal,FC Valencia,Directed,1
+FC Arsenal,Fenerbahce,Directed,1
+FC Arsenal,Feyenoord,Directed,1
+FC Arsenal,Flamengo,Directed,1
+FC Arsenal,Fluminense,Directed,1
+FC Arsenal,G. Bordeaux,Directed,1
+FC Arsenal,Glasgow Rangers,Directed,1
+FC Arsenal,Ipswich Town,Directed,1
+FC Arsenal,KSK Beveren,Directed,1
+FC Arsenal,LOSC Lille,Directed,4
+FC Arsenal,Legia Varsovie,Directed,1
+FC Arsenal,Manchester Utd.,Directed,2
+FC Arsenal,Marseille,Directed,2
+FC Arsenal,Montpellier,Directed,1
+FC Arsenal,Málaga CF,Directed,2
+FC Arsenal,Newcastle Utd.,Directed,1
+FC Arsenal,Ol. Lyonnais,Directed,1
+FC Arsenal,RCD Mallorca,Directed,1
+FC Arsenal,RSC Anderlecht,Directed,1
+FC Arsenal,Real Madrid,Directed,2
+FC Arsenal,SC Bastia,Directed,1
+FC Arsenal,Saint-Étienne,Directed,1
+FC Arsenal,Sampdoria,Directed,1
+FC Arsenal,Servette FC,Directed,1
+FC Arsenal,Sheff Utd,Directed,1
+FC Arsenal,VfB Stuttgart,Directed,1
+FC Arsenal,Villarreal CF,Directed,1
+FC Arsenal,Werder Bremen,Directed,1
+FC Arsenal,Zenit S-Pb,Directed,1
+FC Augsburg,La Gantoise,Directed,1
+FC Augsburg,RB Salzbourg,Directed,1
+FC Augsburg,VfL Wolfsburg,Directed,1
+FC Bayern,1. FC Köln,Directed,1
+FC Bayern,1.FC K'lautern,Directed,1
+FC Bayern,1860 München,Directed,1
+FC Bayern,AS Monaco,Directed,1
+FC Bayern,AS Roma,Directed,1
+FC Bayern,Athletic,Directed,1
+FC Bayern,Atlético Madrid,Directed,1
+FC Bayern,Barcelone,Directed,2
+FC Bayern,Bay. Leverkusen,Directed,4
+FC Bayern,Benfica,Directed,1
+FC Bayern,Bor. Dortmund,Directed,3
+FC Bayern,Bor. M'gladbach,Directed,2
+FC Bayern,Cerro Porteño,Directed,1
+FC Bayern,Dep. La Coruña,Directed,1
+FC Bayern,Esp. Barcelona,Directed,1
+FC Bayern,Estudiantes,Directed,1
+FC Bayern,FC Bâle,Directed,1
+FC Bayern,FC Schalke 04,Directed,1
+FC Bayern,FC São Paulo,Directed,1
+FC Bayern,FC Valencia,Directed,1
+FC Bayern,Fiorentina,Directed,1
+FC Bayern,Genoa,Directed,1
+FC Bayern,Hamburger SV,Directed,2
+FC Bayern,Heerenveen,Directed,1
+FC Bayern,Hertha BSC,Directed,1
+FC Bayern,Juventus Turin,Directed,2
+FC Bayern,Manchester City,Directed,2
+FC Bayern,Marseille,Directed,2
+FC Bayern,Ol. Lyonnais,Directed,1
+FC Bayern,RB Leipzig,Directed,2
+FC Bayern,Real Madrid,Directed,2
+FC Bayern,River Plate,Directed,1
+FC Bayern,Shakhtar D.,Directed,1
+FC Bayern,TSG Hoffenheim,Directed,3
+FC Bayern,Vancouver,Directed,1
+FC Bayern,VfB Stuttgart,Directed,3
+FC Bayern,VfL Bochum,Directed,1
+FC Bayern,VfL Wolfsburg,Directed,2
+FC Bayern,Werder Bremen,Directed,4
+FC Bayern,Zenit S-Pb,Directed,1
+FC Bologna,AS Roma,Directed,2
+FC Bologna,Atalanta BC,Directed,1
+FC Bologna,Brescia,Directed,1
+FC Bologna,Cesena,Directed,1
+FC Bologna,Feyenoord,Directed,1
+FC Bologna,Fiorentina,Directed,1
+FC Bologna,Inter,Directed,1
+FC Bologna,Juventus Turin,Directed,1
+FC Bologna,Lazio Rome,Directed,1
+FC Bologna,Parma,Directed,1
+FC Bologna,Peñarol,Directed,1
+FC Bologna,SPAL,Directed,1
+FC Bologna,Wanderers,Directed,1
+FC Bruges,Ajax,Directed,1
+FC Bruges,KRC Genk,Directed,1
+FC Bruges,KV Oostende,Directed,1
+FC Bruges,Leicester City,Directed,1
+FC Bruges,OGC Nice,Directed,1
+FC Bruges,Once Caldas,Directed,1
+FC Bruges,Rennes,Directed,1
+FC Bruges,Revolution,Directed,1
+FC Bruges,Tottenham,Directed,1
+FC Bâle,Bor. Dortmund,Directed,1
+FC Bâle,CA Colón,Directed,1
+FC Bâle,Chacarita Jrs,Directed,1
+FC Bâle,FC Lugano,Directed,1
+FC Bâle,Grasshoppers,Directed,2
+FC Bâle,Palmeiras,Directed,1
+FC Bâle,Paris SG,Directed,1
+FC Bâle,San Lorenzo,Directed,1
+FC Cogenhague,FC Everton,Directed,1
+FC Cogenhague,Helsingborg,Directed,1
+FC Cogenhague,Norrköping,Directed,1
+FC Cogenhague,Örgryte,Directed,1
+FC Everton,1.FSV Mainz 05,Directed,1
+FC Everton,AFC Sunderland,Directed,2
+FC Everton,Ajax,Directed,1
+FC Everton,Aston Villa,Directed,2
+FC Everton,Atlético Madrid,Directed,2
+FC Everton,Barcelone,Directed,4
+FC Everton,Besiktas,Directed,1
+FC Everton,Burnley FC,Directed,1
+FC Everton,Charlton,Directed,1
+FC Everton,Chelsea,Directed,1
+FC Everton,Coventry City,Directed,1
+FC Everton,Crystal Palace,Directed,2
+FC Everton,FC Arsenal,Directed,4
+FC Everton,FC Cogenhague,Directed,1
+FC Everton,FC Porto,Directed,1
+FC Everton,FC Portsmouth,Directed,1
+FC Everton,FC Southampton,Directed,1
+FC Everton,Ferencváros,Directed,1
+FC Everton,Glasgow Rangers,Directed,1
+FC Everton,Hajduk Split,Directed,1
+FC Everton,Hamburger SV,Directed,1
+FC Everton,Heart of Midl.,Directed,1
+FC Everton,Inter,Directed,1
+FC Everton,Juventus Turin,Directed,1
+FC Everton,KAS Eupen,Directed,1
+FC Everton,Loko Moscou,Directed,2
+FC Everton,Manchester City,Directed,1
+FC Everton,Manchester Utd.,Directed,3
+FC Everton,Marseille,Directed,1
+FC Everton,Middlesbrough,Directed,1
+FC Everton,Millwall,Directed,1
+FC Everton,Motherwell FC,Directed,1
+FC Everton,Napoli,Directed,1
+FC Everton,Newcastle Utd.,Directed,2
+FC Everton,Norwich,Directed,1
+FC Everton,Olymp. Pirée,Directed,1
+FC Everton,RC Lens,Directed,1
+FC Everton,RSC Anderlecht,Directed,1
+FC Everton,Real Sociedad,Directed,1
+FC Everton,River Plate,Directed,1
+FC Everton,Sheff Utd,Directed,1
+FC Everton,Sheff Wed,Directed,1
+FC Everton,Stabæk Fotball,Directed,1
+FC Everton,Standard Liège,Directed,1
+FC Everton,Swansea City,Directed,2
+FC Everton,Tottenham,Directed,3
+FC Everton,Udinese,Directed,1
+FC Everton,Watford,Directed,3
+FC Everton,Wigan,Directed,3
+FC Everton,Wolverhampton,Directed,1
+FC Fulham,AS Nancy,Directed,1
+FC Fulham,AS Roma,Directed,1
+FC Fulham,AZ Alkmaar,Directed,1
+FC Fulham,Aston Villa,Directed,1
+FC Fulham,Brighton,Directed,1
+FC Fulham,Charlton,Directed,1
+FC Fulham,Chelsea,Directed,1
+FC Fulham,FC Everton,Directed,3
+FC Fulham,FC Liverpool,Directed,1
+FC Fulham,FC Metz,Directed,1
+FC Fulham,FC Southampton,Directed,2
+FC Fulham,FC Twente,Directed,2
+FC Fulham,Flamengo,Directed,1
+FC Fulham,G. Bordeaux,Directed,1
+FC Fulham,Gimnasia,Directed,1
+FC Fulham,Juventus Turin,Directed,1
+FC Fulham,Leeds United,Directed,1
+FC Fulham,Manchester Utd.,Directed,1
+FC Fulham,Marseille,Directed,1
+FC Fulham,Middlesbrough,Directed,1
+FC Fulham,Newcastle Utd.,Directed,3
+FC Fulham,OGC Nice,Directed,1
+FC Fulham,Ol. Lyonnais,Directed,2
+FC Fulham,Olymp. Pirée,Directed,1
+FC Fulham,RC Lens,Directed,1
+FC Fulham,Revolution,Directed,1
+FC Fulham,Shakhtar D.,Directed,1
+FC Fulham,Swansea City,Directed,1
+FC Fulham,Tottenham,Directed,2
+FC Fulham,Watford,Directed,2
+FC Fulham,Werder Bremen,Directed,1
+FC Fulham,West Brom,Directed,1
+FC Fulham,West Ham Utd.,Directed,4
+FC Fulham,Wigan,Directed,1
+FC Fulham,Wolverhampton,Directed,1
+FC Getafe,Barcelone,Directed,2
+FC Getafe,FC Valencia,Directed,2
+FC Getafe,Independiente,Directed,1
+FC Getafe,LDU Quito,Directed,1
+FC Getafe,Real Madrid,Directed,2
+FC Getafe,Real Valladolid,Directed,1
+FC Getafe,Sampdoria,Directed,1
+FC Getafe,Villarreal CF,Directed,1
+FC Granada,CD Teneriffa,Directed,1
+FC Granada,Dinamo Kiev,Directed,1
+FC Granada,Hilal,Directed,1
+FC Granada,Palmeiras,Directed,1
+FC Granada,Sporting CP,Directed,1
+FC Granada,Watford,Directed,1
+FC Groningen,IFK Göteborg,Directed,1
+FC Liverpool,AC Le Havre,Directed,1
+FC Liverpool,AC Milan,Directed,1
+FC Liverpool,AFC Sunderland,Directed,2
+FC Liverpool,AJ Auxerre,Directed,2
+FC Liverpool,AS Monaco,Directed,2
+FC Liverpool,AS Roma,Directed,4
+FC Liverpool,Ajax,Directed,2
+FC Liverpool,Albacete,Directed,1
+FC Liverpool,Aston Villa,Directed,2
+FC Liverpool,Atlético Madrid,Directed,1
+FC Liverpool,Banik Ostrava,Directed,1
+FC Liverpool,Barcelone,Directed,1
+FC Liverpool,Bay. Leverkusen,Directed,1
+FC Liverpool,Benfica,Directed,1
+FC Liverpool,Birmingham,Directed,1
+FC Liverpool,Blackburn,Directed,1
+FC Liverpool,Blackpool,Directed,1
+FC Liverpool,Bröndby IF,Directed,1
+FC Liverpool,Burnley FC,Directed,1
+FC Liverpool,CA Banfield,Directed,1
+FC Liverpool,CS Sedan,Directed,1
+FC Liverpool,Celta Vigo,Directed,1
+FC Liverpool,Chelsea,Directed,1
+FC Liverpool,Coventry City,Directed,1
+FC Liverpool,Dep. La Coruña,Directed,1
+FC Liverpool,Dinamo Zagreb,Directed,1
+FC Liverpool,Esp. Barcelona,Directed,1
+FC Liverpool,Etoile Rouge,Directed,1
+FC Liverpool,FC Arsenal,Directed,1
+FC Liverpool,FC Bayern,Directed,1
+FC Liverpool,FC Everton,Directed,1
+FC Liverpool,FC Fulham,Directed,2
+FC Liverpool,FC Porto,Directed,1
+FC Liverpool,FC Portsmouth,Directed,1
+FC Liverpool,FC Sevilla,Directed,2
+FC Liverpool,FC Southampton,Directed,7
+FC Liverpool,FC Valencia,Directed,1
+FC Liverpool,Feyenoord,Directed,2
+FC Liverpool,Grêmio,Directed,1
+FC Liverpool,Heerenveen,Directed,1
+FC Liverpool,Hull City,Directed,1
+FC Liverpool,Inter,Directed,1
+FC Liverpool,Juventus Turin,Directed,1
+FC Liverpool,LOSC Lille,Directed,2
+FC Liverpool,Leeds United,Directed,1
+FC Liverpool,Middlesbrough,Directed,1
+FC Liverpool,Málaga CF,Directed,1
+FC Liverpool,Nacional,Directed,1
+FC Liverpool,Newcastle Utd.,Directed,3
+FC Liverpool,Olymp. Pirée,Directed,1
+FC Liverpool,Palmeiras,Directed,1
+FC Liverpool,Paris SG,Directed,1
+FC Liverpool,RB Leipzig,Directed,2
+FC Liverpool,RC Lens,Directed,1
+FC Liverpool,Real Madrid,Directed,1
+FC Liverpool,Real Sociedad,Directed,1
+FC Liverpool,Sporting CP,Directed,1
+FC Liverpool,Stoke City,Directed,1
+FC Liverpool,Swansea City,Directed,1
+FC Liverpool,TSG Hoffenheim,Directed,1
+FC Liverpool,Tottenham,Directed,1
+FC Liverpool,Udinese,Directed,1
+FC Liverpool,Villarreal CF,Directed,1
+FC Liverpool,West Ham Utd.,Directed,2
+FC Liverpool,Wolverhampton,Directed,1
+FC Liverpool,Zenit S-Pb,Directed,1
+FC Lorient,AJ Auxerre,Directed,1
+FC Lorient,Clermont Foot,Directed,1
+FC Lorient,Dijon,Directed,1
+FC Lorient,KV Kortrijk,Directed,1
+FC Metz,Dep. La Coruña,Directed,1
+FC Midtjylland,Atlético-MG,Directed,1
+FC Moscou,Paris SG,Directed,1
+FC Moscou,Racing Club,Directed,1
+FC Moscou,San Lorenzo,Directed,1
+FC Moscou,Wisla Cracovie,Directed,1
+FC Nantes,Al-Arabi SC,Directed,1
+FC Nantes,FC Bruges,Directed,1
+FC Nantes,FC Cogenhague,Directed,1
+FC Nantes,Fenerbahce,Directed,1
+FC Nantes,Fiorentina,Directed,1
+FC Nantes,Galatasaray,Directed,1
+FC Nantes,Olimpia,Directed,1
+FC Nantes,RSC Anderlecht,Directed,1
+FC Nantes,River Plate,Directed,1
+FC Nantes,UD Levante,Directed,1
+FC Nantes,UD Salamanca,Directed,1
+FC Porto,AS Roma,Directed,1
+FC Porto,Al-Duhail SC,Directed,1
+FC Porto,América,Directed,2
+FC Porto,Atlético Madrid,Directed,2
+FC Porto,Atlético-MG,Directed,1
+FC Porto,Barcelone,Directed,1
+FC Porto,Bay. Leverkusen,Directed,1
+FC Porto,Boavista,Directed,1
+FC Porto,Boca Juniors,Directed,1
+FC Porto,CA Banfield,Directed,1
+FC Porto,CA Colón,Directed,1
+FC Porto,CF Belenenses,Directed,1
+FC Porto,CF Pachuca,Directed,1
+FC Porto,CFR Cluj,Directed,1
+FC Porto,Celta Vigo,Directed,1
+FC Porto,Corinthians,Directed,1
+FC Porto,Cruzeiro,Directed,1
+FC Porto,Dep. La Coruña,Directed,1
+FC Porto,FC Granada,Directed,1
+FC Porto,FC Lorient,Directed,1
+FC Porto,FC São Paulo,Directed,1
+FC Porto,FC Twente,Directed,1
+FC Porto,Feyenoord,Directed,1
+FC Porto,Flamengo,Directed,1
+FC Porto,Fluminense,Directed,1
+FC Porto,Galatasaray,Directed,1
+FC Porto,Grêmio,Directed,2
+FC Porto,Inter,Directed,1
+FC Porto,Internacional,Directed,1
+FC Porto,Jaguares,Directed,1
+FC Porto,Juventude,Directed,1
+FC Porto,La Gantoise,Directed,1
+FC Porto,Maldonado,Directed,1
+FC Porto,Marseille,Directed,1
+FC Porto,Marítimo,Directed,2
+FC Porto,Nacional,Directed,2
+FC Porto,Olymp. Pirée,Directed,1
+FC Porto,Panathinaikos,Directed,1
+FC Porto,Paris SG,Directed,1
+FC Porto,Pescara,Directed,1
+FC Porto,Quilmes,Directed,1
+FC Porto,Racing Club,Directed,1
+FC Porto,Rapid Bucarest,Directed,1
+FC Porto,Real Sociedad,Directed,1
+FC Porto,River Plate,Directed,3
+FC Porto,SC Braga,Directed,1
+FC Porto,Santos FC,Directed,2
+FC Porto,Spartak Moscou,Directed,1
+FC Porto,Sporting CP,Directed,1
+FC Porto,Standard Liège,Directed,2
+FC Porto,Tokyo Verdy,Directed,1
+FC Porto,Tombense,Directed,1
+FC Porto,Tottenham,Directed,1
+FC Porto,UD Leiria,Directed,1
+FC Porto,Vitória Setúbal,Directed,2
+FC Porto,Vélez Sarsfield,Directed,1
+FC Porto B,Sporting CP,Directed,1
+FC Portsmouth,AJ Auxerre,Directed,2
+FC Portsmouth,Chelsea,Directed,1
+FC Portsmouth,FC Arsenal,Directed,1
+FC Portsmouth,FC Fulham,Directed,1
+FC Portsmouth,FC Liverpool,Directed,1
+FC Portsmouth,Hajduk Split,Directed,1
+FC Portsmouth,Maccabi Haifa,Directed,1
+FC Portsmouth,Newcastle Utd.,Directed,2
+FC Portsmouth,Once Caldas,Directed,1
+FC Portsmouth,Preston NE,Directed,2
+FC Portsmouth,RC Lens,Directed,1
+FC Portsmouth,Rennes,Directed,1
+FC Portsmouth,Tottenham,Directed,3
+FC Portsmouth,Udinese,Directed,1
+FC Portsmouth,Vitesse,Directed,1
+FC Portsmouth,Yokohama F. M.,Directed,1
+FC Schalke 04,1.FSV Mainz 05,Directed,4
+FC Schalke 04,AC Milan,Directed,2
+FC Schalke 04,Atlético Madrid,Directed,1
+FC Schalke 04,Boca Juniors,Directed,1
+FC Schalke 04,Coritiba FC,Directed,1
+FC Schalke 04,Djurgarden,Directed,1
+FC Schalke 04,F. Düsseldorf,Directed,1
+FC Schalke 04,FC Bayern,Directed,1
+FC Schalke 04,FC Bâle,Directed,2
+FC Schalke 04,FC Cogenhague,Directed,1
+FC Schalke 04,FC Nantes,Directed,1
+FC Schalke 04,FC Sevilla,Directed,1
+FC Schalke 04,FC Twente,Directed,1
+FC Schalke 04,Hansa Rostock,Directed,1
+FC Schalke 04,Man City,Directed,1
+FC Schalke 04,Manchester City,Directed,1
+FC Schalke 04,Nacional,Directed,1
+FC Schalke 04,PSV Eindhoven,Directed,1
+FC Schalke 04,Paris SG,Directed,1
+FC Schalke 04,Peñarol,Directed,1
+FC Schalke 04,Real Madrid,Directed,1
+FC Schalke 04,TSG Hoffenheim,Directed,1
+FC Schalke 04,Tottenham,Directed,1
+FC Schalke 04,VfB Stuttgart,Directed,3
+FC Schalke 04,Wattenscheid 09,Directed,1
+FC Schalke 04,Werder Bremen,Directed,2
+FC Sevilla,AC Milan,Directed,1
+FC Sevilla,AS Monaco,Directed,2
+FC Sevilla,AZ Alkmaar,Directed,1
+FC Sevilla,Ajax,Directed,2
+FC Sevilla,Atalanta BC,Directed,2
+FC Sevilla,Atlético Madrid,Directed,1
+FC Sevilla,Barcelone,Directed,1
+FC Sevilla,Bor. Dortmund,Directed,2
+FC Sevilla,CD Leganés,Directed,1
+FC Sevilla,CDUC,Directed,1
+FC Sevilla,CF Pachuca,Directed,1
+FC Sevilla,Celta Vigo,Directed,1
+FC Sevilla,Chelsea,Directed,1
+FC Sevilla,Corinthians,Directed,1
+FC Sevilla,Coritiba FC,Directed,1
+FC Sevilla,FC Bruges,Directed,1
+FC Sevilla,FC Getafe,Directed,1
+FC Sevilla,FC Liverpool,Directed,1
+FC Sevilla,FC Nantes,Directed,2
+FC Sevilla,FC Porto,Directed,2
+FC Sevilla,FC São Paulo,Directed,2
+FC Sevilla,FC Valencia,Directed,1
+FC Sevilla,Fenerbahce,Directed,1
+FC Sevilla,G. Bordeaux,Directed,1
+FC Sevilla,Genoa,Directed,1
+FC Sevilla,Hannover 96,Directed,1
+FC Sevilla,Inter,Directed,1
+FC Sevilla,Juventus Turin,Directed,1
+FC Sevilla,LOSC Lille,Directed,1
+FC Sevilla,Lanús,Directed,1
+FC Sevilla,Le Mans UC 72,Directed,1
+FC Sevilla,Manchester City,Directed,1
+FC Sevilla,Marseille,Directed,1
+FC Sevilla,Málaga CF,Directed,1
+FC Sevilla,Ol. Lyonnais,Directed,1
+FC Sevilla,PSV Eindhoven,Directed,2
+FC Sevilla,Palermo,Directed,1
+FC Sevilla,Paris SG,Directed,1
+FC Sevilla,RB Salzbourg,Directed,1
+FC Sevilla,RC Lens,Directed,2
+FC Sevilla,RCD Mallorca,Directed,1
+FC Sevilla,Real Madrid,Directed,2
+FC Sevilla,Rennes,Directed,1
+FC Sevilla,River Plate,Directed,1
+FC Sevilla,SD Eibar,Directed,1
+FC Sevilla,Sampdoria,Directed,2
+FC Sevilla,Spartak Moscou,Directed,1
+FC Sevilla,Sporting CP,Directed,1
+FC Sevilla,Stade Reims,Directed,1
+FC Sevilla,Standard Liège,Directed,1
+FC Sevilla,Stoke City,Directed,1
+FC Sevilla,Tigres UANL,Directed,1
+FC Sevilla,Tottenham,Directed,2
+FC Sevilla,Toulouse,Directed,1
+FC Sevilla,UD Levante,Directed,1
+FC Sevilla,VfB Stuttgart,Directed,1
+FC Sevilla,Villarreal CF,Directed,1
+FC Sevilla,Werder Bremen,Directed,1
+FC Sevilla,Wolverhampton,Directed,1
+FC Sevilla,Zenit S-Pb,Directed,1
+FC Sochaux,Atlético-PR,Directed,1
+FC Sochaux,Austria Vienne,Directed,1
+FC Sochaux,EA Guingamp,Directed,1
+FC Sochaux,Xamax,Directed,1
+FC Southampton,AFC Sunderland,Directed,1
+FC Southampton,AS Monaco,Directed,1
+FC Southampton,AS Roma,Directed,1
+FC Southampton,Ajax,Directed,1
+FC Southampton,Aston Villa,Directed,1
+FC Southampton,BSC Young Boys,Directed,1
+FC Southampton,Birmingham,Directed,1
+FC Southampton,Blackburn,Directed,1
+FC Southampton,Blackpool,Directed,1
+FC Southampton,Bor. M'gladbach,Directed,1
+FC Southampton,Bröndby IF,Directed,1
+FC Southampton,Burnley FC,Directed,1
+FC Southampton,Celtic Glasgow,Directed,4
+FC Southampton,Chelsea,Directed,3
+FC Southampton,Derby,Directed,2
+FC Southampton,FC Bayern,Directed,1
+FC Southampton,FC Bologna,Directed,1
+FC Southampton,FC Bâle,Directed,1
+FC Southampton,FC Liverpool,Directed,1
+FC Southampton,FC Portsmouth,Directed,1
+FC Southampton,FC Twente,Directed,1
+FC Southampton,Feyenoord,Directed,2
+FC Southampton,Glasgow Rangers,Directed,1
+FC Southampton,Heart of Midl.,Directed,1
+FC Southampton,Hull City,Directed,1
+FC Southampton,Juventus Turin,Directed,1
+FC Southampton,LOSC Lille,Directed,1
+FC Southampton,Lazio Rome,Directed,1
+FC Southampton,Manchester City,Directed,1
+FC Southampton,Málaga CF,Directed,1
+FC Southampton,Napoli,Directed,1
+FC Southampton,Necaxa,Directed,1
+FC Southampton,Norwich,Directed,1
+FC Southampton,Nottm Forest,Directed,1
+FC Southampton,Ol. Lyonnais,Directed,1
+FC Southampton,RB Salzbourg,Directed,1
+FC Southampton,Real Valladolid,Directed,1
+FC Southampton,Sporting CP,Directed,1
+FC Southampton,Stade Brestois,Directed,2
+FC Southampton,Standard Liège,Directed,1
+FC Southampton,Steaua Bukarest,Directed,1
+FC Southampton,Torino,Directed,1
+FC Southampton,Tottenham,Directed,2
+FC Southampton,Troyes,Directed,1
+FC São Paulo,Benfica,Directed,1
+FC São Paulo,Corinthians,Directed,1
+FC São Paulo,FC Sevilla,Directed,1
+FC São Paulo,Guarani,Directed,1
+FC São Paulo,Nacional,Directed,1
+FC São Paulo,Racing Club,Directed,1
+FC São Paulo,Rennes,Directed,1
+FC São Paulo,Santos FC,Directed,1
+FC São Paulo,Shakhtar D.,Directed,1
+FC Twente,Elfsborg,Directed,1
+FC Twente,FC Groningen,Directed,1
+FC Twente,Feyenoord,Directed,1
+FC Twente,Inter,Directed,1
+FC Twente,La Gantoise,Directed,1
+FC Twente,RB Salzbourg,Directed,1
+FC Utrecht,Helsingborg,Directed,1
+FC Valencia,AJ Auxerre,Directed,1
+FC Valencia,AS Monaco,Directed,1
+FC Valencia,Atlético Madrid,Directed,2
+FC Valencia,Barcelone,Directed,1
+FC Valencia,Benfica,Directed,6
+FC Valencia,Boca Juniors,Directed,1
+FC Valencia,Celta Vigo,Directed,2
+FC Valencia,Chelsea,Directed,2
+FC Valencia,Dep. La Coruña,Directed,1
+FC Valencia,Empoli,Directed,1
+FC Valencia,FC Arsenal,Directed,2
+FC Valencia,FC Bruges,Directed,1
+FC Valencia,FC Getafe,Directed,3
+FC Valencia,FC Liverpool,Directed,1
+FC Valencia,FC Porto,Directed,1
+FC Valencia,Fenerbahce,Directed,1
+FC Valencia,G. Bordeaux,Directed,1
+FC Valencia,Galatasaray,Directed,1
+FC Valencia,Gimnasia,Directed,1
+FC Valencia,Inter,Directed,2
+FC Valencia,Internacional,Directed,1
+FC Valencia,Juventus Turin,Directed,2
+FC Valencia,LOSC Lille,Directed,1
+FC Valencia,Lazio Rome,Directed,2
+FC Valencia,Manchester City,Directed,1
+FC Valencia,Milan,Directed,1
+FC Valencia,Monterrey,Directed,1
+FC Valencia,Montpellier,Directed,1
+FC Valencia,Málaga CF,Directed,2
+FC Valencia,Napoli,Directed,1
+FC Valencia,Ol. Lyonnais,Directed,2
+FC Valencia,Olymp. Pirée,Directed,1
+FC Valencia,Paris SG,Directed,1
+FC Valencia,RCD Mallorca,Directed,2
+FC Valencia,Racing,Directed,1
+FC Valencia,Racing Club,Directed,1
+FC Valencia,Real Betis,Directed,1
+FC Valencia,Real Madrid,Directed,2
+FC Valencia,Real Valladolid,Directed,1
+FC Valencia,Real Zaragoza,Directed,1
+FC Valencia,River Plate,Directed,1
+FC Valencia,Rosenborg,Directed,1
+FC Valencia,SC Braga,Directed,1
+FC Valencia,Sampdoria,Directed,1
+FC Valencia,Santos FC,Directed,1
+FC Valencia,Sporting CP,Directed,3
+FC Valencia,UD Almería,Directed,1
+FC Valencia,UD Levante,Directed,1
+FC Valencia,Villarreal CF,Directed,1
+FC Valencia,Zenit S-Pb,Directed,1
+Fenerbahce,AS Nancy,Directed,1
+Fenerbahce,Ankaraspor,Directed,1
+Fenerbahce,Aston Villa,Directed,1
+Fenerbahce,Atlético Madrid,Directed,1
+Fenerbahce,BSC Young Boys,Directed,1
+Fenerbahce,Basaksehir,Directed,1
+Fenerbahce,Bay. Leverkusen,Directed,1
+Fenerbahce,Bursaspor,Directed,1
+Fenerbahce,Celta Vigo,Directed,1
+Fenerbahce,Chelsea,Directed,2
+Fenerbahce,Corinthians,Directed,2
+Fenerbahce,Cruzeiro,Directed,2
+Fenerbahce,Denizlispor,Directed,1
+Fenerbahce,Eskisehirspor,Directed,1
+Fenerbahce,FC Bologna,Directed,1
+Fenerbahce,FC São Paulo,Directed,2
+Fenerbahce,FC Valencia,Directed,1
+Fenerbahce,FK Obilic,Directed,1
+Fenerbahce,Gaziantepspor,Directed,1
+Fenerbahce,Genclerbirligi,Directed,1
+Fenerbahce,Istanbulspor,Directed,2
+Fenerbahce,Juventus Turin,Directed,3
+Fenerbahce,Karabükspor,Directed,1
+Fenerbahce,Kayserispor,Directed,3
+Fenerbahce,LOSC Lille,Directed,2
+Fenerbahce,Manchester City,Directed,1
+Fenerbahce,Manchester Utd.,Directed,2
+Fenerbahce,Marseille,Directed,1
+Fenerbahce,Newcastle Utd.,Directed,1
+Fenerbahce,Perugia,Directed,1
+Fenerbahce,Ponte Preta,Directed,1
+Fenerbahce,RB Salzbourg,Directed,1
+Fenerbahce,RCD Mallorca,Directed,1
+Fenerbahce,River Plate,Directed,1
+Fenerbahce,Spartak Moscou,Directed,1
+Fenerbahce,Sporting CP,Directed,1
+Fenerbahce,Standard Liège,Directed,1
+Fenerbahce,Zenit S-Pb,Directed,1
+Feyenoord,AZ Alkmaar,Directed,1
+Feyenoord,Atlético-PR,Directed,1
+Feyenoord,Benfica,Directed,1
+Feyenoord,Busan I'Cons,Directed,1
+Feyenoord,CDUC,Directed,1
+Feyenoord,El Ahly,Directed,1
+Feyenoord,FC Bayern,Directed,1
+Feyenoord,FC Twente,Directed,1
+Feyenoord,FC Utrecht,Directed,1
+Feyenoord,Partizan,Directed,1
+Feyenoord,Roda JC,Directed,1
+Feyenoord,U. de Chile,Directed,1
+Feyenoord,Urawa Reds,Directed,1
+Feyenoord,Örgryte,Directed,1
+Fiorentina,AC Milan,Directed,1
+Fiorentina,AS Livorno,Directed,1
+Fiorentina,AS Roma,Directed,1
+Fiorentina,Arezzo,Directed,1
+Fiorentina,Atalanta BC,Directed,2
+Fiorentina,Atlético-PR,Directed,1
+Fiorentina,Benfica,Directed,1
+Fiorentina,Brescia,Directed,1
+Fiorentina,Cagliari,Directed,1
+Fiorentina,Catania Calcio,Directed,1
+Fiorentina,Chievo Verona,Directed,1
+Fiorentina,Empoli,Directed,1
+Fiorentina,FC Bayern,Directed,1
+Fiorentina,FC Bologna,Directed,2
+Fiorentina,FC Bâle,Directed,1
+Fiorentina,FC Everton,Directed,1
+Fiorentina,FC Porto,Directed,1
+Fiorentina,Fluminense,Directed,1
+Fiorentina,Genoa,Directed,3
+Fiorentina,Hamburger SV,Directed,1
+Fiorentina,Hellas Verona,Directed,1
+Fiorentina,Juventus Turin,Directed,3
+Fiorentina,Lazio Rome,Directed,1
+Fiorentina,Lecce,Directed,1
+Fiorentina,PSV Eindhoven,Directed,1
+Fiorentina,Palermo,Directed,3
+Fiorentina,Palmeiras,Directed,1
+Fiorentina,Parma,Directed,1
+Fiorentina,Partizan,Directed,2
+Fiorentina,Perugia,Directed,1
+Fiorentina,Piacenza,Directed,1
+Fiorentina,RNK Split,Directed,1
+Fiorentina,Real Betis,Directed,1
+Fiorentina,River Plate,Directed,1
+Fiorentina,Rosario Central,Directed,1
+Fiorentina,SPAL,Directed,1
+Fiorentina,Sassuolo,Directed,2
+Fiorentina,Torino,Directed,2
+Fiorentina,Toulouse,Directed,1
+Fiorentina,Treviso,Directed,1
+Fiorentina,UD Almería,Directed,1
+Fiorentina,Udinese,Directed,3
+Fiorentina,VfB Stuttgart,Directed,1
+Fiorentina,Villarreal CF,Directed,2
+Fiorentina,West Ham Utd.,Directed,1
+Flamengo,AS Roma,Directed,1
+Flamengo,Atlético Madrid,Directed,1
+Flamengo,CSKA Moscou,Directed,2
+Flamengo,Cruzeiro,Directed,1
+Flamengo,Fiorentina,Directed,1
+Flamengo,Fluminense,Directed,1
+Flamengo,Inter,Directed,1
+Florentia,Taranto,Directed,1
+Fluminense,Hilal,Directed,1
+Fluminense,Palmeiras,Directed,1
+G. Bordeaux,AC Milan,Directed,1
+G. Bordeaux,Atl. Nacional,Directed,1
+G. Bordeaux,Benfica,Directed,1
+G. Bordeaux,Cruzeiro,Directed,1
+G. Bordeaux,Dep. La Coruña,Directed,1
+G. Bordeaux,FC Lorient,Directed,2
+G. Bordeaux,FC Schalke 04,Directed,1
+G. Bordeaux,FC Sochaux,Directed,1
+G. Bordeaux,Grêmio,Directed,1
+G. Bordeaux,LOSC Lille,Directed,1
+G. Bordeaux,La Gantoise,Directed,1
+G. Bordeaux,Loko Moscou,Directed,1
+G. Bordeaux,Ludogorets,Directed,1
+G. Bordeaux,OGC Nice,Directed,1
+G. Bordeaux,Ol. Lyonnais,Directed,1
+G. Bordeaux,RC Lens,Directed,1
+G. Bordeaux,RCD Mallorca,Directed,1
+G. Bordeaux,SC Braga,Directed,1
+G. Bordeaux,SM Caen,Directed,1
+G. Bordeaux,Spartak Moscou,Directed,1
+G. Bordeaux,Stade Reims,Directed,1
+G. Bordeaux,Toulouse,Directed,1
+G. Bordeaux,Valenciennes FC,Directed,1
+G. Bordeaux,Werder Bremen,Directed,1
+GZ Evergrande,Atlético Madrid,Directed,1
+GZ Evergrande,BJ Renhe,Directed,1
+GZ Evergrande,Barcelone,Directed,1
+GZ Evergrande,Benfica,Directed,1
+GZ Evergrande,Bor. Dortmund,Directed,1
+GZ Evergrande,Botafogo,Directed,1
+GZ Evergrande,Cruzeiro,Directed,1
+GZ Evergrande,DL Aerbin,Directed,1
+GZ Evergrande,FC Bologna,Directed,1
+GZ Evergrande,Fluminense,Directed,1
+GZ Evergrande,GZ R&F,Directed,1
+GZ Evergrande,Genoa,Directed,1
+GZ Evergrande,Partizan,Directed,1
+GZ Evergrande,QD Jonoon,Directed,1
+GZ Evergrande,RB Salzbourg,Directed,1
+GZ Evergrande,SD Luneng,Directed,1
+GZ Evergrande,Tombense,Directed,1
+GZ Evergrande,Tottenham,Directed,1
+GZ R&F,M. Tel Aviv,Directed,1
+GZ Renhe,Dynamo Moscou,Directed,1
+Galatasaray,AFC Sunderland,Directed,1
+Galatasaray,Blackburn,Directed,1
+Galatasaray,Bor. M'gladbach,Directed,1
+Galatasaray,Denizlispor,Directed,1
+Galatasaray,Dinamo,Directed,1
+Galatasaray,Dinamo Kiev,Directed,1
+Galatasaray,Eskisehirspor,Directed,1
+Galatasaray,FC Cogenhague,Directed,1
+Galatasaray,FC Metz,Directed,2
+Galatasaray,FC Porto,Directed,1
+Galatasaray,FC Schalke 04,Directed,1
+Galatasaray,FC São Paulo,Directed,1
+Galatasaray,Genclerbirligi,Directed,1
+Galatasaray,Grêmio,Directed,1
+Galatasaray,Inter,Directed,1
+Galatasaray,Kasimpasa,Directed,2
+Galatasaray,Kayserispor,Directed,1
+Galatasaray,LOSC Lille,Directed,1
+Galatasaray,Lazio Rome,Directed,1
+Galatasaray,Manchester City,Directed,1
+Galatasaray,Ol. Lyonnais,Directed,2
+Galatasaray,Osmanlispor,Directed,1
+Galatasaray,Rapid Bucarest,Directed,1
+Galatasaray,Real Madrid,Directed,1
+Galatasaray,Samsunspor,Directed,1
+Galatasaray,Sporting CP,Directed,2
+Galatasaray,Standard Liège,Directed,1
+Galatasaray,Steaua Bukarest,Directed,1
+Galatasaray,Trabzonspor,Directed,2
+Galatasaray,Univ. Craiova,Directed,1
+Galatasaray,VfB Stuttgart,Directed,1
+Galatasaray,VfL Wolfsburg,Directed,1
+Gaziantepspor,Bursaspor,Directed,1
+Gaziantepspor,ES Sahel,Directed,1
+Gaziantepspor,Independiente,Directed,1
+Gaziantepspor,Loko Moscou,Directed,1
+Genclerbirligi,Besiktas,Directed,1
+Genclerbirligi,Denizlispor,Directed,1
+Genclerbirligi,KRC Genk,Directed,1
+Genoa,AC Milan,Directed,4
+Genoa,AEK Athènes,Directed,1
+Genoa,Atalanta BC,Directed,2
+Genoa,Boca Juniors,Directed,1
+Genoa,Chievo Verona,Directed,1
+Genoa,Dinamo Zagreb,Directed,1
+Genoa,FC Portsmouth,Directed,1
+Genoa,FC Schalke 04,Directed,1
+Genoa,FC Sevilla,Directed,1
+Genoa,FC Valencia,Directed,1
+Genoa,Fiorentina,Directed,2
+Genoa,Inter,Directed,5
+Genoa,Juventus,Directed,1
+Genoa,Juventus Turin,Directed,5
+Genoa,Olymp. Pirée,Directed,1
+Genoa,Palermo,Directed,2
+Genoa,Parma,Directed,3
+Genoa,Peñarol,Directed,1
+Genoa,Real Zaragoza,Directed,2
+Genoa,Reggina,Directed,1
+Genoa,River Plate,Directed,1
+Genoa,Rostov,Directed,1
+Genoa,SC Braga,Directed,1
+Genoa,Santos FC,Directed,1
+Genoa,Sassuolo,Directed,1
+Genoa,Siena,Directed,2
+Genoa,Sparta Prague,Directed,1
+Genoa,Sporting CP,Directed,1
+Genoa,UD Almería,Directed,1
+Glasgow Rangers,AZ Alkmaar,Directed,1
+Glasgow Rangers,Ajax,Directed,1
+Glasgow Rangers,Barcelone,Directed,2
+Glasgow Rangers,Blackburn,Directed,1
+Glasgow Rangers,Bor. Dortmund,Directed,1
+Glasgow Rangers,Burnley FC,Directed,1
+Glasgow Rangers,Chelsea,Directed,1
+Glasgow Rangers,Etoile Rouge,Directed,1
+Glasgow Rangers,FC Everton,Directed,1
+Glasgow Rangers,FC Fulham,Directed,1
+Glasgow Rangers,Feyenoord,Directed,2
+Glasgow Rangers,Hibernian FC,Directed,2
+Glasgow Rangers,Odense BK,Directed,1
+Glasgow Rangers,Panathinaikos,Directed,1
+Glasgow Rangers,RSC Anderlecht,Directed,1
+Glasgow Rangers,Rapid Vienne,Directed,1
+Glasgow Rangers,Toronto FC,Directed,1
+Grasshoppers,BSC Young Boys,Directed,1
+Grasshoppers,Danubio FC,Directed,1
+Grêmio,Dnipro,Directed,1
+Grêmio,FC Porto,Directed,1
+Grêmio,Shakhtar D.,Directed,1
+Guimarães B,FC Porto,Directed,1
+HB CFFC,AS Roma,Directed,1
+HB CFFC,BJ Guoan,Directed,1
+HB CFFC,Besiktas,Directed,1
+HB CFFC,GZ Evergrande,Directed,1
+HB CFFC,GZ R&F,Directed,2
+HB CFFC,HN Jianye,Directed,1
+HB CFFC,HZ Greentown,Directed,1
+HB CFFC,JS Suning,Directed,1
+HB CFFC,Juventus Turin,Directed,1
+HB CFFC,Liaoning FC,Directed,1
+HB CFFC,SD Luneng,Directed,1
+HB CFFC,Trabzonspor,Directed,1
+HN Jianye,Sparta Prague,Directed,1
+Hajduk Split,Dinamo Zagreb,Directed,1
+Hamburger SV,1.FC K'lautern,Directed,2
+Hamburger SV,1.FSV Mainz 05,Directed,2
+Hamburger SV,1860 München,Directed,1
+Hamburger SV,AZ Alkmaar,Directed,1
+Hamburger SV,Ajax,Directed,1
+Hamburger SV,Atlético-MG,Directed,1
+Hamburger SV,Bor. Dortmund,Directed,1
+Hamburger SV,Bor. M'gladbach,Directed,1
+Hamburger SV,Chelsea Res.,Directed,1
+Hamburger SV,Dinamo Zagreb,Directed,1
+Hamburger SV,FC Bayern,Directed,1
+Hamburger SV,FC Groningen,Directed,1
+Hamburger SV,FC Schalke 04,Directed,1
+Hamburger SV,FC Twente,Directed,1
+Hamburger SV,Fluminense,Directed,1
+Hamburger SV,Glasgow Rangers,Directed,1
+Hamburger SV,Grêmio,Directed,1
+Hamburger SV,Hertha BSC,Directed,2
+Hamburger SV,Iraty SC,Directed,1
+Hamburger SV,Lazio Rome,Directed,1
+Hamburger SV,Lech Poznan,Directed,1
+Hamburger SV,Marseille,Directed,1
+Hamburger SV,Nacional,Directed,1
+Hamburger SV,Napoli,Directed,1
+Hamburger SV,RSC Anderlecht,Directed,1
+Hamburger SV,River Plate,Directed,1
+Hamburger SV,San Lorenzo,Directed,1
+Hamburger SV,Sparta Prague,Directed,1
+Hamburger SV,Standard Liège,Directed,1
+Hamburger SV,Tottenham,Directed,3
+Hamburger SV,VfB Stuttgart,Directed,1
+Hamburger SV,VfL Wolfsburg,Directed,1
+Hamburger SV,Villarreal CF,Directed,1
+Hannover 96,1.FC Nürnberg,Directed,1
+Hannover 96,1.FSV Mainz 05,Directed,1
+Hannover 96,Roubine Kazan,Directed,1
+Hannover 96,Slovan Liberec,Directed,1
+Hannover 96,TSG Hoffenheim,Directed,1
+Hannover 96,VfL Bochum,Directed,1
+Hannover 96,VfL Wolfsburg,Directed,1
+Hansa Rostock,Helsingborg,Directed,1
+Heerenveen,Malmö FF,Directed,1
+Hellas Verona,CD Cruz Azul,Directed,1
+Hellas Verona,FC Porto,Directed,1
+Hellas Verona,Inter,Directed,1
+Hellas Verona,Man City,Directed,1
+Hellas Verona,Piacenza,Directed,1
+Hellas Verona,Sassuolo,Directed,1
+Hellas Verona,Udinese,Directed,1
+Hertha BSC,1. FC Köln,Directed,1
+Hertha BSC,AC Milan,Directed,1
+Hertha BSC,Arm. Bielefeld,Directed,1
+Hertha BSC,Etoile Rouge,Directed,1
+Hertha BSC,FC Augsburg,Directed,1
+Hertha BSC,FC Bâle,Directed,1
+Hertha BSC,FC Schalke 04,Directed,1
+Hertha BSC,FC Zürich,Directed,1
+Hertha BSC,Grêmio,Directed,1
+Hertha BSC,OGC Nice,Directed,1
+Hertha BSC,Ol. Lyonnais,Directed,1
+Hertha BSC,RB Leipzig,Directed,2
+Hertha BSC,RB Salzbourg,Directed,1
+Hertha BSC,RSC Anderlecht,Directed,1
+Hertha BSC,SC Fribourg,Directed,1
+Hertha BSC,São Caetano,Directed,1
+Hertha BSC,VfB Stuttgart,Directed,1
+Hertha BSC,Watford,Directed,1
+Hilal,Al Qadisiyah,Directed,1
+Hilal,Fluminense,Directed,1
+Hilal,Hamburger SV,Directed,1
+Hilal,Real Betis,Directed,1
+Hilal,SM Caen,Directed,1
+Hilal,Steaua Bukarest,Directed,1
+Hilal,West Brom,Directed,1
+Huddersfield,AS Monaco,Directed,2
+Huddersfield,Derby,Directed,1
+Huddersfield,Manchester City,Directed,1
+Huddersfield,Montpellier,Directed,2
+Huddersfield,Norwich,Directed,1
+Hull City,FC Everton,Directed,1
+Hull City,FC Fulham,Directed,1
+Hull City,FC Liverpool,Directed,1
+Hull City,Norwich,Directed,1
+Hull City,Palermo,Directed,1
+Hull City,Reading,Directed,1
+Hull City,Rennes,Directed,1
+Hull City,Stoke City,Directed,1
+Hull City,Tottenham,Directed,4
+Hull City,West Brom,Directed,1
+Hull City,West Ham Utd.,Directed,1
+Hércules CF,Bor. Dortmund,Directed,1
+Independiente,Argentinos Jrs.,Directed,1
+Independiente,Saturn,Directed,1
+Inter,AC Milan,Directed,1
+Inter,AC Parma,Directed,4
+Inter,AS Monaco,Directed,2
+Inter,AS Roma,Directed,5
+Inter,Ajax,Directed,1
+Inter,Atalanta BC,Directed,3
+Inter,Atlético Madrid,Directed,2
+Inter,Barcelone,Directed,1
+Inter,Bay. Leverkusen,Directed,1
+Inter,Boca Juniors,Directed,2
+Inter,Brescia,Directed,1
+Inter,Cagliari,Directed,2
+Inter,Cardiff,Directed,1
+Inter,Cesena,Directed,1
+Inter,Chievo Verona,Directed,1
+Inter,Coventry City,Directed,1
+Inter,Defensor,Directed,1
+Inter,Dinamo,Directed,1
+Inter,Dinamo Zagreb,Directed,1
+Inter,FC Arsenal,Directed,1
+Inter,FC Bayern,Directed,2
+Inter,FC Bologna,Directed,3
+Inter,FC Granada,Directed,1
+Inter,FC Porto,Directed,3
+Inter,FC Portsmouth,Directed,1
+Inter,FC Valencia,Directed,2
+Inter,Fiorentina,Directed,2
+Inter,Flamengo,Directed,2
+Inter,Florentia,Directed,1
+Inter,Galatasaray,Directed,1
+Inter,Genoa,Directed,8
+Inter,Hertha BSC,Directed,1
+Inter,Internacional,Directed,1
+Inter,Juventus Turin,Directed,3
+Inter,Lazio Rome,Directed,4
+Inter,Manchester City,Directed,1
+Inter,Manchester Utd.,Directed,1
+Inter,Milan,Directed,3
+Inter,Napoli,Directed,1
+Inter,OGC Nice,Directed,1
+Inter,Ol. Lyonnais,Directed,1
+Inter,PSV Eindhoven,Directed,1
+Inter,Palermo,Directed,2
+Inter,Parma,Directed,3
+Inter,Perugia,Directed,1
+Inter,Pescara,Directed,1
+Inter,Peñarol,Directed,1
+Inter,Racing Club,Directed,2
+Inter,Real Madrid,Directed,4
+Inter,Reggina,Directed,1
+Inter,River Plate,Directed,1
+Inter,Sampdoria,Directed,4
+Inter,Santos FC,Directed,2
+Inter,Sassuolo,Directed,2
+Inter,Sporting CP,Directed,1
+Inter,Standard Liège,Directed,1
+Inter,Ternana,Directed,1
+Inter,Tottenham,Directed,1
+Inter,U. de Chile,Directed,1
+Inter,Udinese,Directed,2
+Inter,VfL Wolfsburg,Directed,1
+Inter,Vicenza,Directed,1
+Inter,Vélez Sarsfield,Directed,1
+Inter Miami CF,Monterrey,Directed,1
+Internacional,Al-Ain FC,Directed,1
+Internacional,FC São Paulo,Directed,1
+Internacional,Fiorentina,Directed,1
+Internacional,Paraná,Directed,1
+Internacional,San Lorenzo,Directed,1
+Internacional,Udinese,Directed,2
+Ipswich Town,Blackburn,Directed,1
+Ipswich Town,RCD Mallorca,Directed,1
+Ipswich Town,Sampdoria,Directed,1
+Ipswich Town,Wimbledon,Directed,1
+Iraklis,LOSC Lille,Directed,1
+Ittihad,Atlético-PR,Directed,1
+Ittihad,Corinthians,Directed,1
+Ittihad,Cruzeiro,Directed,1
+Ittihad,Galatasaray,Directed,1
+Ittihad,PAOK Saloniki,Directed,1
+Ittihad,Sharjah FC,Directed,1
+Ittihad,Vasco da Gama,Directed,1
+JS Guoxin Sainty,FC Getafe,Directed,1
+JS Sainty,FC Seoul,Directed,1
+JS Suning,Chelsea,Directed,1
+JS Suning,HZ Greentown,Directed,2
+JS Suning,Racing Club,Directed,1
+JS Suning,SH Shenxin,Directed,1
+JS Suning,Shakhtar D.,Directed,1
+Jeonbuk Hyundai,Daejeon Citizen,Directed,1
+Jeonbuk Hyundai,Suwon Bluewings,Directed,1
+Juventus,Man City,Directed,1
+Juventus,Marseille,Directed,1
+Juventus Turin,AC Milan,Directed,3
+Juventus Turin,AC Parma,Directed,3
+Juventus Turin,AS Monaco,Directed,1
+Juventus Turin,AS Roma,Directed,4
+Juventus Turin,Ajax,Directed,2
+Juventus Turin,Atalanta BC,Directed,5
+Juventus Turin,Atlético Madrid,Directed,1
+Juventus Turin,Barcelone,Directed,1
+Juventus Turin,Bari,Directed,1
+Juventus Turin,Bay. Leverkusen,Directed,1
+Juventus Turin,Boca Juniors,Directed,1
+Juventus Turin,Brescia,Directed,2
+Juventus Turin,CSKA Moscou,Directed,1
+Juventus Turin,Cagliari,Directed,1
+Juventus Turin,Catania Calcio,Directed,1
+Juventus Turin,Cesena,Directed,1
+Juventus Turin,Chelsea,Directed,1
+Juventus Turin,Chievo Verona,Directed,1
+Juventus Turin,Danubio FC,Directed,2
+Juventus Turin,Dep. La Coruña,Directed,1
+Juventus Turin,Dinamo Zagreb,Directed,1
+Juventus Turin,Empoli,Directed,2
+Juventus Turin,FC Arsenal,Directed,2
+Juventus Turin,FC Bayern,Directed,2
+Juventus Turin,FC Liverpool,Directed,1
+Juventus Turin,FC Porto,Directed,1
+Juventus Turin,FC Schalke 04,Directed,1
+Juventus Turin,FC Sevilla,Directed,2
+Juventus Turin,FC Valencia,Directed,1
+Juventus Turin,Fiorentina,Directed,4
+Juventus Turin,Genoa,Directed,8
+Juventus Turin,Hamburger SV,Directed,1
+Juventus Turin,Hellas Verona,Directed,1
+Juventus Turin,Inter,Directed,2
+Juventus Turin,Lazio Rome,Directed,3
+Juventus Turin,Manchester City,Directed,2
+Juventus Turin,Marseille,Directed,1
+Juventus Turin,Milan,Directed,1
+Juventus Turin,Napoli,Directed,3
+Juventus Turin,Newcastle Utd.,Directed,1
+Juventus Turin,Ol. Lyonnais,Directed,1
+Juventus Turin,Palermo,Directed,2
+Juventus Turin,Paris SG,Directed,1
+Juventus Turin,Parma,Directed,2
+Juventus Turin,Perugia,Directed,1
+Juventus Turin,Real Madrid,Directed,2
+Juventus Turin,Sassuolo,Directed,4
+Juventus Turin,Standard Liège,Directed,1
+Juventus Turin,Ternana,Directed,1
+Juventus Turin,Torino,Directed,1
+Juventus Turin,Udinese,Directed,7
+Juventus Turin,Werder Bremen,Directed,1
+KRC Genk,Germ. Beerschot,Directed,1
+KRC Genk,KSC Lokeren,Directed,1
+KRC Genk,KVC Westerlo,Directed,1
+KRC Genk,La Gantoise,Directed,1
+KRC Genk,Philadelphia,Directed,1
+KS Samara,Atlético-MG,Directed,1
+KS Samara,Dynamo Moscou,Directed,1
+KS Samara,Spartak Moscou,Directed,1
+KS Samara,Uralan,Directed,1
+Kashima Antlers,Atlético-MG,Directed,1
+Kashiwa Reysol,Bay. Leverkusen,Directed,1
+Kashiwa Reysol,EC Vitória,Directed,1
+Kashiwa Reysol,Paris SG,Directed,1
+Kawasaki Front.,FC São Paulo,Directed,1
+Konyaspor,Ituano,Directed,1
+Krasnodar,Anzhi,Directed,1
+Krasnodar,CSKA Moscou,Directed,1
+Krasnodar,FC Cogenhague,Directed,1
+Krasnodar,FC São Paulo,Directed,1
+Krasnodar,Genoa,Directed,1
+Krasnodar,Hertha BSC,Directed,1
+Krasnodar,Loko Moscou,Directed,2
+Krasnodar,RB Salzbourg,Directed,1
+Krasnodar,Saint-Étienne,Directed,1
+Kuban Krasnodar,Benfica,Directed,1
+Kuban Krasnodar,CA Osasuna,Directed,1
+Kuban Krasnodar,CFR Cluj,Directed,1
+Kyoto Sanga,Tokyo Verdy,Directed,1
+LA Galaxy,Tottenham,Directed,1
+LA Galaxy,Valenciennes FC,Directed,1
+LA Galaxy,Villarreal CF,Directed,1
+LOSC Lille,1.FC Nürnberg,Directed,1
+LOSC Lille,Ajax,Directed,2
+LOSC Lille,Al-Sadd SC,Directed,1
+LOSC Lille,Atlético-PR,Directed,1
+LOSC Lille,CSKA Sofia,Directed,1
+LOSC Lille,FC Bayern,Directed,1
+LOSC Lille,FC Groningen,Directed,1
+LOSC Lille,FC Sochaux,Directed,1
+LOSC Lille,FC São Paulo,Directed,2
+LOSC Lille,Hamburger SV,Directed,1
+LOSC Lille,La Gantoise,Directed,1
+LOSC Lille,Le Mans UC 72,Directed,1
+LOSC Lille,Marseille,Directed,1
+LOSC Lille,Palermo,Directed,1
+LOSC Lille,Paris SG,Directed,1
+LOSC Lille,RSC Charleroi,Directed,1
+LOSC Lille,SCO Angers,Directed,1
+LOSC Lille,SM Caen,Directed,1
+LOSC Lille,Saint-Étienne,Directed,2
+LOSC Lille,Santos FC,Directed,1
+LOSC Lille,Stade Brestois,Directed,1
+LOSC Lille,Trabzonspor,Directed,1
+LOSC Lille,Villarreal CF,Directed,1
+La Gantoise,RSC Charleroi,Directed,1
+Lazio Rome,AC Milan,Directed,1
+Lazio Rome,AC Parma,Directed,2
+Lazio Rome,Al-Sadd SC,Directed,1
+Lazio Rome,Atalanta BC,Directed,2
+Lazio Rome,Benfica,Directed,1
+Lazio Rome,Cagliari,Directed,1
+Lazio Rome,Dinamo,Directed,1
+Lazio Rome,FC Cogenhague,Directed,1
+Lazio Rome,FC Sevilla,Directed,2
+Lazio Rome,FC São Paulo,Directed,1
+Lazio Rome,FC Valencia,Directed,2
+Lazio Rome,Fenerbahce,Directed,1
+Lazio Rome,Feyenoord,Directed,1
+Lazio Rome,G. Bordeaux,Directed,1
+Lazio Rome,Genoa,Directed,3
+Lazio Rome,Hellas Verona,Directed,1
+Lazio Rome,Inter,Directed,3
+Lazio Rome,Juventus Turin,Directed,1
+Lazio Rome,KRC Genk,Directed,1
+Lazio Rome,Lecce,Directed,1
+Lazio Rome,Manchester Utd.,Directed,1
+Lazio Rome,Palermo,Directed,1
+Lazio Rome,Panathinaikos,Directed,1
+Lazio Rome,Parma,Directed,1
+Lazio Rome,Perugia,Directed,1
+Lazio Rome,RSC Anderlecht,Directed,1
+Lazio Rome,Real Zaragoza,Directed,1
+Lazio Rome,River Plate,Directed,1
+Lazio Rome,SC Braga,Directed,2
+Lazio Rome,SPAL,Directed,2
+Lazio Rome,Salernitana,Directed,1
+Lazio Rome,Santos FC,Directed,1
+Lazio Rome,Sassuolo,Directed,1
+Lazio Rome,São Caetano,Directed,1
+Lazio Rome,Udinese,Directed,7
+Lazio Rome,Vélez Sarsfield,Directed,1
+Le Mans UC 72,Atlético-PR,Directed,1
+Le Mans UC 72,FC São Paulo,Directed,1
+Lecce,Danubio FC,Directed,1
+Lecce,Inter,Directed,1
+Leeds United,Barcelone,Directed,1
+Leeds United,Celtic Glasgow,Directed,1
+Leeds United,Derby,Directed,1
+Leeds United,FC Liverpool,Directed,3
+Leeds United,FC Lorient,Directed,1
+Leeds United,FC Valencia,Directed,1
+Leeds United,Inter,Directed,1
+Leeds United,Manchester City,Directed,1
+Leeds United,Manchester Utd.,Directed,1
+Leeds United,Middlesbrough,Directed,1
+Leeds United,Preston NE,Directed,1
+Leeds United,RC Lens,Directed,1
+Leeds United,Real Sociedad,Directed,1
+Leeds United,Rennes,Directed,1
+Leeds United,SC Fribourg,Directed,1
+Leeds United,West Ham Utd.,Directed,1
+Leeds United,Wolverhampton,Directed,1
+Leicester City,1.FSV Mainz 05,Directed,1
+Leicester City,AFC Sunderland,Directed,1
+Leicester City,AS Monaco,Directed,2
+Leicester City,Atalanta BC,Directed,2
+Leicester City,Birmingham,Directed,1
+Leicester City,Blackburn,Directed,1
+Leicester City,Brighton,Directed,1
+Leicester City,CSKA Moscou,Directed,1
+Leicester City,Chelsea,Directed,1
+Leicester City,Dinamo Zagreb,Directed,1
+Leicester City,FC Cogenhague,Directed,1
+Leicester City,FC Liverpool,Directed,1
+Leicester City,FC Porto,Directed,1
+Leicester City,FC Sevilla,Directed,1
+Leicester City,FC Southampton,Directed,1
+Leicester City,HNK Rijeka,Directed,1
+Leicester City,Hull City,Directed,1
+Leicester City,Ipswich Town,Directed,1
+Leicester City,KRC Genk,Directed,1
+Leicester City,LOSC Lille,Directed,1
+Leicester City,Leeds United,Directed,1
+Leicester City,Manchester City,Directed,1
+Leicester City,Napoli,Directed,1
+Leicester City,Newcastle Utd.,Directed,1
+Leicester City,Norwich,Directed,1
+Leicester City,OGC Nice,Directed,1
+Leicester City,RB Salzbourg,Directed,1
+Leicester City,Reading,Directed,1
+Leicester City,SC Fribourg,Directed,1
+Leicester City,SM Caen,Directed,1
+Leicester City,Saint-Étienne,Directed,1
+Leicester City,Sampdoria,Directed,1
+Leicester City,Sporting CP,Directed,2
+Leicester City,Tottenham,Directed,1
+Lekhwiya,Esperance,Directed,1
+Lekhwiya,Fenerbahce,Directed,1
+Lekhwiya,Marseille,Directed,1
+Lekhwiya,Olymp. Pirée,Directed,1
+Lekhwiya,Swansea City,Directed,1
+Liaoning FC,Werder Bremen,Directed,1
+Loko Moscou,1. FC Brno,Directed,1
+Loko Moscou,AS Roma,Directed,1
+Loko Moscou,Akhisar Belediye,Directed,1
+Loko Moscou,Anzhi,Directed,2
+Loko Moscou,CSKA Moscou,Directed,2
+Loko Moscou,Cruzeiro,Directed,2
+Loko Moscou,Desp. Brasil,Directed,1
+Loko Moscou,Dinamo Kiev,Directed,2
+Loko Moscou,Dynamo Moscou,Directed,1
+Loko Moscou,Enppi SC,Directed,1
+Loko Moscou,FC Cogenhague,Directed,1
+Loko Moscou,FC Porto,Directed,1
+Loko Moscou,FC Sheriff,Directed,1
+Loko Moscou,FC Utrecht,Directed,1
+Loko Moscou,G. Bordeaux,Directed,1
+Loko Moscou,Grasshoppers,Directed,1
+Loko Moscou,Hajduk Split,Directed,1
+Loko Moscou,Hibernian FC,Directed,1
+Loko Moscou,Krasnodar,Directed,1
+Loko Moscou,LOSC Lille,Directed,1
+Loko Moscou,Le Mans UC 72,Directed,1
+Loko Moscou,Marseille,Directed,1
+Loko Moscou,Odense BK,Directed,1
+Loko Moscou,Paris SG,Directed,1
+Loko Moscou,Portuguesa,Directed,1
+Loko Moscou,Reggina,Directed,1
+Loko Moscou,Roubine Kazan,Directed,1
+Loko Moscou,SM Caen,Directed,1
+Loko Moscou,Spartak Moscou,Directed,1
+Loko Moscou,Spartak V-kavkaz,Directed,1
+Loko Moscou,Torpedo Moscou,Directed,2
+Loko Moscou,Tottenham,Directed,2
+Loko Moscou,UD Levante,Directed,1
+Loko Moscou,Udinese,Directed,1
+Los Angeles FC,Peñarol,Directed,1
+Maldonado,Boca Juniors,Directed,1
+Maldonado,Vélez Sarsfield,Directed,1
+Malmö FF,Örgryte,Directed,1
+Man City,Coritiba FC,Directed,1
+Man City,Deportivo Form.,Directed,1
+Man City,Estudiantes,Directed,1
+Man City,Juventus,Directed,1
+Man Utd U18,AS Monaco,Directed,1
+Man Utd U18,Wimbledon,Directed,1
+Manchester City,AFC Sunderland,Directed,1
+Manchester City,AS Monaco,Directed,2
+Manchester City,Aston Villa,Directed,5
+Manchester City,Athletic,Directed,1
+Manchester City,Atlético Madrid,Directed,4
+Manchester City,Barcelone,Directed,2
+Manchester City,Benfica,Directed,3
+Manchester City,Blackburn,Directed,1
+Manchester City,Bor. Dortmund,Directed,1
+Manchester City,Bournemouth,Directed,1
+Manchester City,CA Talleres,Directed,1
+Manchester City,CSKA Moscou,Directed,1
+Manchester City,Celta Vigo,Directed,1
+Manchester City,Chelsea,Directed,3
+Manchester City,DL Shide,Directed,1
+Manchester City,Dinamo Zagreb,Directed,1
+Manchester City,Esp. Barcelona,Directed,1
+Manchester City,FC Arsenal,Directed,4
+Manchester City,FC Bâle,Directed,1
+Manchester City,FC Everton,Directed,4
+Manchester City,FC Fulham,Directed,1
+Manchester City,FC Liverpool,Directed,1
+Manchester City,FC Porto,Directed,2
+Manchester City,FC Portsmouth,Directed,1
+Manchester City,FC Schalke 04,Directed,1
+Manchester City,FC Sevilla,Directed,2
+Manchester City,FC Sion,Directed,1
+Manchester City,FC Valencia,Directed,3
+Manchester City,Feyenoord,Directed,1
+Manchester City,Fiorentina,Directed,3
+Manchester City,Fluminense,Directed,1
+Manchester City,G. Bordeaux,Directed,1
+Manchester City,Girona FC,Directed,1
+Manchester City,Grêmio B,Directed,1
+Manchester City,Hamburger SV,Directed,3
+Manchester City,Heerenveen,Directed,1
+Manchester City,Independiente,Directed,1
+Manchester City,Inter,Directed,2
+Manchester City,Juventus Turin,Directed,1
+Manchester City,Lazio Rome,Directed,1
+Manchester City,Leeds United,Directed,3
+Manchester City,Leicester City,Directed,1
+Manchester City,Middlesbrough,Directed,1
+Manchester City,Málaga CF,Directed,1
+Manchester City,Newcastle Utd.,Directed,1
+Manchester City,PSV Eindhoven,Directed,1
+Manchester City,Palmeiras,Directed,1
+Manchester City,Paris SG,Directed,2
+Manchester City,Partizan,Directed,2
+Manchester City,Preston NE,Directed,1
+Manchester City,RC Lens,Directed,1
+Manchester City,Real Madrid,Directed,2
+Manchester City,Reggina,Directed,1
+Manchester City,Rennes,Directed,1
+Manchester City,Shakhtar D.,Directed,2
+Manchester City,Swansea City,Directed,2
+Manchester City,Tottenham,Directed,1
+Manchester City,Vasco da Gama,Directed,1
+Manchester City,VfL Wolfsburg,Directed,2
+Manchester City,West Ham Utd.,Directed,5
+Manchester Utd.,AFC Sunderland,Directed,1
+Manchester Utd.,AS Monaco,Directed,3
+Manchester Utd.,Aalesund,Directed,1
+Manchester Utd.,Ajax,Directed,2
+Manchester Utd.,Aston Villa,Directed,1
+Manchester Utd.,Atalanta BC,Directed,1
+Manchester Utd.,Athletic,Directed,1
+Manchester Utd.,Atlético Madrid,Directed,1
+Manchester Utd.,Atlético-PR,Directed,1
+Manchester Utd.,Barcelone B,Directed,1
+Manchester Utd.,Benfica,Directed,1
+Manchester Utd.,Blackburn,Directed,1
+Manchester Utd.,Bor. Dortmund,Directed,3
+Manchester Utd.,Chelsea,Directed,2
+Manchester Utd.,Chivas,Directed,1
+Manchester Utd.,Crewe Alexandra,Directed,1
+Manchester Utd.,Crystal Palace,Directed,2
+Manchester Utd.,FC Arsenal,Directed,2
+Manchester Utd.,FC Bayern,Directed,2
+Manchester Utd.,FC Everton,Directed,3
+Manchester Utd.,FC Fulham,Directed,3
+Manchester Utd.,FC Nantes,Directed,1
+Manchester Utd.,FC Porto,Directed,3
+Manchester Utd.,FC Southampton,Directed,2
+Manchester Utd.,G. Bordeaux,Directed,1
+Manchester Utd.,Independiente,Directed,1
+Manchester Utd.,Juventus Turin,Directed,2
+Manchester Utd.,Lazio Rome,Directed,1
+Manchester Utd.,Leeds United,Directed,2
+Manchester Utd.,Leicester City,Directed,1
+Manchester Utd.,MetroStars,Directed,1
+Manchester Utd.,Molde,Directed,1
+Manchester Utd.,PSV Eindhoven,Directed,3
+Manchester Utd.,Paris SG,Directed,1
+Manchester Utd.,Partizan,Directed,1
+Manchester Utd.,Peñarol,Directed,1
+Manchester Utd.,Real Madrid,Directed,2
+Manchester Utd.,Real Valladolid,Directed,1
+Manchester Utd.,Shakhtar D.,Directed,1
+Manchester Utd.,Spartak Moscou,Directed,1
+Manchester Utd.,Sporting CP,Directed,4
+Manchester Utd.,Stoke City,Directed,1
+Manchester Utd.,Swansea City,Directed,1
+Manchester Utd.,Torino,Directed,1
+Manchester Utd.,Tottenham,Directed,2
+Manchester Utd.,U. de Chile,Directed,1
+Manchester Utd.,Villarreal CF,Directed,1
+Manchester Utd.,Vit. Guimarães,Directed,1
+Manchester Utd.,Vitesse,Directed,1
+Manchester Utd.,West Brom,Directed,1
+Manchester Utd.,Wigan,Directed,2
+Manisaspor,Slovan Liberec,Directed,1
+Manisaspor,Sparta Prague,Directed,1
+Marseille,AJ Auxerre,Directed,1
+Marseille,AS Monaco,Directed,3
+Marseille,AS Roma,Directed,1
+Marseille,Ajax,Directed,1
+Marseille,Al-Jazira,Directed,1
+Marseille,Aston Villa,Directed,1
+Marseille,Benfica,Directed,1
+Marseille,Besiktas,Directed,1
+Marseille,Boca Juniors,Directed,1
+Marseille,Bor. Dortmund,Directed,1
+Marseille,Botafogo,Directed,1
+Marseille,CA Osasuna,Directed,1
+Marseille,Dinamo Zagreb,Directed,1
+Marseille,EA Guingamp,Directed,2
+Marseille,Etoile Rouge,Directed,1
+Marseille,FC Liverpool,Directed,1
+Marseille,FC Nantes,Directed,2
+Marseille,FC Porto,Directed,1
+Marseille,FC Sochaux,Directed,2
+Marseille,Fiorentina,Directed,1
+Marseille,Flamengo,Directed,1
+Marseille,G. Bordeaux,Directed,3
+Marseille,Goiás EC,Directed,1
+Marseille,LOSC Lille,Directed,2
+Marseille,Montpellier,Directed,2
+Marseille,Napoli,Directed,1
+Marseille,Newcastle Utd.,Directed,2
+Marseille,Newell's,Directed,1
+Marseille,OGC Nice,Directed,2
+Marseille,Ol. Lyonnais,Directed,2
+Marseille,Paris SG,Directed,2
+Marseille,R. Strasbourg,Directed,3
+Marseille,RB Salzbourg,Directed,1
+Marseille,RC Lens,Directed,1
+Marseille,RCD Mallorca,Directed,1
+Marseille,Rennes,Directed,3
+Marseille,SC Bastia,Directed,1
+Marseille,SM Caen,Directed,1
+Marseille,Santos FC,Directed,1
+Marseille,Shakhtar D.,Directed,1
+Marseille,Slavia Prague,Directed,2
+Marseille,Spartak Moscou,Directed,1
+Marseille,Sporting CP,Directed,1
+Marseille,Standard Liège,Directed,2
+Marseille,Toulouse,Directed,1
+Marseille,Troyes,Directed,1
+Marseille,Três Passos,Directed,1
+Marseille,VfL Wolfsburg,Directed,1
+Marseille,West Ham Utd.,Directed,1
+Marseille B,Juventus,Directed,1
+Metalist,Catania Calcio,Directed,1
+Metalist,Coimbra-MG,Directed,1
+Metalist,Cruzeiro,Directed,1
+Metalist,Desp. Brasil,Directed,1
+Metalist,Internacional,Directed,2
+Metalist,Lanús,Directed,1
+Metalist,Rentistas,Directed,1
+Metalist,Vélez Sarsfield,Directed,1
+Metalurg D.,KSK Beveren,Directed,1
+Middlesbrough,Aston Villa,Directed,5
+Middlesbrough,Atalanta BC,Directed,1
+Middlesbrough,Atlético Madrid,Directed,1
+Middlesbrough,Bay. Leverkusen,Directed,1
+Middlesbrough,Blackburn,Directed,1
+Middlesbrough,Bolton,Directed,1
+Middlesbrough,Bristol City,Directed,1
+Middlesbrough,CA Banfield,Directed,1
+Middlesbrough,Celtic Glasgow,Directed,1
+Middlesbrough,Chelsea,Directed,2
+Middlesbrough,Coventry City,Directed,1
+Middlesbrough,Derby,Directed,2
+Middlesbrough,Empoli,Directed,1
+Middlesbrough,FC Arsenal,Directed,1
+Middlesbrough,FC Portsmouth,Directed,2
+Middlesbrough,FC São Paulo,Directed,1
+Middlesbrough,Heerenveen,Directed,1
+Middlesbrough,Inter Bratislava,Directed,1
+Middlesbrough,Lazio Rome,Directed,1
+Middlesbrough,Leeds United,Directed,1
+Middlesbrough,Leicester City,Directed,1
+Middlesbrough,Manchester Utd.,Directed,1
+Middlesbrough,Nottm Forest,Directed,1
+Middlesbrough,Paris SG,Directed,1
+Middlesbrough,RC Lens,Directed,2
+Middlesbrough,Real Madrid,Directed,2
+Middlesbrough,Sparta R.,Directed,1
+Middlesbrough,Tottenham,Directed,1
+Middlesbrough,Toulouse,Directed,1
+Middlesbrough,West Ham Utd.,Directed,2
+Milan,AC Parma,Directed,1
+Milan,Alavés,Directed,2
+Milan,Atalanta BC,Directed,1
+Milan,BATE Borisov,Directed,1
+Milan,Chelsea,Directed,1
+Milan,Dinamo Kiev,Directed,1
+Milan,Fiorentina,Directed,1
+Milan,Galatasaray,Directed,1
+Milan,Inter,Directed,3
+Milan,Juventus Turin,Directed,1
+Milan,Lazio Rome,Directed,1
+Milan,Palmeiras,Directed,1
+Milan,Real Madrid,Directed,1
+Milan,Salernitana,Directed,1
+Modena,Como,Directed,1
+Monterrey,Atl. Nacional,Directed,1
+Monterrey,Boca Juniors,Directed,1
+Monterrey,CF Pachuca,Directed,1
+Monterrey,Chivas,Directed,1
+Monterrey,Club Tijuana,Directed,1
+Monterrey,FC Valencia,Directed,1
+Monterrey,Independiente,Directed,1
+Monterrey,Parma,Directed,1
+Monterrey,Vélez Sarsfield,Directed,1
+Montpellier,FC Bâle,Directed,1
+Montpellier,Juventus,Directed,1
+Montpellier,Nîmes Olympique,Directed,1
+Montpellier,OGC Nice,Directed,1
+Montpellier,Toulouse,Directed,1
+Málaga CF,Boavista,Directed,1
+Málaga CF,CA Banfield,Directed,1
+Málaga CF,CA Osasuna,Directed,1
+Málaga CF,FC Valencia,Directed,1
+Málaga CF,Ol. Lyonnais,Directed,1
+Málaga CF,Peñarol,Directed,1
+Málaga CF,Real Madrid,Directed,1
+Málaga CF,River Plate,Directed,1
+Málaga CF,UD Las Palmas,Directed,1
+Málaga CF,Valencia CF,Directed,1
+Málaga CF,Villarreal CF,Directed,1
+NYCFC,Univ. Craiova,Directed,1
+NYCFC,Vasco da Gama,Directed,1
+Nagoya Grampus,Corinthians,Directed,1
+Napoli,AS Roma,Directed,1
+Napoli,Ajax,Directed,1
+Napoli,Atalanta BC,Directed,2
+Napoli,Boca Juniors,Directed,1
+Napoli,Brescia,Directed,3
+Napoli,Celta Vigo,Directed,1
+Napoli,Chievo Verona,Directed,1
+Napoli,Dinamo Zagreb,Directed,1
+Napoli,Empoli,Directed,1
+Napoli,Esp. Barcelona,Directed,2
+Napoli,Estudiantes,Directed,1
+Napoli,FC Bologna,Directed,3
+Napoli,FC Liverpool,Directed,1
+Napoli,Fenerbahce,Directed,1
+Napoli,Fiorentina,Directed,2
+Napoli,G. Bordeaux,Directed,1
+Napoli,Genoa,Directed,1
+Napoli,Hellas Verona,Directed,2
+Napoli,Independiente,Directed,1
+Napoli,Inter,Directed,2
+Napoli,Juventus Turin,Directed,1
+Napoli,KRC Genk,Directed,1
+Napoli,LOSC Lille,Directed,2
+Napoli,Lecce,Directed,1
+Napoli,PSV Eindhoven,Directed,2
+Napoli,Palermo,Directed,2
+Napoli,Palmeiras,Directed,1
+Napoli,Parma,Directed,1
+Napoli,Pescara,Directed,1
+Napoli,RB Leipzig,Directed,1
+Napoli,Rapid Vienne,Directed,1
+Napoli,Real Betis,Directed,1
+Napoli,Real Madrid,Directed,3
+Napoli,Reggina,Directed,1
+Napoli,River Plate,Directed,1
+Napoli,SPAL,Directed,1
+Napoli,Saint-Étienne,Directed,1
+Napoli,Sampdoria,Directed,3
+Napoli,San Lorenzo,Directed,1
+Napoli,Santos FC,Directed,1
+Napoli,Siena,Directed,1
+Napoli,Sporting CP,Directed,2
+Napoli,Torino,Directed,1
+Napoli,Tottenham,Directed,1
+Napoli,U. de Chile,Directed,1
+Napoli,Udinese,Directed,6
+Napoli,Villarreal CF,Directed,1
+Nashville SC,Monterrey,Directed,1
+Newcastle Utd.,1.FSV Mainz 05,Directed,1
+Newcastle Utd.,AS Monaco,Directed,1
+Newcastle Utd.,Ajax,Directed,2
+Newcastle Utd.,Aston Villa,Directed,1
+Newcastle Utd.,Atlanta United,Directed,1
+Newcastle Utd.,Blackburn,Directed,1
+Newcastle Utd.,Bolton,Directed,1
+Newcastle Utd.,Bournemouth,Directed,2
+Newcastle Utd.,Bradford,Directed,1
+Newcastle Utd.,Chelsea,Directed,3
+Newcastle Utd.,Colchester Utd.,Directed,1
+Newcastle Utd.,Coventry City,Directed,1
+Newcastle Utd.,Crystal Palace,Directed,1
+Newcastle Utd.,Dep. La Coruña,Directed,3
+Newcastle Utd.,FC Arsenal,Directed,1
+Newcastle Utd.,FC Liverpool,Directed,1
+Newcastle Utd.,FC Portsmouth,Directed,1
+Newcastle Utd.,FC Twente,Directed,1
+Newcastle Utd.,Feyenoord,Directed,1
+Newcastle Utd.,G. Bordeaux,Directed,1
+Newcastle Utd.,Glasgow Rangers,Directed,1
+Newcastle Utd.,Inter,Directed,3
+Newcastle Utd.,Ipswich Town,Directed,2
+Newcastle Utd.,LOSC Lille,Directed,2
+Newcastle Utd.,La Gantoise,Directed,1
+Newcastle Utd.,Leeds United,Directed,2
+Newcastle Utd.,Manchester City,Directed,1
+Newcastle Utd.,Manchester Utd.,Directed,2
+Newcastle Utd.,Marseille,Directed,2
+Newcastle Utd.,Montpellier,Directed,2
+Newcastle Utd.,Norwich,Directed,2
+Newcastle Utd.,Nottm Forest,Directed,3
+Newcastle Utd.,OGC Nice,Directed,1
+Newcastle Utd.,PSV Eindhoven,Directed,1
+Newcastle Utd.,Paris SG,Directed,2
+Newcastle Utd.,RCD Mallorca,Directed,1
+Newcastle Utd.,RSC Anderlecht,Directed,2
+Newcastle Utd.,Real Madrid,Directed,1
+Newcastle Utd.,SC Fribourg,Directed,1
+Newcastle Utd.,SD Eibar,Directed,1
+Newcastle Utd.,Sporting CP,Directed,1
+Newcastle Utd.,Swansea City,Directed,1
+Newcastle Utd.,TSG Hoffenheim,Directed,1
+Newcastle Utd.,Tottenham,Directed,2
+Newcastle Utd.,Villarreal CF,Directed,1
+Newcastle Utd.,Vélez Sarsfield,Directed,1
+Newcastle Utd.,Wimbledon,Directed,1
+Newell's,Fenerbahce,Directed,1
+Norwich,Burnley FC,Directed,1
+Norwich,Celtic Glasgow,Directed,1
+Norwich,Crewe Alexandra,Directed,1
+Norwich,FC Bruges,Directed,1
+Norwich,FC Everton,Directed,1
+Norwich,FC Southampton,Directed,1
+Norwich,FC Twente,Directed,1
+Norwich,Hull City,Directed,1
+Norwich,Manchester City,Directed,1
+Norwich,OGC Nice,Directed,1
+Norwich,PAOK Saloniki,Directed,2
+Norwich,Palermo,Directed,1
+Norwich,Peterborough,Directed,1
+Norwich,Sporting CP,Directed,1
+Norwich,Tottenham,Directed,1
+Norwich,VfL Wolfsburg,Directed,1
+Norwich,Werder Bremen,Directed,2
+Norwich,West Brom,Directed,1
+Norwich,Wigan,Directed,1
+Nottm Forest,Benfica,Directed,1
+Nottm Forest,Bournemouth,Directed,1
+Nottm Forest,FC Gillingham,Directed,1
+Nottm Forest,Ipswich Town,Directed,1
+Nottm Forest,Paris SG B,Directed,1
+Nottm Forest,Peterborough,Directed,1
+OGC Nice,AS Monaco,Directed,1
+OGC Nice,AZ Alkmaar,Directed,1
+OGC Nice,Ajax,Directed,1
+OGC Nice,Athletico-PR,Directed,1
+OGC Nice,BSC Young Boys,Directed,1
+OGC Nice,Barcelone,Directed,1
+OGC Nice,FC Lorient,Directed,2
+OGC Nice,FC Southampton,Directed,1
+OGC Nice,Juventude,Directed,1
+OGC Nice,LOSC Lille,Directed,1
+OGC Nice,Montpellier,Directed,1
+OGC Nice,Ol. Lyonnais,Directed,3
+OGC Nice,PSV Eindhoven,Directed,1
+OGC Nice,Paris SG,Directed,1
+OGC Nice,SC Braga,Directed,1
+Ol. Lyonnais,AC Le Havre,Directed,1
+Ol. Lyonnais,AC Milan,Directed,1
+Ol. Lyonnais,AS Monaco,Directed,2
+Ol. Lyonnais,AS Roma,Directed,1
+Ol. Lyonnais,Amiens SC,Directed,1
+Ol. Lyonnais,Athletico-PR,Directed,1
+Ol. Lyonnais,Atlético-MG,Directed,1
+Ol. Lyonnais,Benfica,Directed,1
+Ol. Lyonnais,Besiktas,Directed,1
+Ol. Lyonnais,CD Cruz Azul,Directed,1
+Ol. Lyonnais,Celta Vigo,Directed,1
+Ol. Lyonnais,Celtic Glasgow,Directed,1
+Ol. Lyonnais,Chelsea,Directed,2
+Ol. Lyonnais,Cruzeiro,Directed,3
+Ol. Lyonnais,Dinamo Zagreb,Directed,1
+Ol. Lyonnais,Dynamo Moscou,Directed,1
+Ol. Lyonnais,EA Guingamp,Directed,2
+Ol. Lyonnais,FC Bayern,Directed,1
+Ol. Lyonnais,FC Bâle,Directed,1
+Ol. Lyonnais,FC Liverpool,Directed,1
+Ol. Lyonnais,FC Metz,Directed,1
+Ol. Lyonnais,FC Nantes,Directed,2
+Ol. Lyonnais,FC Porto,Directed,2
+Ol. Lyonnais,FC Sochaux,Directed,2
+Ol. Lyonnais,FC São Paulo,Directed,1
+Ol. Lyonnais,G. Bordeaux,Directed,1
+Ol. Lyonnais,Inter,Directed,1
+Ol. Lyonnais,Internacional,Directed,1
+Ol. Lyonnais,Juventus Turin,Directed,1
+Ol. Lyonnais,LOSC Lille,Directed,7
+Ol. Lyonnais,Manchester City,Directed,1
+Ol. Lyonnais,Manchester Utd.,Directed,1
+Ol. Lyonnais,Marseille,Directed,1
+Ol. Lyonnais,Málaga CF,Directed,1
+Ol. Lyonnais,OGC Nice,Directed,2
+Ol. Lyonnais,R. Strasbourg,Directed,1
+Ol. Lyonnais,RC Lens,Directed,1
+Ol. Lyonnais,Real Madrid,Directed,1
+Ol. Lyonnais,Rennes,Directed,4
+Ol. Lyonnais,River Plate,Directed,1
+Ol. Lyonnais,SC Bastia,Directed,2
+Ol. Lyonnais,SCO Angers,Directed,1
+Ol. Lyonnais,Saint-Étienne,Directed,1
+Ol. Lyonnais,Sampdoria,Directed,1
+Ol. Lyonnais,Villarreal CF,Directed,1
+Ol. Lyonnais,Vitesse,Directed,1
+Ol. Lyonnais,West Ham Utd.,Directed,1
+Olymp. Pirée,AS Monaco,Directed,1
+Olymp. Pirée,Atlético Madrid,Directed,1
+Olymp. Pirée,Boca Juniors,Directed,1
+Olymp. Pirée,CSKA Moscou,Directed,1
+Olymp. Pirée,FC Bologna,Directed,1
+Olymp. Pirée,FC Fulham,Directed,1
+Olymp. Pirée,FC Liverpool,Directed,1
+Olymp. Pirée,FC Portsmouth,Directed,1
+Olymp. Pirée,Metalurg D.,Directed,1
+Olymp. Pirée,Middlesbrough,Directed,1
+Olymp. Pirée,PAOK Saloniki,Directed,1
+Olymp. Pirée,Panionios,Directed,1
+Olymp. Pirée,Portuguesa,Directed,1
+Olymp. Pirée,River Plate,Directed,1
+PSV Eindhoven,AZ Alkmaar,Directed,3
+PSV Eindhoven,Alianza Lima,Directed,1
+PSV Eindhoven,Anyang LG Cheeta,Directed,1
+PSV Eindhoven,Atlas,Directed,1
+PSV Eindhoven,Bor. M'gladbach,Directed,1
+PSV Eindhoven,CF Pachuca,Directed,1
+PSV Eindhoven,Chicago Fire,Directed,1
+PSV Eindhoven,EC Vitória,Directed,1
+PSV Eindhoven,FC Augsburg,Directed,1
+PSV Eindhoven,FC Bruges,Directed,1
+PSV Eindhoven,FC Groningen,Directed,4
+PSV Eindhoven,FC Liverpool,Directed,1
+PSV Eindhoven,FC Schalke 04,Directed,1
+PSV Eindhoven,FC Twente,Directed,1
+PSV Eindhoven,FC Utrecht,Directed,3
+PSV Eindhoven,Feyenoord,Directed,1
+PSV Eindhoven,Heerenveen,Directed,1
+PSV Eindhoven,Kyoto P. Sanga,Directed,1
+PSV Eindhoven,Malmö FF,Directed,1
+PSV Eindhoven,Nacional,Directed,1
+PSV Eindhoven,Partizan,Directed,1
+PSV Eindhoven,RB Leipzig,Directed,1
+PSV Eindhoven,RKC Waalwijk,Directed,1
+PSV Eindhoven,Roda JC,Directed,1
+PSV Eindhoven,Toulouse,Directed,1
+PSV Eindhoven,VfB Stuttgart,Directed,1
+PSV Eindhoven,Vitesse,Directed,2
+PSV Eindhoven,Vélez Sarsfield,Directed,1
+PSV Eindhoven,Wisla Cracovie,Directed,1
+Padova,Parma,Directed,1
+Palermo,AS Livorno,Directed,1
+Palermo,AS Roma,Directed,2
+Palermo,Atalanta BC,Directed,3
+Palermo,Belgrano,Directed,1
+Palermo,Boca Juniors,Directed,1
+Palermo,Brescia,Directed,4
+Palermo,Catania Calcio,Directed,1
+Palermo,Chievo Verona,Directed,1
+Palermo,Danubio FC,Directed,1
+Palermo,Empoli,Directed,1
+Palermo,Estudiantes,Directed,1
+Palermo,FC Midtjylland,Directed,1
+Palermo,Genoa,Directed,3
+Palermo,Grosseto,Directed,1
+Palermo,Huracán,Directed,1
+Palermo,Instituto AC,Directed,1
+Palermo,Inter,Directed,1
+Palermo,Juventus Turin,Directed,3
+Palermo,Novara Calcio,Directed,1
+Palermo,Parma,Directed,3
+Palermo,Peñarol,Directed,1
+Palermo,RCD Mallorca,Directed,1
+Palermo,Racing Club,Directed,1
+Palermo,Siena,Directed,1
+Palermo,UC AlbinoLeffe,Directed,2
+Palmeiras,Al-Ain FC,Directed,1
+Palmeiras,Atl. Nacional,Directed,1
+Palmeiras,Colo Colo,Directed,1
+Palmeiras,Figueirense FC,Directed,1
+Palmeiras,Vasco da Gama,Directed,1
+Palmeiras,Werder Bremen,Directed,1
+Panathinaikos,Benfica,Directed,1
+Panathinaikos,Corinthians,Directed,1
+Panathinaikos,FC Liverpool,Directed,1
+Panathinaikos,Iraklis,Directed,1
+Panathinaikos,Lazio Rome,Directed,1
+Panathinaikos,Marseille,Directed,1
+Paris SG,AC Milan,Directed,3
+Paris SG,AJ Auxerre,Directed,1
+Paris SG,AS Monaco,Directed,4
+Paris SG,AS Roma,Directed,2
+Paris SG,Ajax,Directed,1
+Paris SG,Atlético Madrid,Directed,1
+Paris SG,Barcelone,Directed,3
+Paris SG,Benfica,Directed,1
+Paris SG,Bor. Dortmund,Directed,1
+Paris SG,CD Teneriffa,Directed,1
+Paris SG,CS Sedan,Directed,1
+Paris SG,CSKA Moscou,Directed,1
+Paris SG,Chelsea,Directed,2
+Paris SG,E. Frankfurt,Directed,1
+Paris SG,Esp. Barcelona,Directed,1
+Paris SG,Etoile Rouge,Directed,1
+Paris SG,FC Bruges,Directed,1
+Paris SG,FC Bâle,Directed,1
+Paris SG,FC Everton,Directed,1
+Paris SG,FC Istres,Directed,1
+Paris SG,FC Lorient,Directed,1
+Paris SG,FC Nantes,Directed,2
+Paris SG,FC Porto,Directed,1
+Paris SG,FC Schalke 04,Directed,1
+Paris SG,FC Sevilla,Directed,3
+Paris SG,FC Sochaux,Directed,1
+Paris SG,FC São Paulo,Directed,2
+Paris SG,Fenerbahce,Directed,1
+Paris SG,Flamengo,Directed,1
+Paris SG,G. Bordeaux,Directed,1
+Paris SG,Grêmio,Directed,1
+Paris SG,Inter,Directed,3
+Paris SG,Juventus Turin,Directed,1
+Paris SG,LOSC Lille,Directed,1
+Paris SG,Le Mans UC 72,Directed,2
+Paris SG,Manchester Utd.,Directed,1
+Paris SG,Marseille,Directed,2
+Paris SG,Napoli,Directed,2
+Paris SG,Newcastle Utd.,Directed,2
+Paris SG,Ol. Lyonnais,Directed,1
+Paris SG,Palermo,Directed,2
+Paris SG,Pescara,Directed,1
+Paris SG,R. Strasbourg,Directed,2
+Paris SG,Real Madrid,Directed,3
+Paris SG,Real Sociedad,Directed,1
+Paris SG,Real Valladolid,Directed,1
+Paris SG,Rosario Central,Directed,1
+Paris SG,SM Caen,Directed,1
+Paris SG,Saint-Étienne,Directed,2
+Paris SG,Tottenham,Directed,1
+Paris SG,Toulouse,Directed,1
+Paris SG,VfL Wolfsburg,Directed,1
+Paris SG,Zenit S-Pb,Directed,1
+Parma,Atalanta BC,Directed,1
+Parma,Atl. Nacional,Directed,1
+Parma,Brescia,Directed,1
+Parma,FC Zürich,Directed,1
+Parma,FCSB,Directed,1
+Parma,Fiorentina,Directed,1
+Parma,Genoa,Directed,1
+Parma,Inter,Directed,3
+Parma,Lanús,Directed,1
+Parma,Napoli,Directed,2
+Parma,OGC Nice,Directed,1
+Parma,RSC Charleroi,Directed,1
+Parma,Reggina,Directed,1
+Parma,Rimini,Directed,1
+Parma,Sampdoria,Directed,2
+Parma,Shakhtar D.,Directed,1
+Parma,Siena,Directed,2
+Parma,Tigre,Directed,1
+Parma,Torino,Directed,1
+Parma,Udinese,Directed,1
+Parma,Univ. Craiova,Directed,1
+Parma,Zenit S-Pb,Directed,1
+Perugia,AS Roma,Directed,1
+Pescara,Brescia,Directed,1
+Pescara,Hajduk Split,Directed,1
+Piacenza,Napoli,Directed,1
+Pyramids FC,Huddersfield,Directed,1
+Pyramids FC,Palmeiras,Directed,1
+QPR,AS Nancy,Directed,1
+QPR,Anzhi,Directed,1
+QPR,Blackburn,Directed,1
+QPR,Blackpool,Directed,1
+QPR,Burnley FC,Directed,1
+QPR,Cardiff,Directed,2
+QPR,FC Fulham,Directed,1
+QPR,Instituto AC,Directed,1
+QPR,Lazio Rome,Directed,1
+QPR,Manchester City,Directed,2
+QPR,Marseille,Directed,2
+QPR,Norwich,Directed,1
+QPR,Real Madrid,Directed,1
+QPR,Tottenham,Directed,1
+QPR,Wigan,Directed,1
+Querétaro FC,Boca Juniors,Directed,1
+Querétaro FC,U. de Chile,Directed,1
+R. Strasbourg,FC Metz,Directed,1
+R. Strasbourg,FC Sochaux,Directed,1
+R. Strasbourg,Vélez Sarsfield,Directed,1
+RB Bragantino,Internacional,Directed,1
+RB Leipzig,AS Monaco,Directed,1
+RB Leipzig,Austria Vienne,Directed,1
+RB Leipzig,Barcelone B,Directed,1
+RB Leipzig,Bay. Leverkusen,Directed,1
+RB Leipzig,Besiktas,Directed,1
+RB Leipzig,Crystal Palace,Directed,1
+RB Leipzig,Dinamo Zagreb,Directed,2
+RB Leipzig,E. Frankfurt,Directed,1
+RB Leipzig,FC Everton,Directed,1
+RB Leipzig,FC Sion,Directed,1
+RB Leipzig,Galatasaray,Directed,1
+RB Leipzig,Manchester City,Directed,1
+RB Leipzig,Montpellier,Directed,1
+RB Leipzig,Nottm Forest,Directed,1
+RB Leipzig,Paris SG,Directed,2
+RB Leipzig,R. Strasbourg,Directed,1
+RB Leipzig,RB Salzbourg,Directed,6
+RB Leipzig,RSC Anderlecht,Directed,1
+RB Leipzig,River Plate,Directed,1
+RB Leipzig,VfB Stuttgart,Directed,1
+RB Leipzig,Werder Bremen,Directed,1
+RB Salzbourg,Boca Juniors,Directed,1
+RB Salzbourg,CA Cerro,Directed,1
+RB Salzbourg,Desp. Brasil,Directed,1
+RB Salzbourg,FC Bâle,Directed,1
+RB Salzbourg,FC Metz,Directed,1
+RB Salzbourg,FC Sevilla,Directed,1
+RB Salzbourg,Molde,Directed,1
+RB Salzbourg,Philadelphia,Directed,1
+RB Salzbourg,Rakow,Directed,1
+RB Salzbourg,Rapid Vienne,Directed,1
+RC Lens,AJ Auxerre,Directed,1
+RC Lens,Amiens SC,Directed,1
+RC Lens,Cruzeiro,Directed,1
+RC Lens,Derby,Directed,1
+RC Lens,Etoile Rouge,Directed,2
+RC Lens,FC Augsburg,Directed,1
+RC Lens,FC Liverpool,Directed,1
+RC Lens,FC Nantes,Directed,1
+RC Lens,LOSC Lille,Directed,1
+RC Lens,Le Mans UC 72,Directed,1
+RC Lens,OGC Nice,Directed,1
+RC Lens,Ol. Lyonnais,Directed,2
+RC Lens,R. Strasbourg,Directed,1
+RC Lens,RSC Anderlecht,Directed,1
+RC Lens,Rennes,Directed,1
+RC Lens,Udinese,Directed,1
+RCD Mallorca,Argentinos Jrs.,Directed,1
+RCD Mallorca,Athletic,Directed,1
+RCD Mallorca,Barcelone,Directed,1
+RCD Mallorca,Etoile Rouge,Directed,1
+RCD Mallorca,FC Getafe,Directed,1
+RCD Mallorca,Galatasaray,Directed,1
+RCD Mallorca,Partizan,Directed,1
+RCD Mallorca,River Plate,Directed,1
+RCD Mallorca,SC Braga,Directed,1
+RCD Mallorca,Vélez Sarsfield,Directed,1
+RSC Anderlecht,Exc. Mouscron,Directed,1
+RSC Anderlecht,FC Midtjylland,Directed,1
+RSC Anderlecht,FC Porto,Directed,1
+RSC Anderlecht,Independiente,Directed,2
+RSC Anderlecht,La Gantoise,Directed,1
+RSC Anderlecht,Lillestrøm SK,Directed,1
+RSC Anderlecht,Partizan,Directed,1
+RSC Anderlecht,Steaua Bukarest,Directed,1
+RSC Anderlecht,Viking FK,Directed,1
+RSC Anderlecht U19,Ajax,Directed,1
+Racing,Bor. Dortmund,Directed,1
+Racing,Dep. La Coruña,Directed,1
+Racing,Etoile Rouge,Directed,1
+Racing,RSC Anderlecht,Directed,1
+Racing Club,Atl. Nacional,Directed,1
+Racing Club,Inter,Directed,1
+Reading,Colchester Utd.,Directed,1
+Reading,FC Fulham,Directed,1
+Reading,Watford,Directed,1
+Real Betis,AC Milan,Directed,1
+Real Betis,AS Roma,Directed,2
+Real Betis,América,Directed,1
+Real Betis,Benfica,Directed,2
+Real Betis,Bor. Dortmund,Directed,2
+Real Betis,Celta Vigo,Directed,1
+Real Betis,Esp. Barcelona,Directed,1
+Real Betis,Estudiantes,Directed,1
+Real Betis,FC Liverpool,Directed,1
+Real Betis,FC Valencia,Directed,1
+Real Betis,Internacional,Directed,1
+Real Betis,Montpellier,Directed,1
+Real Betis,Málaga CF,Directed,1
+Real Betis,Ol. Lyonnais,Directed,1
+Real Betis,Paris SG,Directed,1
+Real Betis,RKC Waalwijk,Directed,1
+Real Betis,Real Madrid,Directed,1
+Real Betis,Real Zaragoza,Directed,2
+Real Betis,Sporting CP,Directed,2
+Real Betis,Toulouse,Directed,1
+Real Betis,UD Levante,Directed,1
+Real Betis,Villarreal CF,Directed,1
+Real Madrid,AC Milan,Directed,1
+Real Madrid,AS Monaco,Directed,1
+Real Madrid,AS Roma,Directed,2
+Real Madrid,Ajax,Directed,2
+Real Madrid,Atlético Madrid,Directed,2
+Real Madrid,Barcelone,Directed,1
+Real Madrid,Bay. Leverkusen,Directed,1
+Real Madrid,Benfica,Directed,2
+Real Madrid,Boca Juniors,Directed,1
+Real Madrid,Bor. Dortmund,Directed,1
+Real Madrid,CA Osasuna,Directed,2
+Real Madrid,Celta Vigo,Directed,1
+Real Madrid,Chelsea,Directed,4
+Real Madrid,Cruzeiro,Directed,1
+Real Madrid,Dep. La Coruña,Directed,1
+Real Madrid,E. Frankfurt,Directed,1
+Real Madrid,Esp. Barcelona,Directed,2
+Real Madrid,FC Bayern,Directed,1
+Real Madrid,FC Everton,Directed,1
+Real Madrid,FC Getafe,Directed,3
+Real Madrid,FC Liverpool,Directed,3
+Real Madrid,FC Porto,Directed,3
+Real Madrid,FC Portsmouth,Directed,1
+Real Madrid,FC Sevilla,Directed,2
+Real Madrid,FC São Paulo,Directed,2
+Real Madrid,FC Valencia,Directed,1
+Real Madrid,Feyenoord,Directed,1
+Real Madrid,Flamengo,Directed,2
+Real Madrid,Fluminense,Directed,1
+Real Madrid,Hamburger SV,Directed,1
+Real Madrid,Inter,Directed,2
+Real Madrid,Juventus Turin,Directed,4
+Real Madrid,Manchester City,Directed,1
+Real Madrid,Manchester Utd.,Directed,4
+Real Madrid,Málaga CF,Directed,1
+Real Madrid,Newcastle Utd.,Directed,1
+Real Madrid,Ol. Lyonnais,Directed,4
+Real Madrid,RC Lens,Directed,1
+Real Madrid,Racing,Directed,3
+Real Madrid,Real Betis,Directed,1
+Real Madrid,Real Sociedad,Directed,2
+Real Madrid,Real Valladolid,Directed,1
+Real Madrid,Rennes,Directed,1
+Real Madrid,River Plate,Directed,2
+Real Madrid,Santos FC,Directed,2
+Real Madrid,Tottenham,Directed,2
+Real Madrid,UD Almería,Directed,1
+Real Madrid,UD Levante,Directed,1
+Real Madrid,VfB Stuttgart,Directed,1
+Real Madrid,Werder Bremen,Directed,1
+Real Madrid,Zorya Lugansk,Directed,1
+Real Murcia,Celta Vigo,Directed,1
+Real Murcia,Rayo Vallecano,Directed,1
+Real Sociedad,AIK Solna,Directed,1
+Real Sociedad,Besiktas,Directed,1
+Real Sociedad,Bor. Dortmund,Directed,1
+Real Sociedad,Bröndby IF,Directed,1
+Real Sociedad,Dinamo Kiev,Directed,1
+Real Sociedad,Elche CF,Directed,1
+Real Sociedad,FC Arsenal,Directed,1
+Real Sociedad,FC Bruges,Directed,1
+Real Sociedad,FC Getafe,Directed,1
+Real Sociedad,FC Liverpool,Directed,1
+Real Sociedad,FC Sevilla,Directed,1
+Real Sociedad,FC Twente,Directed,1
+Real Sociedad,Galatasaray,Directed,1
+Real Sociedad,Girona FC,Directed,1
+Real Sociedad,Glasgow Rangers,Directed,1
+Real Sociedad,Heerenveen,Directed,1
+Real Sociedad,Lazio Rome,Directed,1
+Real Sociedad,Manchester City,Directed,1
+Real Sociedad,Manchester Utd.,Directed,1
+Real Sociedad,Newcastle Utd.,Directed,1
+Real Sociedad,Real Madrid,Directed,2
+Real Sociedad,Real Oviedo,Directed,1
+Real Sociedad,Ulsan Hyundai,Directed,1
+Real Zaragoza,AC Milan,Directed,1
+Real Zaragoza,Benfica,Directed,1
+Real Zaragoza,Bor. Dortmund,Directed,1
+Real Zaragoza,CA Colón,Directed,1
+Real Zaragoza,Estudiantes,Directed,1
+Real Zaragoza,Etoile Rouge,Directed,1
+Real Zaragoza,FC Getafe,Directed,1
+Real Zaragoza,FC Porto,Directed,1
+Real Zaragoza,FC Valencia,Directed,2
+Real Zaragoza,Genoa,Directed,1
+Real Zaragoza,Independiente,Directed,1
+Real Zaragoza,Newell's,Directed,1
+Real Zaragoza,Partizan,Directed,1
+Real Zaragoza,Rayo Vallecano,Directed,1
+Real Zaragoza,Real Madrid,Directed,1
+Real Zaragoza,Real Valladolid,Directed,1
+Real Zaragoza,Shakhtar D.,Directed,1
+Real Zaragoza,Sporting Gijón,Directed,1
+Recr. Huelva,FC Liverpool,Directed,1
+Reggina,AC Parma,Directed,1
+Reggina,FC Porto,Directed,1
+Reggina,Yokohama F. M.,Directed,1
+Rennes,AC Le Havre,Directed,1
+Rennes,AJ Auxerre,Directed,1
+Rennes,AS Nancy,Directed,1
+Rennes,Al-Sadd SC,Directed,1
+Rennes,Amiens SC,Directed,1
+Rennes,Atlético-PR,Directed,1
+Rennes,Celta Vigo,Directed,1
+Rennes,Derby,Directed,1
+Rennes,Dijon,Directed,1
+Rennes,Dinamo Kiev,Directed,1
+Rennes,Dinamo Zagreb,Directed,1
+Rennes,Djurgarden,Directed,2
+Rennes,EC Vitória,Directed,1
+Rennes,FC Metz,Directed,1
+Rennes,FC Nantes,Directed,1
+Rennes,Levski Sofia,Directed,1
+Rennes,Montpellier,Directed,6
+Rennes,Nordsjaelland,Directed,1
+Rennes,OGC Nice,Directed,1
+Rennes,Ol. Lyonnais,Directed,1
+Rennes,Paris SG,Directed,1
+Rennes,Ponte Preta,Directed,1
+Rennes,RC Lens,Directed,4
+Rennes,RSC Anderlecht,Directed,1
+Rennes,Racing Club,Directed,1
+Rennes,Rosenborg,Directed,1
+Rennes,SC Bastia,Directed,2
+Rennes,SC Fribourg,Directed,1
+Rennes,Servette FC,Directed,1
+Rennes,Sparta Prague,Directed,1
+Rennes,Sporting CP,Directed,1
+Rennes,Stade Reims,Directed,1
+Rennes,Sturm Graz,Directed,1
+Rennes,Torino,Directed,1
+Rennes,Tottenham,Directed,1
+Rennes,Toulouse,Directed,1
+Rennes,Udinese,Directed,1
+Rennes,West Ham Utd.,Directed,1
+River Plate,AC Parma,Directed,1
+River Plate,CD Cruz Azul,Directed,1
+River Plate,Deportivo Cali,Directed,1
+River Plate,FC São Paulo,Directed,1
+River Plate,Real Zaragoza,Directed,1
+River Plate,Rosario Central,Directed,1
+Roubine Kazan,Al-Arabi SC,Directed,1
+Roubine Kazan,Atalanta BC,Directed,1
+Roubine Kazan,Dinamo Kiev,Directed,1
+Roubine Kazan,Esp. Barcelona,Directed,1
+Roubine Kazan,FC Granada,Directed,1
+Roubine Kazan,FC Midtjylland,Directed,1
+Roubine Kazan,FC Moscou,Directed,1
+Roubine Kazan,Genoa,Directed,1
+Roubine Kazan,Hamburger SV,Directed,1
+Roubine Kazan,Hércules CF,Directed,1
+Roubine Kazan,Kuban Krasnodar,Directed,2
+Roubine Kazan,Metalist,Directed,1
+Roubine Kazan,Málaga CF,Directed,1
+Roubine Kazan,Norrköping,Directed,1
+Roubine Kazan,Real Sociedad,Directed,1
+Roubine Kazan,Rennes,Directed,2
+Roubine Kazan,River Plate,Directed,1
+Roubine Kazan,Slavia Prague,Directed,1
+Roubine Kazan,TSG Hoffenheim,Directed,1
+Roubine Kazan,Trabzonspor,Directed,1
+Roubine Kazan,VfL Wolfsburg,Directed,1
+Roubine Kazan,Villarreal CF,Directed,1
+Roubine Kazan,Zenit S-Pb,Directed,1
+Royal Antwerp,Standard Liège,Directed,1
+SC Braga,Barcelone B,Directed,1
+SC Braga,Cruzeiro,Directed,1
+SC Braga,Vasco da Gama,Directed,1
+SC Fribourg,Altinordu,Directed,1
+SC Fribourg,Dinamo Kiev,Directed,1
+SC Fribourg,SCO Angers,Directed,1
+SC Fribourg,Viktoria Plzen,Directed,1
+SC Fribourg,Werder Bremen,Directed,1
+SCO Angers,G. Bordeaux,Directed,1
+SD Luneng,Al-Jazira,Directed,1
+SD Luneng,Atlético-MG,Directed,1
+SD Luneng,CSKA Moscou,Directed,1
+SD Luneng,Corinthians,Directed,1
+SD Luneng,FC Southampton,Directed,1
+SD Luneng,FC São Paulo,Directed,1
+SD Luneng,Palmeiras,Directed,1
+SD Luneng,Santos FC,Directed,1
+SH COSCO Sanlin,SH Shenhua SVA,Directed,1
+SH SIPG,Al-Ain FC,Directed,1
+SH SIPG,Chelsea,Directed,1
+SH SIPG,GZ Evergrande,Directed,1
+SH SIPG,GZ Renhe,Directed,1
+SH SIPG,Krasnodar,Directed,1
+SH SIPG,West Ham Utd.,Directed,1
+SH SIPG,Zenit S-Pb,Directed,1
+SH Shenhua,AS Roma,Directed,1
+SH Shenhua,Besiktas,Directed,1
+SH Shenhua,Boca Juniors,Directed,1
+SH Shenhua,HN Jianye,Directed,1
+SH Shenhua,Inter,Directed,1
+SH Shenhua,Liaoning FC,Directed,1
+SH Shenhua,Racing Club,Directed,2
+SM Caen,Valenciennes FC,Directed,1
+SPAL,Atalanta BC,Directed,1
+SPAL,Sassuolo,Directed,1
+SPAL,Torino,Directed,1
+SZ FC,Deportivo Cali,Directed,1
+SZ FC,River Plate,Directed,1
+SZ FC,YB Funde,Directed,1
+Saint-Étienne,AS Monaco,Directed,1
+Saint-Étienne,Dijon,Directed,1
+Saint-Étienne,FC Lorient,Directed,1
+Saint-Étienne,FC Nantes,Directed,1
+Saint-Étienne,FC Sochaux,Directed,1
+Saint-Étienne,G. Bordeaux,Directed,1
+Saint-Étienne,Le Mans UC 72,Directed,1
+Saint-Étienne,Manchester City,Directed,1
+Saint-Étienne,Rapid Vienne,Directed,1
+Saint-Étienne,Rennes,Directed,2
+Saint-Étienne,SM Caen,Directed,2
+Saint-Étienne,San Lorenzo,Directed,1
+Saint-Étienne,Toulouse,Directed,1
+Saint-Étienne,Troyes,Directed,1
+Saint-Étienne,Werder Bremen,Directed,1
+Saint-Étienne,Zenit S-Pb,Directed,1
+Sampdoria,AC Milan,Directed,1
+Sampdoria,AC Venezia 1907,Directed,1
+Sampdoria,Brescia,Directed,1
+Sampdoria,Cagliari,Directed,2
+Sampdoria,Empoli,Directed,1
+Sampdoria,Estudiantes,Directed,1
+Sampdoria,FC Empoli,Directed,1
+Sampdoria,FC Southampton,Directed,1
+Sampdoria,FC Valencia,Directed,1
+Sampdoria,Fiorentina,Directed,2
+Sampdoria,Inter,Directed,3
+Sampdoria,Juventus Turin,Directed,2
+Sampdoria,KRC Genk,Directed,1
+Sampdoria,Napoli,Directed,2
+Sampdoria,Nordsjaelland,Directed,1
+Sampdoria,Palermo,Directed,1
+Sampdoria,Parma,Directed,2
+Sampdoria,Piacenza,Directed,1
+Sampdoria,RSC Anderlecht,Directed,1
+Sampdoria,Real Madrid,Directed,1
+Sampdoria,Shakhtar D.,Directed,1
+Sampdoria,Udinese,Directed,2
+Santos FC,Cruzeiro,Directed,2
+Santos FC,FC São Paulo,Directed,1
+Santos FC,Internacional,Directed,1
+Santos FC,Spartak Moscou,Directed,1
+Santos Laguna,América,Directed,1
+Santos Laguna,Lanús,Directed,1
+Santos Laguna,Manchester City,Directed,1
+Santos Laguna,Racing Club,Directed,1
+Sassuolo,AC Milan,Directed,1
+Sassuolo,AS Roma,Directed,2
+Sassuolo,Barcelone,Directed,1
+Sassuolo,Barcelone B,Directed,1
+Sassuolo,Cesena,Directed,1
+Sassuolo,Chelsea,Directed,1
+Sassuolo,FC Empoli,Directed,1
+Sassuolo,Genoa,Directed,1
+Sassuolo,Grêmio,Directed,1
+Sassuolo,Juventus Turin,Directed,4
+Sassuolo,Napoli,Directed,1
+Sassuolo,Parma,Directed,2
+Saturn,Newell's,Directed,1
+Saturn,Partizan,Directed,1
+Saturn,Racing Club,Directed,1
+Seongnam Ilhwa,Suwon Bluewings,Directed,1
+Shabab,G. Bordeaux,Directed,1
+Shakhtar D.,AS Livorno,Directed,1
+Shakhtar D.,Ajax,Directed,1
+Shakhtar D.,Atlético-MG,Directed,1
+Shakhtar D.,Atlético-PR,Directed,2
+Shakhtar D.,Banik Ostrava,Directed,1
+Shakhtar D.,Barcelone,Directed,1
+Shakhtar D.,Benfica,Directed,1
+Shakhtar D.,Brescia,Directed,1
+Shakhtar D.,Cerro Porteño,Directed,1
+Shakhtar D.,Corinthians,Directed,2
+Shakhtar D.,Cruzeiro,Directed,1
+Shakhtar D.,Dinamo,Directed,1
+Shakhtar D.,FC Arsenal,Directed,1
+Shakhtar D.,FC São Paulo,Directed,1
+Shakhtar D.,Fluminense,Directed,1
+Shakhtar D.,Galatasaray,Directed,1
+Shakhtar D.,Grêmio,Directed,3
+Shakhtar D.,Hajduk Split,Directed,1
+Shakhtar D.,Internacional,Directed,3
+Shakhtar D.,Iraty SC,Directed,1
+Shakhtar D.,Metalist,Directed,3
+Shakhtar D.,Metalurg D.,Directed,1
+Shakhtar D.,Olymp. Pirée,Directed,1
+Shakhtar D.,Partizan,Directed,2
+Shakhtar D.,SC Braga,Directed,1
+Shakhtar D.,Santos FC,Directed,2
+Shakhtar D.,Sassuolo,Directed,1
+Shakhtar D.,Sparta Prague,Directed,1
+Shakhtar D.,Trabzonspor,Directed,1
+Shakhtar D.,Vasco da Gama,Directed,1
+Shakhtar D.,Vélez Sarsfield,Directed,1
+Sheff Utd,Bournemouth,Directed,2
+Sheff Utd,Burnley FC,Directed,1
+Sheff Utd,FC Everton,Directed,1
+Sheff Utd,FC Liverpool,Directed,1
+Sheff Utd,Helsingborg,Directed,1
+Sheff Utd,KRC Genk,Directed,1
+Sheff Utd,Leeds United,Directed,2
+Sheff Utd,Manchester City,Directed,1
+Sheff Utd,Preston NE,Directed,1
+Sheff Utd,Swansea City,Directed,1
+Sheff Utd,West Brom,Directed,1
+Sheff Wed,Middlesbrough,Directed,1
+Siena,AFC Sunderland,Directed,1
+Siena,Juventus Turin,Directed,1
+Siena,Nacional,Directed,1
+Siena,Parma,Directed,1
+Sochi,FC Metz,Directed,1
+Sounders FC,Tottenham,Directed,1
+Sounders FC,UD Levante,Directed,1
+Spartak Moscou,AZ Alkmaar,Directed,1
+Spartak Moscou,Ajax,Directed,2
+Spartak Moscou,Boca Juniors,Directed,1
+Spartak Moscou,Celtic Glasgow,Directed,1
+Spartak Moscou,Chelsea,Directed,1
+Spartak Moscou,Dynamo Moscou,Directed,2
+Spartak Moscou,Esp. Barcelona,Directed,1
+Spartak Moscou,Etoile Rouge,Directed,1
+Spartak Moscou,FC Arsenal,Directed,1
+Spartak Moscou,FC Everton,Directed,1
+Spartak Moscou,FC Porto,Directed,1
+Spartak Moscou,FC Twente,Directed,1
+Spartak Moscou,FC Valencia,Directed,1
+Spartak Moscou,Fenerbahce,Directed,1
+Spartak Moscou,Galatasaray,Directed,1
+Spartak Moscou,Goiás EC,Directed,1
+Spartak Moscou,Grêmio,Directed,2
+Spartak Moscou,Hertha BSC,Directed,1
+Spartak Moscou,Internacional,Directed,1
+Spartak Moscou,Karpaty,Directed,1
+Spartak Moscou,Krasnodar,Directed,1
+Spartak Moscou,Kuban Krasnodar,Directed,2
+Spartak Moscou,La Gantoise,Directed,1
+Spartak Moscou,Loko Moscou,Directed,1
+Spartak Moscou,OFK Beograd,Directed,1
+Spartak Moscou,RSC Anderlecht,Directed,1
+Spartak Moscou,Reggina,Directed,2
+Spartak Moscou,River Plate,Directed,1
+Spartak Moscou,Roubine Kazan,Directed,1
+Spartak Moscou,SC Braga,Directed,1
+Spartak Moscou,Sampdoria,Directed,1
+Spartak Moscou,Saturn,Directed,1
+Spartak Moscou,Slavia Prague,Directed,2
+Spartak Moscou,Sparta Prague,Directed,1
+Spartak Moscou,Vasco da Gama,Directed,1
+Spartak Moscou,VfB Stuttgart,Directed,2
+Spartak Moscou,Zenit S-Pb,Directed,1
+Spartak V-kavkaz,Metalurg D.,Directed,1
+Spezia Calcio,Toulouse,Directed,1
+Sporting CP,Atalanta BC,Directed,1
+Sporting CP,Atlético Madrid,Directed,3
+Sporting CP,Barcelone,Directed,1
+Sporting CP,Boavista,Directed,1
+Sporting CP,Corinthians,Directed,1
+Sporting CP,Dinamo,Directed,1
+Sporting CP,FC Sevilla,Directed,1
+Sporting CP,FC Utrecht,Directed,1
+Sporting CP,Famalicão,Directed,2
+Sporting CP,Fluminense,Directed,1
+Sporting CP,Galatasaray,Directed,1
+Sporting CP,Loko Moscou,Directed,1
+Sporting CP,Marítimo,Directed,1
+Sporting CP,Portimonense,Directed,1
+Sporting CP,Racing Club,Directed,2
+Sporting CP,Real Sociedad,Directed,1
+Sporting CP,SC Braga,Directed,4
+Sporting CP,Sampdoria,Directed,1
+Sporting CP,Santos FC,Directed,1
+Sporting CP,Spartak Moscou,Directed,1
+Sporting CP,U. de Chile,Directed,1
+Sporting CP,VfL Wolfsburg,Directed,1
+Sporting CP,Villarreal CF,Directed,1
+Sporting CP,Vélez Sarsfield,Directed,1
+Sporting U19,FC Porto,Directed,1
+Stade Brestois,AZ Alkmaar,Directed,1
+Stade Brestois,Huddersfield,Directed,1
+Stade Brestois,Saint-Étienne,Directed,1
+Stade Reims,FC Groningen,Directed,1
+Standard Liège,EC Vitória,Directed,1
+Standard Liège,FC Schalke 04,Directed,1
+Standard Liège,Inter,Directed,1
+Standard Liège,Juventus Turin,Directed,1
+Standard Liège,La Gantoise,Directed,1
+Standard Liège,Lierse SK,Directed,1
+Standard Liège,Marseille,Directed,1
+Standard Liège,Racing,Directed,1
+Standard Liège,Wolverhampton,Directed,1
+Steaua Bukarest,FCM Bacau,Directed,1
+Stoke City,AFC Sunderland,Directed,2
+Stoke City,Birmingham,Directed,2
+Stoke City,Blackburn,Directed,1
+Stoke City,Burnley FC,Directed,1
+Stoke City,FC Liverpool,Directed,2
+Stoke City,FC Porto,Directed,2
+Stoke City,FC Portsmouth,Directed,2
+Stoke City,Galatasaray,Directed,1
+Stoke City,Hannover 96,Directed,1
+Stoke City,Huddersfield,Directed,1
+Stoke City,Inter,Directed,1
+Stoke City,Ipswich Town,Directed,1
+Stoke City,Middlesbrough,Directed,2
+Stoke City,Reading,Directed,1
+Stoke City,Sheff Utd,Directed,1
+Stoke City,Tottenham,Directed,3
+Stoke City,West Brom,Directed,1
+Stoke City,Wolverhampton,Directed,2
+Sturm Graz,Colo Colo,Directed,1
+Sturm Graz,FC St. Gallen,Directed,1
+Suwon Bluewings,CD Cruz Azul,Directed,1
+Suwon Bluewings,Feyenoord,Directed,1
+Swansea City,Atlético Madrid,Directed,1
+Swansea City,Celtic Glasgow,Directed,1
+Swansea City,Chievo Verona,Directed,1
+Swansea City,FC Liverpool,Directed,1
+Swansea City,FC Valencia,Directed,1
+Swansea City,Hull City,Directed,1
+Swansea City,Manchester City,Directed,1
+Swansea City,Monarcas Morelia,Directed,1
+Swansea City,Napoli,Directed,1
+Swansea City,SC Braga,Directed,1
+Swansea City,Tottenham,Directed,2
+Swansea City,UD Las Palmas,Directed,1
+Swansea City,Vitesse,Directed,1
+Swansea City,Watford,Directed,1
+Swansea City,West Ham Utd.,Directed,1
+TJ Jinmen Tiger,FC Porto,Directed,1
+TJ Quanjian,Al-Ahli (UAE),Directed,1
+TJ Quanjian,JS Suning,Directed,1
+TJ Quanjian,Liaoning FC,Directed,1
+TJ Quanjian,SD Luneng,Directed,1
+TJ Quanjian,Santos FC,Directed,1
+TJ Quanjian,Villarreal CF,Directed,1
+TJ Quanjian,Zenit S-Pb,Directed,1
+TJ Teda,El Ahly,Directed,1
+TJ Teda,Olymp. Pirée,Directed,1
+TJ Tianhai,1. FC Köln,Directed,1
+TSG Hoffenheim,BSC Young Boys,Directed,1
+TSG Hoffenheim,Bay. Leverkusen,Directed,1
+TSG Hoffenheim,Desp. Brasil,Directed,1
+TSG Hoffenheim,FC Cogenhague,Directed,1
+TSG Hoffenheim,FC Getafe,Directed,1
+TSG Hoffenheim,FC Liverpool,Directed,1
+TSG Hoffenheim,FC Schalke 04,Directed,1
+TSG Hoffenheim,FC Sevilla,Directed,1
+TSG Hoffenheim,FK Lyn,Directed,1
+TSG Hoffenheim,Grêmio,Directed,1
+TSG Hoffenheim,Hertha BSC,Directed,1
+TSG Hoffenheim,Internacional,Directed,1
+TSG Hoffenheim,Leicester City,Directed,1
+TSG Hoffenheim,Napoli,Directed,1
+TSG Hoffenheim,RB Salzbourg,Directed,1
+TSG Hoffenheim,Racing Club,Directed,1
+TSG Hoffenheim,Reading,Directed,1
+TSG Hoffenheim,Real Madrid,Directed,1
+TSG Hoffenheim,SC Fribourg,Directed,1
+TSG Hoffenheim,Tombense,Directed,1
+TSG Hoffenheim,VfB Stuttgart,Directed,1
+TSG Hoffenheim,West Ham Utd.,Directed,1
+Terek Grozny,RSC Anderlecht,Directed,1
+Ternana,CD Palestino,Directed,1
+Ternana,Hellas Verona,Directed,1
+Ternana,Inter,Directed,1
+Ternana,Perugia,Directed,1
+Tiburones Rojos,San Lorenzo,Directed,1
+Tigres UANL,Benfica,Directed,1
+Tigres UANL,Boca Juniors,Directed,1
+Tigres UANL,CF Pachuca,Directed,2
+Tigres UANL,Desp. Brasil,Directed,1
+Tigres UANL,E. Frankfurt,Directed,1
+Tigres UANL,FC Sevilla,Directed,1
+Tigres UANL,Jaguares,Directed,1
+Tigres UANL,SM Caen,Directed,1
+Tigres UANL,Santos Laguna,Directed,1
+Tigres UANL,UNAM Pumas,Directed,1
+Timbers,Necaxa,Directed,1
+Tom Tomsk,Spartak Moscou,Directed,1
+Torino,AC Milan,Directed,1
+Torino,AS Monaco,Directed,1
+Torino,AS Roma,Directed,1
+Torino,Arezzo,Directed,1
+Torino,Atalanta BC,Directed,1
+Torino,Bari,Directed,1
+Torino,Chelsea,Directed,1
+Torino,FC São Paulo,Directed,1
+Torino,FC Valencia,Directed,1
+Torino,Fiorentina,Directed,1
+Torino,Genoa,Directed,1
+Torino,Inter,Directed,1
+Torino,Juventus Turin,Directed,1
+Torino,Manchester City,Directed,1
+Torino,Napoli,Directed,1
+Torino,Palermo,Directed,2
+Torino,Real Betis,Directed,1
+Torino,Sampdoria,Directed,2
+Torino,Slavia Prague,Directed,1
+Torino,Standard Liège,Directed,1
+Torino,Udinese,Directed,1
+Toronto FC,AS Roma,Directed,1
+Toronto FC,KRC Genk,Directed,1
+Toronto FC,Santos FC,Directed,1
+Toronto FC,Tottenham,Directed,1
+Tottenham,1. FC Köln,Directed,1
+Tottenham,AJ Auxerre,Directed,1
+Tottenham,AS Roma,Directed,2
+Tottenham,AZ Alkmaar,Directed,1
+Tottenham,Ajax,Directed,3
+Tottenham,Atlético Madrid,Directed,1
+Tottenham,Barcelone,Directed,2
+Tottenham,Bay. Leverkusen,Directed,2
+Tottenham,Benfica,Directed,1
+Tottenham,Blackburn,Directed,1
+Tottenham,Brighton,Directed,1
+Tottenham,Charlton,Directed,2
+Tottenham,Chelsea,Directed,1
+Tottenham,Corinthians,Directed,1
+Tottenham,Coventry City,Directed,1
+Tottenham,Crystal Palace,Directed,1
+Tottenham,Derby,Directed,2
+Tottenham,Dinamo Kiev,Directed,1
+Tottenham,Dinamo Zagreb,Directed,1
+Tottenham,Estudiantes,Directed,1
+Tottenham,Etoile Rouge,Directed,1
+Tottenham,FC Bâle,Directed,1
+Tottenham,FC Everton,Directed,1
+Tottenham,FC Fulham,Directed,5
+Tottenham,FC Liverpool,Directed,2
+Tottenham,FC Metz,Directed,1
+Tottenham,FC Porto,Directed,2
+Tottenham,FC Portsmouth,Directed,3
+Tottenham,FC Sevilla,Directed,2
+Tottenham,FC Southampton,Directed,4
+Tottenham,FC Twente,Directed,1
+Tottenham,FC Valencia,Directed,1
+Tottenham,Feyenoord,Directed,1
+Tottenham,Glasgow Rangers,Directed,1
+Tottenham,Heerenveen,Directed,1
+Tottenham,Hertha BSC,Directed,1
+Tottenham,Internacional,Directed,1
+Tottenham,Leeds United,Directed,3
+Tottenham,MK Dons,Directed,1
+Tottenham,Manchester City,Directed,2
+Tottenham,Marseille,Directed,1
+Tottenham,Middlesbrough,Directed,1
+Tottenham,Montpellier,Directed,1
+Tottenham,Newcastle Utd.,Directed,3
+Tottenham,Nottm Forest,Directed,2
+Tottenham,OGC Nice,Directed,1
+Tottenham,Ol. Lyonnais,Directed,3
+Tottenham,Orlando Pirates,Directed,1
+Tottenham,PSV Eindhoven,Directed,3
+Tottenham,Paris SG,Directed,2
+Tottenham,RC Lens,Directed,2
+Tottenham,Real Betis,Directed,1
+Tottenham,Real Madrid,Directed,2
+Tottenham,Saint-Étienne,Directed,1
+Tottenham,Sheff Utd,Directed,2
+Tottenham,Spartak Moscou,Directed,1
+Tottenham,Sporting CP,Directed,1
+Tottenham,Steaua Bukarest,Directed,1
+Tottenham,Swansea City,Directed,4
+Tottenham,TSG Hoffenheim,Directed,1
+Tottenham,Toulouse,Directed,1
+Tottenham,West Ham Utd.,Directed,4
+Tottenham,Wigan,Directed,2
+Tottenham,Wimbledon,Directed,1
+Tottenham,Wolverhampton,Directed,1
+Toulouse,Bröndby IF,Directed,1
+Toulouse,FC Lorient,Directed,1
+Toulouse,FC Porto,Directed,1
+Toulouse,FC Sochaux,Directed,2
+Toulouse,Ol. Lyonnais,Directed,1
+Toulouse,RC Lens,Directed,1
+Toulouse,Saint-Étienne,Directed,1
+Toulouse,Trabzonspor,Directed,1
+Trabzonspor,Antalyaspor,Directed,1
+Trabzonspor,Benfica,Directed,1
+Trabzonspor,Bursaspor,Directed,1
+Trabzonspor,Desp. Brasil,Directed,1
+Trabzonspor,FC Sevilla,Directed,1
+Trabzonspor,Kayserispor,Directed,1
+Trabzonspor,Malatyaspor,Directed,1
+Trabzonspor,Metalist,Directed,1
+Trabzonspor,Parma,Directed,1
+Trabzonspor,Pol. Varsovie,Directed,1
+Trabzonspor,Royal Antwerp,Directed,1
+Trabzonspor,Sparta Prague,Directed,1
+Trabzonspor,Spartak Moscou,Directed,1
+Trabzonspor,Stabæk Fotball,Directed,1
+Troyes,Fluminense,Directed,1
+UD Almería,Estudiantes,Directed,1
+UD Almería,Partizan,Directed,1
+UD Almería,Peñarol,Directed,1
+UD Almería,SC Braga,Directed,1
+UD Almería,UNAM Pumas,Directed,1
+UD Almería,Vélez Sarsfield,Directed,1
+UD Las Palmas,Dep. La Coruña,Directed,1
+UD Las Palmas,FC São Paulo,Directed,1
+UD Las Palmas,KRC Genk,Directed,1
+UD Las Palmas,Santos FC,Directed,1
+UD Levante,LOSC Lille,Directed,1
+UD Levante,SC Braga,Directed,1
+Udinese,Arezzo,Directed,1
+Udinese,Atalanta BC,Directed,2
+Udinese,Audax Italiano,Directed,1
+Udinese,Bari,Directed,1
+Udinese,Botafogo,Directed,1
+Udinese,Cobreloa,Directed,1
+Udinese,Corinthians,Directed,1
+Udinese,Dinamo,Directed,1
+Udinese,Etoile Rouge,Directed,1
+Udinese,FC Bayern,Directed,1
+Udinese,FC Bologna,Directed,1
+Udinese,FC Granada,Directed,1
+Udinese,FC Valencia,Directed,1
+Udinese,Godoy Cruz,Directed,1
+Udinese,Grasshoppers,Directed,1
+Udinese,Huracán,Directed,1
+Udinese,Inter,Directed,1
+Udinese,Juventus Turin,Directed,1
+Udinese,Napoli,Directed,2
+Udinese,Reggina,Directed,1
+Udinese,Sampdoria,Directed,1
+Udinese,Treviso,Directed,1
+Udinese,U. de Chile,Directed,1
+Ulsan Hyundai,Real Sociedad,Directed,1
+Umm Salal SC,Nagoya Grampus,Directed,1
+Union Berlin,FC Liverpool,Directed,1
+Urawa Reds,Feyenoord,Directed,1
+Urawa Reds,JEF Utd. Chiba,Directed,1
+Venezia,OH Leuven,Directed,1
+Venezia,Sporting KC,Directed,1
+VfB Stuttgart,1.FSV Mainz 05,Directed,1
+VfB Stuttgart,AC Milan,Directed,1
+VfB Stuttgart,Argentinos Jrs.,Directed,1
+VfB Stuttgart,Atlético Madrid,Directed,1
+VfB Stuttgart,Bayern Munich ,Directed,1
+VfB Stuttgart,Benfica,Directed,1
+VfB Stuttgart,CD Cruz Azul,Directed,1
+VfB Stuttgart,Chelsea,Directed,1
+VfB Stuttgart,FC Bâle,Directed,2
+VfB Stuttgart,FC Groningen,Directed,1
+VfB Stuttgart,Fiorentina,Directed,1
+VfB Stuttgart,Galatasaray,Directed,1
+VfB Stuttgart,Juventus Turin,Directed,1
+VfB Stuttgart,Manchester City,Directed,1
+VfB Stuttgart,R. Strasbourg,Directed,1
+VfB Stuttgart,Shakhtar D.,Directed,1
+VfB Stuttgart,TSG Hoffenheim,Directed,2
+VfB Stuttgart,Vejle BK,Directed,1
+VfB Stuttgart,Vélez Sarsfield,Directed,1
+VfB Stuttgart,Zenit S-Pb,Directed,1
+VfL Wolfsburg,1. FC Köln,Directed,2
+VfL Wolfsburg,1.FC Nürnberg,Directed,2
+VfL Wolfsburg,1.FSV Mainz 05,Directed,2
+VfL Wolfsburg,1860 München,Directed,1
+VfL Wolfsburg,AJ Auxerre,Directed,1
+VfL Wolfsburg,AZ Alkmaar,Directed,1
+VfL Wolfsburg,Ajax,Directed,1
+VfL Wolfsburg,Bay. Leverkusen,Directed,2
+VfL Wolfsburg,Benfica,Directed,1
+VfL Wolfsburg,Besiktas,Directed,1
+VfL Wolfsburg,Bor. Dortmund,Directed,1
+VfL Wolfsburg,Bor. M'gladbach,Directed,1
+VfL Wolfsburg,Chelsea,Directed,2
+VfL Wolfsburg,Dinamo Moscou,Directed,1
+VfL Wolfsburg,Dinamo Zagreb,Directed,2
+VfL Wolfsburg,FC Bayern,Directed,2
+VfL Wolfsburg,FC Porto,Directed,1
+VfL Wolfsburg,FC Schalke 04,Directed,2
+VfL Wolfsburg,FC Sion,Directed,1
+VfL Wolfsburg,FC Zürich,Directed,1
+VfL Wolfsburg,FK Teplice,Directed,1
+VfL Wolfsburg,Grêmio,Directed,1
+VfL Wolfsburg,Heerenveen,Directed,1
+VfL Wolfsburg,Hertha BSC,Directed,1
+VfL Wolfsburg,Juventus Turin,Directed,1
+VfL Wolfsburg,KV Mechelen,Directed,1
+VfL Wolfsburg,KV Oostende,Directed,1
+VfL Wolfsburg,Lanús,Directed,1
+VfL Wolfsburg,Le Mans UC 72,Directed,1
+VfL Wolfsburg,Manchester City,Directed,1
+VfL Wolfsburg,Marseille,Directed,1
+VfL Wolfsburg,Málaga CF,Directed,1
+VfL Wolfsburg,Newcastle Utd.,Directed,1
+VfL Wolfsburg,PAOK Saloniki,Directed,1
+VfL Wolfsburg,PSV Eindhoven,Directed,2
+VfL Wolfsburg,Palermo,Directed,3
+VfL Wolfsburg,RB Salzbourg,Directed,2
+VfL Wolfsburg,River Plate,Directed,3
+VfL Wolfsburg,SC Fribourg,Directed,1
+VfL Wolfsburg,Servette FC,Directed,1
+VfL Wolfsburg,Stoke City,Directed,1
+VfL Wolfsburg,Trabzonspor,Directed,1
+VfL Wolfsburg,VfB Stuttgart,Directed,2
+VfL Wolfsburg,Werder Bremen,Directed,1
+VfL Wolfsburg,Zaglebie Lubin,Directed,1
+Vicenza,Dinamo Zagreb,Directed,1
+Vicenza,Udinese,Directed,1
+Villarreal CF,AC Milan,Directed,1
+Villarreal CF,AZ Alkmaar,Directed,1
+Villarreal CF,Atlético Madrid,Directed,1
+Villarreal CF,Barcelone,Directed,1
+Villarreal CF,Boca Juniors,Directed,3
+Villarreal CF,Bor. Dortmund,Directed,1
+Villarreal CF,Bournemouth,Directed,1
+Villarreal CF,Bursaspor,Directed,1
+Villarreal CF,CD Cruz Azul,Directed,1
+Villarreal CF,CD El Nacional,Directed,1
+Villarreal CF,Celta Vigo,Directed,1
+Villarreal CF,Colo Colo,Directed,1
+Villarreal CF,Cruzeiro,Directed,1
+Villarreal CF,Esp. Barcelona,Directed,2
+Villarreal CF,FC Arsenal,Directed,1
+Villarreal CF,FC Everton,Directed,1
+Villarreal CF,FC Valencia,Directed,2
+Villarreal CF,G. Bordeaux,Directed,1
+Villarreal CF,Huracán,Directed,1
+Villarreal CF,Independiente,Directed,1
+Villarreal CF,Internacional,Directed,1
+Villarreal CF,JS Suning,Directed,1
+Villarreal CF,Leicester City,Directed,1
+Villarreal CF,Manchester City,Directed,1
+Villarreal CF,Manchester Utd.,Directed,2
+Villarreal CF,Málaga CF,Directed,3
+Villarreal CF,RCD Mallorca,Directed,3
+Villarreal CF,Racing,Directed,1
+Villarreal CF,Racing Club,Directed,1
+Villarreal CF,Rayo Vallecano,Directed,1
+Villarreal CF,Real Betis,Directed,1
+Villarreal CF,Real Madrid,Directed,2
+Villarreal CF,Real Sociedad,Directed,1
+Villarreal CF,Real Valladolid,Directed,2
+Villarreal CF,Real Zaragoza,Directed,2
+Villarreal CF,Red Bulls,Directed,1
+Villarreal CF,River Plate,Directed,1
+Villarreal CF,SCO Angers,Directed,1
+Villarreal CF,Sampdoria,Directed,1
+Villarreal CF,San Lorenzo,Directed,1
+Villarreal CF,Sassuolo,Directed,1
+Villarreal CF,Sporting CP,Directed,1
+Villarreal CF,Stade Reims,Directed,1
+Villarreal CF,Tottenham,Directed,2
+Villarreal CF,UD Las Palmas,Directed,1
+Villarreal CF,Udinese,Directed,1
+Villarreal CF,Vélez Sarsfield,Directed,3
+Villarreal CF,Watford,Directed,1
+Villarreal CF,West Brom,Directed,1
+Vissel Kobe,Besiktas,Directed,1
+Vitesse,FC Utrecht,Directed,1
+Vitesse,RKC Waalwijk,Directed,1
+Vitesse,Rad Belgrad,Directed,1
+Vitesse,Roda JC,Directed,1
+Vitesse,Sparta Prague,Directed,1
+Watford,AZ Alkmaar,Directed,1
+Watford,Barcelone,Directed,1
+Watford,Burnley FC,Directed,1
+Watford,Derby,Directed,1
+Watford,FC Bruges,Directed,2
+Watford,FC Everton,Directed,1
+Watford,FC Granada,Directed,1
+Watford,FC Nantes,Directed,1
+Watford,Fluminense,Directed,1
+Watford,Juventus Turin,Directed,1
+Watford,KRC Genk,Directed,1
+Watford,La Gantoise,Directed,1
+Watford,Málaga CF,Directed,1
+Watford,Newcastle Utd.,Directed,1
+Watford,Rennes,Directed,2
+Watford,Spartak Moscou,Directed,1
+Watford,Tottenham,Directed,1
+Watford,Udinese,Directed,3
+Watford,West Brom,Directed,1
+Werder Bremen,1.FC K'lautern,Directed,1
+Werder Bremen,1.FSV Mainz 05,Directed,1
+Werder Bremen,Ajax,Directed,1
+Werder Bremen,Aris Salonique,Directed,1
+Werder Bremen,Arm. Bielefeld,Directed,1
+Werder Bremen,Bor. M'gladbach,Directed,1
+Werder Bremen,FC Bayern,Directed,2
+Werder Bremen,FC Everton,Directed,1
+Werder Bremen,FC Midtjylland,Directed,1
+Werder Bremen,FC Porto,Directed,1
+Werder Bremen,FC Schalke 04,Directed,1
+Werder Bremen,FC Twente,Directed,1
+Werder Bremen,Fluminense,Directed,1
+Werder Bremen,Genoa,Directed,1
+Werder Bremen,Hamburger SV,Directed,1
+Werder Bremen,Hannover 96,Directed,1
+Werder Bremen,Juventude,Directed,1
+Werder Bremen,Juventus Turin,Directed,1
+Werder Bremen,Santos FC,Directed,1
+Werder Bremen,TSG Hoffenheim,Directed,2
+Werder Bremen,VfL Wolfsburg,Directed,1
+Werder Bremen,Vitesse,Directed,1
+West Brom,AFC Sunderland,Directed,2
+West Brom,Birmingham,Directed,2
+West Brom,Bristol Rovers,Directed,1
+West Brom,Burnley FC,Directed,1
+West Brom,Cardiff,Directed,1
+West Brom,Coventry City,Directed,1
+West Brom,Crewe Alexandra,Directed,1
+West Brom,Dinamo Kiev,Directed,1
+West Brom,FC Arsenal,Directed,1
+West Brom,FC Cogenhague,Directed,1
+West Brom,FC Everton,Directed,1
+West Brom,FC Liverpool,Directed,1
+West Brom,FC Portsmouth,Directed,1
+West Brom,FC Southampton,Directed,1
+West Brom,Ferencváros,Directed,1
+West Brom,Heerenveen,Directed,1
+West Brom,Huddersfield,Directed,1
+West Brom,Hull City,Directed,2
+West Brom,Leicester City,Directed,1
+West Brom,Luton,Directed,1
+West Brom,Manchester Utd.,Directed,1
+West Brom,Middlesbrough,Directed,1
+West Brom,Preston NE,Directed,1
+West Brom,QPR,Directed,1
+West Brom,RB Leipzig,Directed,1
+West Brom,RCD Mallorca,Directed,1
+West Brom,Reading,Directed,1
+West Brom,Sporting CP,Directed,1
+West Brom,Tottenham,Directed,1
+West Brom,Tranmere Rovers,Directed,1
+West Brom,Vitesse,Directed,1
+West Brom,West Ham Utd.,Directed,1
+West Brom,Wigan,Directed,3
+West Brom,Zenit S-Pb,Directed,1
+West Ham Utd.,AFC Sunderland,Directed,1
+West Ham Utd.,AS Livorno,Directed,1
+West Ham Utd.,Al-Jazira,Directed,1
+West Ham Utd.,Aston Villa,Directed,1
+West Ham Utd.,Bay. Leverkusen,Directed,1
+West Ham Utd.,Birmingham,Directed,1
+West Ham Utd.,Blackburn,Directed,1
+West Ham Utd.,Bor. Dortmund,Directed,1
+West Ham Utd.,Brentford,Directed,1
+West Ham Utd.,Brescia,Directed,1
+West Ham Utd.,CF Pachuca,Directed,1
+West Ham Utd.,CSKA Moscou,Directed,1
+West Ham Utd.,Cardiff,Directed,2
+West Ham Utd.,Charlton,Directed,1
+West Ham Utd.,Chelsea,Directed,2
+West Ham Utd.,Corinthians,Directed,2
+West Ham Utd.,E. Frankfurt,Directed,1
+West Ham Utd.,FC Arsenal,Directed,1
+West Ham Utd.,FC Bâle,Directed,1
+West Ham Utd.,FC Fulham,Directed,1
+West Ham Utd.,FC Liverpool,Directed,5
+West Ham Utd.,FC Metz,Directed,1
+West Ham Utd.,FC Midtjylland,Directed,1
+West Ham Utd.,FC Sochaux,Directed,1
+West Ham Utd.,FC Southampton,Directed,1
+West Ham Utd.,Fiorentina,Directed,1
+West Ham Utd.,G. Bordeaux,Directed,1
+West Ham Utd.,Hull City,Directed,2
+West Ham Utd.,Ipswich Town,Directed,1
+West Ham Utd.,Juventus Turin,Directed,1
+West Ham Utd.,Lazio Rome,Directed,2
+West Ham Utd.,Marseille,Directed,1
+West Ham Utd.,Newcastle Utd.,Directed,2
+West Ham Utd.,Norwich,Directed,2
+West Ham Utd.,Nottm Forest,Directed,1
+West Ham Utd.,Ol. Lyonnais,Directed,1
+West Ham Utd.,Olymp. Pirée,Directed,1
+West Ham Utd.,Preston NE,Directed,1
+West Ham Utd.,RSC Anderlecht,Directed,1
+West Ham Utd.,Racing,Directed,1
+West Ham Utd.,Sampdoria,Directed,1
+West Ham Utd.,Slavia Prague,Directed,2
+West Ham Utd.,Spartak Moscou,Directed,1
+West Ham Utd.,Stoke City,Directed,1
+West Ham Utd.,Swansea City,Directed,2
+West Ham Utd.,Tottenham,Directed,1
+West Ham Utd.,Toulouse,Directed,2
+West Ham Utd.,UNAM Pumas,Directed,1
+West Ham Utd.,Villarreal CF,Directed,1
+West Ham Utd.,Wolverhampton,Directed,1
+Wigan,AZ Alkmaar,Directed,1
+Wigan,Birmingham,Directed,4
+Wigan,Bolton,Directed,1
+Wigan,Brann,Directed,1
+Wigan,Bristol City,Directed,1
+Wigan,Crystal Palace,Directed,1
+Wigan,Estudiantes,Directed,1
+Wigan,FC Liverpool,Directed,1
+Wigan,FC Twente,Directed,1
+Wigan,Hamilton Acad.,Directed,1
+Wigan,Leicester City,Directed,1
+Wigan,Middlesbrough,Directed,1
+Wigan,Necaxa,Directed,1
+Wigan,Newcastle Utd.,Directed,1
+Wigan,Norwich,Directed,1
+Wigan,RCD Mallorca,Directed,1
+Wigan,UD Levante,Directed,1
+Wigan,Watford,Directed,1
+Wigan,West Brom,Directed,2
+Wigan,Wolverhampton,Directed,1
+Wolverhampton,AC Milan,Directed,1
+Wolverhampton,AFC Sunderland,Directed,1
+Wolverhampton,AS Monaco,Directed,1
+Wolverhampton,Atl. Nacional,Directed,1
+Wolverhampton,Atlético Madrid,Directed,2
+Wolverhampton,Barcelone,Directed,1
+Wolverhampton,Benfica,Directed,2
+Wolverhampton,Birmingham,Directed,1
+Wolverhampton,Bournemouth,Directed,1
+Wolverhampton,Brann,Directed,1
+Wolverhampton,Burnley FC,Directed,1
+Wolverhampton,CS Sedan,Directed,1
+Wolverhampton,Coventry City,Directed,1
+Wolverhampton,Elche CF,Directed,1
+Wolverhampton,FC Liverpool,Directed,1
+Wolverhampton,FC Porto,Directed,3
+Wolverhampton,Glasgow Rangers,Directed,1
+Wolverhampton,Heart of Midl.,Directed,1
+Wolverhampton,Hull City,Directed,1
+Wolverhampton,Lazio Rome,Directed,1
+Wolverhampton,Manchester City,Directed,1
+Wolverhampton,Middlesbrough,Directed,1
+Wolverhampton,Newcastle Utd.,Directed,1
+Wolverhampton,Olymp. Pirée,Directed,2
+Wolverhampton,RSC Anderlecht,Directed,3
+Wolverhampton,Reading,Directed,1
+Wolverhampton,SCO Angers,Directed,1
+Wolverhampton,Saint-Étienne,Directed,1
+Wolverhampton,Sporting CP,Directed,1
+Wolverhampton,Tottenham,Directed,1
+Wolverhampton,UD Leiria,Directed,1
+Zenit S-Pb,AS Nancy,Directed,1
+Zenit S-Pb,AS Roma,Directed,1
+Zenit S-Pb,Anzhi,Directed,1
+Zenit S-Pb,Atlético Madrid,Directed,1
+Zenit S-Pb,Atlético-PR,Directed,1
+Zenit S-Pb,Barcelone,Directed,1
+Zenit S-Pb,Benfica,Directed,2
+Zenit S-Pb,Boca Juniors,Directed,1
+Zenit S-Pb,Dynamo Moscou,Directed,3
+Zenit S-Pb,FC Liverpool,Directed,1
+Zenit S-Pb,FC Porto,Directed,2
+Zenit S-Pb,FC Seoul,Directed,1
+Zenit S-Pb,Galatasaray,Directed,1
+Zenit S-Pb,Genoa,Directed,1
+Zenit S-Pb,Grêmio,Directed,1
+Zenit S-Pb,Hamburger SV,Directed,1
+Zenit S-Pb,Independiente,Directed,1
+Zenit S-Pb,KS Samara,Directed,2
+Zenit S-Pb,Krasnodar,Directed,1
+Zenit S-Pb,La Gantoise,Directed,1
+Zenit S-Pb,Manchester City,Directed,1
+Zenit S-Pb,Ol. Lyonnais,Directed,1
+Zenit S-Pb,PSV Eindhoven,Directed,1
+Zenit S-Pb,RB Bragantino,Directed,1
+Zenit S-Pb,River Plate,Directed,1
+Zenit S-Pb,Rostov,Directed,1
+Zenit S-Pb,Roubine Kazan,Directed,5
+Zenit S-Pb,Shakhtar D.,Directed,2
+Zenit S-Pb,Siena,Directed,1
+Zenit S-Pb,Spartak Moscou,Directed,1
+Zenit S-Pb,Sporting CP,Directed,1
+Zenit S-Pb,Tom Tomsk,Directed,1
+Zenit S-Pb,Torino,Directed,1
+Zenit S-Pb,Trabzonspor,Directed,1
+Zenit S-Pb,Udinese,Directed,1
+Zenit S-Pb,Vålerenga,Directed,1
